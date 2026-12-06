@@ -1,0 +1,236 @@
+{
+  "schemaVersion": 1,
+  "id": "wildfire",
+  "publication": "EM 9247",
+  "title": "The Home Ignition Zone: Protecting Your Property from Wildfire",
+  "shortTitle": "Wildfire preparedness",
+  "authors": "Max Bennett and Clint Nichols",
+  "published": "June 2020",
+  "url": "https://catalog.extension.oregonstate.edu/em9247",
+  "transcription": {
+    "source": "EM 9247, pages 2 and 6–9 (the course copy titled “Wildfire Preparedness”)",
+    "notes": [
+      "The short title is “Wildfire preparedness”, what the course calls this week, rather than the publication’s “Home Ignition Zone” (decided 2026-11-05). The plan template names the page “Home Ignition Zone/Wildfire Preparedness Assessment”.",
+      "The guideline has one worksheet, printed “Worksheet: …”, so its step is “Worksheet”. There is no review page and no management-practices worksheet.",
+      "“Use extra paper as necessary” is dropped from the instructions; notes take as much as needed.",
+      "“If applicable, property has submitted Oregon’s Defensible Space Act, SB 360 certification card to Oregon Department of Forestry (see References, page 6)” — the page reference is pointed at this guideline’s About step instead.",
+      "“Home setbacks, addressing and access conform to county requirements.” — the closing period is dropped, as no other row has one.",
+      "“There is adequate separation between crowns of individual and clumps of trees” is printed under both Zone 2 and Zone 3 and beyond. Both are kept as printed, with their own ids (decided 2026-11-05).",
+      "Every row reads “good if yes”, as the Results prompt treats the “No” column as things to act on — including the roof sprinklers and water storage rows (decided 2026-11-05). A row that doesn’t apply (no skylights, no bridge) is answered N/A.",
+      "The Results prompt names the “No” and “Not sure” columns, so the Summary offers “Not sure” rows as follow-ups too (`suggestNotSure`, decided 2026-11-05).",
+      "The “2 easy steps” point to the worksheet on page 7; the page number is left out here.",
+      "The worksheet’s zones are distances from the house, not the plan’s own management zones.",
+      "Related guidelines: Forests and Woodlands is cited by number (p. 6).",
+      "References: addresses are printed without “https://”, which is added. All other labels are as printed. Links are as printed (2020).",
+      "Links marked \"from\": \"course-2026\" are not in the printed guideline: they come from the 2026 Land Steward Training Canvas course's resource libraries and class pages, checked and placed on 2026-11-12 (docs/sources.md). Moved links are stored at their current address."
+    ]
+  },
+  "about": {
+    "summary": "In much of Oregon it isn’t a matter of if a wildfire will come, but when. Most homes lost to wildfire catch from embers or a low fire reaching the house, not from a wall of flames — so what is on and around the home matters most. This guideline covers getting yourself ready (an evacuation plan, an emergency kit packed with the six Ps — people and pets, papers, prescriptions, pictures, personal computers and plastic — and knowing your neighbors), the Home Ignition Zone (the house and everything out to 100 feet, more on steep slopes, in three zones), a fire-resistant woodland beyond it, access for fire trucks, and the rules.",
+    "steps": [
+      "Read the guideline (link below). It covers personal wildfire preparedness, the three zones of the Home Ignition Zone and what to do in each, creating a fire-resistant woodland, access for firefighters, and the rules.",
+      "Walk around your home and property with the worksheet to assess your preparedness and the condition of your Home Ignition Zone.",
+      "Summarize your goals, main findings and follow-up actions for your plan."
+    ],
+    "help": "If you have questions, contact your county Extension office, state or federal officials, or other local resources."
+  },
+  "worksheets": [
+    {
+      "id": "assessment",
+      "title": "Worksheet: Wildfire preparedness and home ignition zone assessment",
+      "instructions": "Use this checklist to assess the current condition of your home ignition zone.",
+      "sections": [
+        {
+          "id": "personal-preparedness",
+          "title": "Personal wildfire preparedness",
+          "scale": "yes-no",
+          "rows": [
+            { "id": "evacuation-plan", "label": "Evacuation plan in place that you practice and update regularly", "reads": "good-if-yes" },
+            { "id": "phone-tree", "label": "Neighborhood emergency phone tree in place and shared with local agencies", "reads": "good-if-yes" },
+            { "id": "72-hour-kits", "label": "72-hour kits for your family and pets or livestock created and periodically checked", "reads": "good-if-yes" },
+            { "id": "documents-protected", "label": "Important personal documents and list of valuables protected in case the home is lost", "reads": "good-if-yes" }
+          ]
+        },
+        {
+          "id": "chimney-to-eaves",
+          "title": "Zone 1: chimney to eaves",
+          "scale": "yes-no",
+          "rows": [
+            { "id": "home-materials", "label": "Home constructed of materials resistant to combustion", "reads": "good-if-yes" },
+            { "id": "roof-composition", "label": "Roof is of a composition that resists combustion, such as Class A roofing material", "reads": "good-if-yes" },
+            { "id": "roof-repair", "label": "Roof is in good repair, with no gaps or missing shingles", "reads": "good-if-yes" },
+            { "id": "roof-clean", "label": "Roof is free from tree litter and debris", "reads": "good-if-yes" },
+            { "id": "skylights", "label": "Skylights are constructed with multilayer glazed panels or tempered glass", "reads": "good-if-yes" },
+            { "id": "gutter-material", "label": "Gutters are constructed from combustion-resistant material", "reads": "good-if-yes" },
+            { "id": "gutters-clean", "label": "Gutters and downspouts are free from litter and debris", "reads": "good-if-yes" },
+            { "id": "eaves-boxed", "label": "Eaves are boxed", "reads": "good-if-yes" },
+            { "id": "protection-system", "label": "Home has wildfire protection system installed (roof sprinklers or fire retardant applicators)", "reads": "good-if-yes" }
+          ]
+        },
+        {
+          "id": "eaves-to-foundation",
+          "title": "Zone 1: eaves to foundation",
+          "scale": "yes-no",
+          "rows": [
+            { "id": "siding", "label": "Siding is of a combustion-resistant material", "reads": "good-if-yes" },
+            { "id": "no-gaps", "label": "Home construction is free of gaps and openings beneath siding", "reads": "good-if-yes" },
+            { "id": "vents-screened", "label": "Eave, soffit and roof vents are screened with 1/8-inch metal mesh or smaller", "reads": "good-if-yes" },
+            { "id": "windows", "label": "Windows are multi-paned or tempered glass", "reads": "good-if-yes" },
+            { "id": "window-screens", "label": "Window screens are combustion-resistant with mesh openings no larger than 1/8 inch", "reads": "good-if-yes" },
+            { "id": "foundation-clean", "label": "Area around the foundation is free from litter and debris", "reads": "good-if-yes" }
+          ]
+        },
+        {
+          "id": "foundation-to-5-feet",
+          "title": "Zone 1: foundation to 5 feet",
+          "scale": "yes-no",
+          "rows": [
+            { "id": "adjacent-structures", "label": "Adjacent structures (carports, gazebos, garages) are combustion-resistant", "reads": "good-if-yes" },
+            { "id": "furniture-grills", "label": "Deck, patio furniture, propane grills stored or combustion-resistant", "reads": "good-if-yes" },
+            { "id": "fixtures-carry-fire", "label": "Attached fixtures (fences, decks, etc.) cannot carry fire to the home", "reads": "good-if-yes" },
+            { "id": "fixtures-collect-embers", "label": "Attached fixtures cannot collect embers beneath or on the surface", "reads": "good-if-yes" },
+            { "id": "noncombustible-area", "label": "Noncombustible area 5 feet wide maintained around base of home", "reads": "good-if-yes" }
+          ]
+        },
+        {
+          "id": "zone-2",
+          "title": "Zone 2: 5–30 feet",
+          "scale": "yes-no",
+          "rows": [
+            { "id": "firewood-stored", "label": "Firewood or flammable liquids (paint, fuels, etc.) stored at least 30 feet away from the home", "reads": "good-if-yes" },
+            { "id": "parking-areas", "label": "Vehicle parking areas are not vegetated and are separated from the home", "reads": "good-if-yes" },
+            { "id": "flammable-vegetation-removed", "label": "Highly flammable vegetation removed", "reads": "good-if-yes" },
+            { "id": "grass-mowed", "label": "Grass within 30 feet of the home irrigated and mowed; cuttings removed", "reads": "good-if-yes" },
+            { "id": "shrubs-pruned", "label": "Shrubs within 30 feet of the home pruned to less than 18 inches tall and free from litter and dead material", "reads": "good-if-yes" },
+            { "id": "trees-limbed", "label": "Trees within 30 feet of the home pruned or limbed up 6 feet to 10 feet above ground", "reads": "good-if-yes" },
+            { "id": "zone-2-crown-separation", "label": "There is adequate separation between crowns of individual and clumps of trees", "reads": "good-if-yes" }
+          ]
+        },
+        {
+          "id": "zone-3",
+          "title": "Zone 3 and beyond",
+          "scale": "yes-no",
+          "rows": [
+            { "id": "surface-fuels", "label": "Surface fuels have been reduced, and are at a low level", "reads": "good-if-yes" },
+            { "id": "ladder-fuels", "label": "Ladder fuels are minimized", "reads": "good-if-yes" },
+            { "id": "zone-3-crown-separation", "label": "There is adequate separation between crowns of individual and clumps of trees", "reads": "good-if-yes" },
+            { "id": "fire-resistant-trees", "label": "Large fire-resistant trees retained", "reads": "good-if-yes" }
+          ]
+        },
+        {
+          "id": "access",
+          "title": "Access, water storage, signage",
+          "scale": "yes-no",
+          "rows": [
+            { "id": "address-marked", "label": "Address clearly marked on the house and at the entrance to the driveway", "reads": "good-if-yes" },
+            { "id": "driveway-clearance", "label": "Minimum clearance of the driveway is 12 feet wide; vertical clearance of 15 feet", "reads": "good-if-yes" },
+            { "id": "driveway-turnaround", "label": "Driveway accommodates emergency vehicles turning around, and has a secondary exit from property", "reads": "good-if-yes" },
+            { "id": "driveway-trees-thinned", "label": "Trees along driveway adequately thinned to allow visibility into surrounding forest", "reads": "good-if-yes" },
+            { "id": "bridges-rated", "label": "Bridges rated to hold a minimum of 50,000 pounds and wide enough for fire trucks to pass", "reads": "good-if-yes" },
+            { "id": "water-storage", "label": "Water storage structures for firefighting use", "reads": "good-if-yes" },
+            { "id": "sb-360-certification", "label": "If applicable, property has submitted Oregon’s Defensible Space Act, SB 360 certification card to Oregon Department of Forestry (see References in About)", "reads": "good-if-yes" },
+            { "id": "county-requirements", "label": "Home setbacks, addressing and access conform to county requirements", "reads": "good-if-yes" }
+          ]
+        }
+      ]
+    }
+  ],
+  "conditionsWorksheet": "assessment",
+  "results": {
+    "prompt": "Review the results of the worksheet. Consider any practices you checked in the “No” and “Not sure” columns. What are the most important potential follow-up actions? List and briefly describe these.",
+    "suggestNotSure": true
+  },
+  "relatedGuidelines": [
+    { "publication": "EM 9245", "title": "Forests and Woodlands: Protecting an Ecosystem", "url": "https://catalog.extension.oregonstate.edu/em9245" }
+  ],
+  "references": [
+    {
+      "title": "Reducing Wildfire Risks in the Home Ignition Zone",
+      "source": "National Fire Protection Association",
+      "url": "https://www.nfpa.org/-/media/Files/Training/certification/CWMS/ReducingWildfireRisksHIZ.ashx?la=en"
+    },
+    {
+      "title": "Standard for Reducing Structure Ignition Hazards from Wildland Fire (NFPA 1144)",
+      "source": "National Fire Protection Association",
+      "url": "https://www.nfpa.org/codes-and-standards/all-codes-and-standards/list-of-codes-and-standards/detail?code=1144"
+    },
+    {
+      "title": "Keeping Your Home and Property Safe from Wildfire: A Defensible Space and Fuel Reduction Guide for Homeowners and Landowners (EM 9184)",
+      "url": "https://catalog.extension.oregonstate.edu/em9184"
+    },
+    {
+      "title": "Reducing Fire Risk on Your Forest Property (PNW 618)",
+      "url": "https://catalog.extension.oregonstate.edu/pnw618"
+    },
+    {
+      "title": "Citizen Fire Academy",
+      "source": "OSU Extension Service",
+      "url": "https://extension.oregonstate.edu/citizen-fire-academy"
+    },
+    {
+      "title": "Oregon Forestland-Urban Interface Fire Protection Act, or Oregon’s Defensible Space Law",
+      "source": "Oregon Department of Forestry",
+      "url": "https://www.oregon.gov/ODF/Fire/Pages/UrbanInterface.aspx"
+    },
+    {
+      "title": "Public use restrictions",
+      "source": "Oregon Department of Forestry",
+      "url": "https://www.oregon.gov/odf/fire/pages/restrictions.aspx"
+    },
+    {
+      "title": "Firewise USA",
+      "url": "https://www.firewise.org"
+    },
+    {
+      "title": "Fire Adapted Communities",
+      "url": "https://www.fireadapted.org"
+    },
+    {
+      "title": "Ready Set Go",
+      "url": "https://www.oregonrsg.org"
+    },
+    { "title": "Fire", "source": "Oregon State University Extension", "url": "https://extension.oregonstate.edu/forests/fire", "from": "course-2026" },
+    {
+      "title": "Before Wildfire Strikes (EM 9131)",
+      "source": "Oregon State University Extension",
+      "url": "https://catalog.extension.oregonstate.edu/em9131",
+      "from": "course-2026"
+    },
+    { "title": "Wildfire Risk", "source": "Oregon Explorer", "url": "https://hub.oregonexplorer.info/pages/wildfire", "from": "course-2026" },
+    {
+      "title": "The Loss of Homes to Wildfire Is as Much a Sociopolitical Problem as It Is a Physical One",
+      "source": "High Country News",
+      "url": "https://www.hcn.org/articles/the-loss-of-homes-to-wildfire-is-as-much-a-sociopolitical-problem-as-it-is-a-physical/",
+      "from": "course-2026"
+    },
+    {
+      "title": "Know Your Forest: Reducing Fire Hazards",
+      "source": "Oregon Forest Resources Institute",
+      "url": "https://knowyourforest.org/education/climate-fire-and-forest-health/reducing-fire-hazards",
+      "from": "course-2026"
+    },
+    {
+      "title": "Fire-Resistant Plants for Home Landscapes (PNW 590)",
+      "source": "Pacific Northwest Extension",
+      "url": "https://catalog.extension.oregonstate.edu/pnw590",
+      "from": "course-2026"
+    }
+  ],
+  "videos": [
+    { "title": "Understanding Fire in Southwest Oregon", "url": "https://www.youtube.com/watch?v=j-bjGO9uhuo", "from": "course-2026" },
+    { "title": "Prescribed Burning for Private Land Stewards in Southwest Oregon", "url": "https://www.youtube.com/watch?v=NQgqPSmtqzU", "from": "course-2026" },
+    { "title": "Fire Reluctant Native Plants for Firewise Landscaping", "url": "https://www.youtube.com/watch?v=l6AurIelAzM", "from": "course-2026" },
+    {
+      "title": "Forest Fact Break: Wildfire",
+      "source": "Oregon Forest Resources Institute",
+      "url": "https://www.youtube.com/watch?v=zNoqpqbeJ3M",
+      "from": "course-2026"
+    },
+    {
+      "title": "How to Make Your Home and Property Firesafe",
+      "source": "Oregon Department of Forestry",
+      "url": "https://www.youtube.com/watch?v=Ufi3rFFh1MM",
+      "from": "course-2026"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "properties": [
+    {
+      "id": "sample-property",
+      "name": "Madrone Hollow"
+    }
+  ]
+}

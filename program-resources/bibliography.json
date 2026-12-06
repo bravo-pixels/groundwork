@@ -1,0 +1,197 @@
+{
+  "source": "Title pages of the publications in the 2026–27 course folder; the eight guidelines' citations come from program-resources/assessments/*.json",
+  "entries": [
+    {
+      "id": "em9335",
+      "group": "plan",
+      "authors": "Rachel Werling and Max Bennett",
+      "year": "2021",
+      "title": "From Vision to Reality: Creating a Land Steward Property Management Plan",
+      "number": "EM 9335",
+      "publisher": "Oregon State University Extension Service",
+      "url": "https://catalog.extension.oregonstate.edu/em9335",
+      "note": "Rural Resource Guidelines series. The guide to making the plan."
+    },
+    {
+      "id": "plan-template",
+      "group": "plan",
+      "authors": "OSU Extension Land Steward Program",
+      "year": null,
+      "title": "Land Steward Property Management Plan Template",
+      "publisher": "Oregon State University Extension Service",
+      "url": null,
+      "note": "15-page Word template handed out in the course; Groundwork follows its pages."
+    },
+    {
+      "id": "leopold-land-ethic",
+      "group": "readings",
+      "week": 1,
+      "authors": "Aldo Leopold",
+      "year": "1949",
+      "title": "The Land Ethic",
+      "container": "A Sand County Almanac",
+      "publisher": "Oxford University Press",
+      "url": null
+    },
+    {
+      "id": "kimmerer-skywoman",
+      "group": "readings",
+      "week": 1,
+      "authors": "Robin Wall Kimmerer",
+      "year": "2013",
+      "title": "Skywoman Falling",
+      "container": "Braiding Sweetgrass: Indigenous Wisdom, Scientific Knowledge, and the Teachings of Plants",
+      "publisher": "Milkweed Editions",
+      "url": null
+    },
+    {
+      "id": "altman-stephens-oak-birds",
+      "group": "readings",
+      "week": 2,
+      "authors": "Bob Altman and Jaime L. Stephens",
+      "year": "2012",
+      "title": "Land Manager's Guide to Bird Habitat and Populations in Oak Ecosystems of the Pacific Northwest",
+      "publisher": "American Bird Conservancy and Klamath Bird Observatory",
+      "url": null,
+      "note": "The course handed out Part 1."
+    },
+    {
+      "id": "kbo-oak-landowner-guide",
+      "group": "readings",
+      "week": 2,
+      "authors": "Klamath Bird Observatory and Lomakatsi Restoration Project",
+      "year": "2023",
+      "title": "Restoring Oak Habitats in Southwest Oregon and Northern California: A Guide for Private Landowners",
+      "edition": "Version 3.0",
+      "number": "Rep. No. KBO-2023-0002",
+      "publisher": "Klamath Bird Observatory, Ashland, OR",
+      "url": null
+    },
+    {
+      "id": "white-oak-guide",
+      "group": "readings",
+      "week": 2,
+      "authors": "David Vesely and Gabriel Tucker",
+      "year": "2004",
+      "title": "A Landowner's Guide for Restoring and Managing Oregon White Oak Habitats",
+      "publisher": "Bureau of Land Management, Salem District",
+      "url": null
+    },
+    {
+      "id": "kson-uroi-prescription",
+      "group": "readings",
+      "week": 2,
+      "authors": "Lomakatsi Restoration Project, with the KSON UROI TA Working Group",
+      "year": "2024",
+      "title": "Upper Rogue Oak Initiative (UROI) Non-merchantable Oak Restoration Prescription: Overview",
+      "edition": "Version 2.0, October 2024",
+      "publisher": "Klamath Siskiyou Oak Network",
+      "url": null,
+      "note": "The course's example of an oak restoration prescription."
+    },
+    {
+      "id": "sudden-oak-death",
+      "group": "readings",
+      "week": 2,
+      "authors": "Norma Kline, Sarah Navarro and David Shaw",
+      "year": "2018",
+      "title": "Sudden Oak Death: Prevention, Recognition, Restoration",
+      "publisher": "Oregon State University Extension Service",
+      "url": null
+    },
+    {
+      "id": "mob-fact-sheet",
+      "group": "readings",
+      "week": 2,
+      "authors": "Oregon Department of Forestry",
+      "year": "2024",
+      "title": "Mediterranean Oak Borer",
+      "edition": "Fact sheet, September 2024",
+      "publisher": "Oregon Department of Forestry",
+      "url": null
+    },
+    {
+      "id": "mob-bmp",
+      "group": "readings",
+      "week": 2,
+      "authors": "Oregon Department of Forestry",
+      "year": "2025",
+      "title": "Best Management Practices: Mediterranean Oak Borer",
+      "edition": "August 2025",
+      "publisher": "Oregon Department of Forestry",
+      "url": null
+    },
+    {
+      "id": "dry-land-pasture",
+      "group": "readings",
+      "week": 4,
+      "authors": "Randy White (Jackson Soil and Water Conservation District) and Norm Rush (Grange Co-op)",
+      "year": null,
+      "title": "Dry Land Pasture Establishment and Grazing Management",
+      "edition": "Presentation",
+      "publisher": "Jackson Soil and Water Conservation District",
+      "url": null
+    },
+    {
+      "id": "grazing-outside-the-box",
+      "group": "readings",
+      "week": 4,
+      "authors": "Randy White",
+      "year": null,
+      "title": "Grazing Outside the Box: Continuous vs. Rotational Grazing of Cool Season Pastures",
+      "number": "SOREC FS 0203",
+      "publisher": "OSU Southern Oregon Research and Extension Center",
+      "url": null
+    },
+    {
+      "id": "plants-poisonous-to-livestock",
+      "group": "readings",
+      "week": 4,
+      "authors": null,
+      "year": null,
+      "title": "Plants Poisonous to Livestock and Management",
+      "edition": "Presentation",
+      "publisher": null,
+      "url": null
+    },
+    {
+      "id": "nesfp-worksheets",
+      "group": "readings",
+      "week": 6,
+      "authors": "New Entry Sustainable Farming Project",
+      "year": null,
+      "title": "How Are Your Farming and Business Skills? (skills and expenses worksheets)",
+      "publisher": "New Entry Sustainable Farming Project",
+      "url": null
+    },
+    {
+      "id": "ec1529",
+      "group": "readings",
+      "week": 6,
+      "authors": "A. Garrett, C. Bubl, M. Fery, M. Powell, H. Stoven, L. Gwin and G. Stephenson",
+      "year": "2021",
+      "title": "What Can I Do With My Small Farm? Selecting an Enterprise for Small Acreage",
+      "edition": "Revised June 2021",
+      "number": "EC 1529",
+      "publisher": "Oregon State University Extension Service",
+      "url": "https://catalog.extension.oregonstate.edu/ec1529"
+    }
+  ],
+  "transcriptionNotes": {
+    "plan-template": "No date or authors on the .docx; credited to the program.",
+    "leopold-land-ethic": "The course PDF is a web copy (luminary.us) of the essay; cited to the book it's from. Publisher and year from the book, not the PDF — please check.",
+    "kimmerer-skywoman": "The course PDF is a 5-page scan with no title page; cited to the book it's the opening chapter of (from my knowledge, not the PDF) — please check.",
+    "altman-stephens-oak-birds": "From the PDF's own 'Recommended Citation'.",
+    "kbo-oak-landowner-guide": "From the PDF's own 'Recommended Citation'.",
+    "white-oak-guide": "Title from the PDF; authors and year from my knowledge of the BLM guide (the PDF's text layer shows neither) — please check.",
+    "kson-uroi-prescription": "From the title page (an 8-page scan).",
+    "sudden-oak-death": "OSU, published October 2018. The PDF says it's an archival copy but its own publication number isn't in its text layer — no number or link given; please add one if you know it.",
+    "mob-fact-sheet": "Photos credited to Christine Buhl, ODF; PDF metadata names Kristin Cody. Credited to ODF — please check.",
+    "mob-bmp": "No author or publisher printed; its links are ODF's. Credited to ODF — please check.",
+    "dry-land-pasture": "Title slide of a presentation; no date.",
+    "grazing-outside-the-box": "A Word document; no date. Randy White was then OSU Jackson and Josephine County Extension Agent.",
+    "plants-poisonous-to-livestock": "A PowerPoint file (FARRM022409) I couldn't read here; title from the file name only — please fill in.",
+    "nesfp-worksheets": "Scanned pages 7–15 of a larger NESFP workbook; the workbook's title and year aren't in the scan — please check.",
+    "ec1529": "Link follows the catalog's pattern (ec1529); not opened."
+  }
+}

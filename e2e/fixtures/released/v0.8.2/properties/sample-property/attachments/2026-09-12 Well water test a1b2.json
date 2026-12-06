@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "a1b2c3d4-5e6f-4a7b-8c9d-0e1f2a3b4c01",
+  "file": "2026-09-12 Well water test a1b2.pdf",
+  "title": "Well water test",
+  "category": "reports",
+  "date": {
+    "year": 2026,
+    "month": 9,
+    "day": 12
+  },
+  "notes": "Bacteria, nitrate and arsenic — all fine.",
+  "places": [
+    "action:action-well-test",
+    "assessment:water"
+  ],
+  "originalName": "Lab Results 0912.pdf",
+  "size": 1234,
+  "type": "application/pdf",
+  "text": "Example Water Lab - Well Water Report\nSAMPLE - not a real report, place or result.\nClient: Sam and Alex Example, Madrone Hollow\nSampled: September 12, 2026   Received: September 12, 2026\nTotal coliform bacteria: Absent\nE. coli: Absent\nNitrate as N: 2.1 mg/L (limit 10 mg/L)\nArsenic: below 0.002 mg/L (limit 0.010 mg/L)\nComments: Safe for drinking by these measures. Retest in 2027.",
+  "addedAt": "2026-10-04T17:00:00.000Z"
+}

@@ -1,0 +1,516 @@
+{
+  "schemaVersion": 1,
+  "id": "forests",
+  "publication": "EM 9245",
+  "title": "Forests and Woodlands: Protecting an Ecosystem",
+  "shortTitle": "Forests and woodlands",
+  "authors": "Max Bennett, Don Goheen and Jack Duggan",
+  "published": "December 2019",
+  "url": "https://catalog.extension.oregonstate.edu/em9245",
+  "transcription": {
+    "source": "EM 9245, pages 2, 4 and 8–14 (the course copy titled “Forests And Woodlands”)",
+    "notes": [
+      "Worksheet 1’s two bands — “Are any of the following potential CONCERNS present?” and “Are any of the following HEALTHY CONDITIONS present?” — are one section each, with the topics printed in both (Soils, Roads/water quality, Streams, Invasive weeds, Wildfire risk, Tree health, Forest diversity/wildlife) as sub-group headings (docs/assessments.md, “What Forests adds”). The words the paper capitalizes for emphasis are in lower case here, in the section titles and the Review prompts.",
+      "“List the main tree species” has six numbered lines on paper, inside Species mix; here it is its own list, “Main tree species”, right after Species mix, taking as many species as needed. The example (“Ponderosa pine”) is Groundwork’s, from the reading.",
+      "Worksheet 2’s columns are printed “Already present” and “Not applicable”. They are the same answers as Wildlife’s and Pastures’ “Ongoing” and “N/A or not feasible”, saved the same way; this worksheet shows its own column headings (columnLabels).",
+      "Worksheet 1 has two near-duplicate rows — “Tree density is high; tree crowns overlap” under Wildfire risk and “Tree density is very high; tree crowns overlap” under Tree health. Both are kept, as printed.",
+      "Worksheet 2’s “Design/maintain access roads to meet fire suppression vehicle” is cut short on the page; it is completed as “…fire suppression vehicle standards”, the reading’s wording (p. 5).",
+      "The Review prompts drop “Use extra paper as necessary”, the worksheet’s full title, and “below”, which pointed at the paper’s numbered lines. The Results prompt drops “below” too. The worksheets’ “Use extra paper if necessary” is dropped, since every row has a note.",
+      "Related guidelines: Streams and Riparian Areas is cited by number (p. 2); fire and wildlife are “other publications in this series” (pp. 5 and 7), given here as EM 9247 and EM 9250. This guideline prints EM 9244’s subtitle as “Clean Water, Healthy Habitat”; EM 9244 itself says “Clean Water, Diverse Habitat”, used here.",
+      "The Pacific Northwest Weed Management Handbook, cited in the reading (p. 4), is added to the references.",
+      "Links printed without “https://” have it added; a link broken across lines (the American Forest Foundation’s) is joined. Otherwise links are as printed (2019).",
+      "Aspect is changed from the paper. “Slopes face SE to W” and “Slopes face NW to E” are replaced by “Slope aspect”, as many slopes as the land has, each from one direction to another, so any aspect can be recorded. “Aspect is flat” is as printed.",
+      "All other labels are as printed, including punctuation.",
+      "Links marked \"from\": \"course-2026\" are not in the printed guideline: they come from the 2026 Land Steward Training Canvas course's resource libraries and class pages, checked and placed on 2026-11-12 (docs/sources.md). Moved links are stored at their current address."
+    ]
+  },
+  "about": {
+    "summary": "A forest or woodland of any size — a backyard woodlot or hundreds of acres, oak woodland or mixed conifer — can be managed for wildlife, timber, recreation or restoration, and there is no one right way. Whatever your goals, the practices in this guideline protect water quality, keep soils productive, hold back invasive weeds, reduce the threat of fire and keep trees healthy. It helps you take stock of your woods and of how you care for them.",
+    "steps": [
+      "Read the guideline (link below). It covers protecting water quality, keeping soils healthy, managing invasive weeds, reducing the threat of fire, tree and stand health, timber harvesting, reforestation, wildlife habitat, and the Oregon Forest Practices Act.",
+      "Walk your woods with Worksheet 1 to assess their condition, then review the concerns and healthy conditions you found.",
+      "Use Worksheet 2 to assess your current management practices and spot areas to improve.",
+      "Summarize your goals, main findings and follow-up actions for your plan."
+    ],
+    "help": "If you have questions, contact your local Extension office, Soil and Water Conservation District, watershed council, Oregon Department of Fish and Wildlife office, the Oregon Department of Forestry or other local resources."
+  },
+  "worksheets": [
+    {
+      "id": "resource",
+      "title": "Worksheet 1: Resource assessment for forests and woodlands",
+      "instructions": "Use this checklist of characteristics to assess the current condition of your forest or woodland.",
+      "sections": [
+        {
+          "id": "species-mix",
+          "title": "Species mix",
+          "scale": "yes-no",
+          "rows": [
+            { "id": "conifer-forest", "label": "Conifer forest (conifers >70% of trees)", "reads": "describes" },
+            { "id": "conifer-hardwood-mix", "label": "Mix of conifers and hardwoods", "reads": "describes" },
+            { "id": "hardwood-forest", "label": "Hardwood forest (hardwoods >70% of trees)", "reads": "describes" },
+            { "id": "oak-woodland", "label": "Oak woodland", "reads": "describes" },
+            { "id": "trees-and-brush", "label": "Mix of trees and brush", "reads": "describes" },
+            { "id": "species-mix-other", "label": "Other", "reads": "describes", "writeIn": true }
+          ]
+        },
+        {
+          "id": "main-tree-species",
+          "kind": "records",
+          "title": "Main tree species",
+          "instructions": "List the main tree species.",
+          "fields": [{ "id": "species", "label": "Tree species", "example": "Ponderosa pine" }]
+        },
+        {
+          "id": "slope-aspect",
+          "kind": "records",
+          "title": "Slope aspect",
+          "instructions": "Add a row for each slope on the land. If a slope faces one direction, leave “To” blank.",
+          "fields": [
+            { "id": "from", "label": "Slope faces", "options": ["N", "NE", "E", "SE", "S", "SW", "W", "NW"] },
+            { "id": "to", "label": "To", "options": ["N", "NE", "E", "SE", "S", "SW", "W", "NW"] }
+          ]
+        },
+        {
+          "id": "aspect",
+          "title": "Aspect",
+          "scale": "yes-no",
+          "rows": [{ "id": "aspect-flat", "label": "Aspect is flat", "reads": "describes" }]
+        },
+        {
+          "id": "terrain",
+          "title": "Terrain",
+          "scale": "yes-no",
+          "rows": [
+            { "id": "terrain-steep", "label": "Terrain is mostly steep (35% slopes or greater)", "reads": "describes" },
+            { "id": "terrain-flat-moderate", "label": "Terrain is mostly flat or with moderate slopes", "reads": "describes" },
+            { "id": "terrain-varied", "label": "Terrain is varied", "reads": "describes" }
+          ]
+        },
+        {
+          "id": "access",
+          "title": "Access",
+          "scale": "yes-no",
+          "rows": [
+            {
+              "id": "access-most",
+              "label": "I can access most of the property via roads, skid trails or trails",
+              "reads": "describes"
+            },
+            { "id": "access-limited", "label": "I can’t currently access some parts of my property", "reads": "describes" }
+          ]
+        },
+        {
+          "id": "concerns",
+          "title": "Are any of the following potential concerns present?",
+          "scale": "yes-no",
+          "rows": [
+            { "heading": "Soils" },
+            { "id": "bare-soil", "label": "Bare areas of soil on more than 10% of ground", "reads": "concern-if-yes" },
+            {
+              "id": "recent-erosion",
+              "label": "Evidence of recent soil erosion (surface, rills, gullies, etc.)",
+              "reads": "concern-if-yes"
+            },
+            {
+              "id": "soil-compaction",
+              "label": "Excessive soil compaction (more than 10% of area compacted)",
+              "reads": "concern-if-yes"
+            },
+            { "heading": "Roads/water quality" },
+            { "id": "roads-eroding", "label": "Roads or skid trails are steep and eroding", "reads": "concern-if-yes" },
+            { "id": "culverts-undersized", "label": "Culverts undersized and prone to plugging up", "reads": "concern-if-yes" },
+            { "id": "many-stream-crossings", "label": "Roads cross streams in many places", "reads": "concern-if-yes" },
+            { "id": "roads-drain-to-streams", "label": "Roads or ditches drain directly to streams", "reads": "concern-if-yes" },
+            { "heading": "Streams" },
+            {
+              "id": "streams-unbuffered",
+              "label": "Streams have no tree buffer, are directly exposed to the sun",
+              "reads": "concern-if-yes"
+            },
+            { "heading": "Invasive weeds" },
+            { "id": "weeds-numerous", "label": "Numerous noxious or invasive weeds present", "reads": "concern-if-yes" },
+            { "heading": "Wildfire risk" },
+            { "id": "excess-ground-fuels", "label": "Excessive slash or ground fuels present", "reads": "concern-if-yes" },
+            { "id": "excess-ladder-fuels", "label": "Excessive ladder fuels present", "reads": "concern-if-yes" },
+            { "id": "density-high", "label": "Tree density is high; tree crowns overlap", "reads": "concern-if-yes" },
+            { "heading": "Tree health" },
+            { "id": "density-very-high", "label": "Tree density is very high; tree crowns overlap", "reads": "concern-if-yes" },
+            { "id": "recent-mortality", "label": "A lot of trees have died recently", "reads": "concern-if-yes" },
+            { "id": "dieback", "label": "Trees show evidence of recent branch or top dieback", "reads": "concern-if-yes" },
+            { "id": "low-vigor", "label": "Many trees have low vigor (poor crown ratios)", "reads": "concern-if-yes" },
+            { "heading": "Forest diversity/wildlife" },
+            { "id": "lacks-undergrowth", "label": "Forest lacks undergrowth", "reads": "concern-if-yes" },
+            {
+              "id": "few-snags-logs",
+              "label": "There are few large dead trees, or snags, or downed logs",
+              "reads": "concern-if-yes"
+            }
+          ]
+        },
+        {
+          "id": "healthy-conditions",
+          "title": "Are any of the following healthy conditions present?",
+          "scale": "yes-no",
+          "rows": [
+            { "heading": "Soils" },
+            { "id": "soils-deep", "label": "Soils are deep, uncompacted, have cover of duff and litter", "reads": "good-if-yes" },
+            { "heading": "Roads/water quality" },
+            { "id": "roads-good-drainage", "label": "Roads/skid trails have good drainage, are not eroded", "reads": "good-if-yes" },
+            { "id": "roads-no-sediment", "label": "Roads do not drain sediment directly to creeks", "reads": "good-if-yes" },
+            { "heading": "Streams" },
+            { "id": "streams-clear", "label": "Streams run clear except during storms", "reads": "good-if-yes" },
+            {
+              "id": "streams-buffered",
+              "label": "Streams have adequate buffers of trees and other vegetation",
+              "reads": "good-if-yes"
+            },
+            { "heading": "Invasive weeds" },
+            { "id": "weed-free", "label": "Property is largely free of invasive weeds", "reads": "good-if-yes" },
+            { "heading": "Wildfire risk" },
+            { "id": "fire-resistant-trees", "label": "Large, fire-resistant trees are present", "reads": "good-if-yes" },
+            { "id": "fuels-light", "label": "Surface and ladder fuels are light or discontinuous", "reads": "good-if-yes" },
+            { "heading": "Tree health" },
+            {
+              "id": "crown-ratios",
+              "label": "Larger, dominant trees have adequate (>1/3) live crown ratios",
+              "reads": "good-if-yes"
+            },
+            {
+              "id": "forest-diverse",
+              "label": "The forest is diverse: there is a mix of tree species, sizes and ages",
+              "reads": "good-if-yes"
+            },
+            { "id": "not-overly-dense", "label": "The forest is not overly dense", "reads": "good-if-yes" },
+            {
+              "id": "mortality-scattered",
+              "label": "Recent mortality is scattered or confined to a few small areas",
+              "reads": "good-if-yes"
+            },
+            { "heading": "Forest diversity/wildlife" },
+            { "id": "dead-wood-abundant", "label": "Dead wood (snags and downed logs) is abundant", "reads": "good-if-yes" },
+            { "id": "habitat-features", "label": "Brush patches and other habitat features present", "reads": "good-if-yes" },
+            { "id": "wildlife-use", "label": "Signs of current wildlife use", "reads": "good-if-yes" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "management",
+      "title": "Worksheet 2: Management activity assessment for forests and woodlands",
+      "instructions": "Use the checklist of management practices below to identify activities you incorporate in your forest and woodlands management.",
+      "columnLabels": { "ongoing": "Already present", "na": "Not applicable" },
+      "sections": [
+        {
+          "id": "protect-water-quality",
+          "title": "Protect water quality",
+          "scale": "practice",
+          "rows": [
+            { "id": "forested-stream-buffer", "label": "Maintain a forested buffer around streams, including seasonal streams" },
+            { "id": "no-equipment-in-streams", "label": "Avoid using heavy equipment in streambeds and riparian zones" },
+            {
+              "id": "roads-away-from-streams",
+              "label": "As much as possible, keep roads and skid trails away from streamside areas"
+            },
+            {
+              "id": "roads-minimize-runoff",
+              "label": "Design, construct and maintain roads/trails to minimize runoff and sedimentation"
+            },
+            { "id": "size-culverts", "label": "Minimize stream crossings and size culverts for peak flows" },
+            { "id": "herbicide-label", "label": "If using herbicides, follow the label; avoid drift into water" },
+            { "id": "maintain-cover", "label": "Maintain adequate tree, shrub, herbaceous cover" },
+            {
+              "id": "monitor-runoff",
+              "label": "Periodically monitor roads, skid trails and disturbed areas for runoff and erosion"
+            },
+            { "id": "restore-eroding", "label": "Restore eroding areas by planting, seeding, installing check dams, etc." }
+          ]
+        },
+        {
+          "id": "keep-soils-healthy",
+          "title": "Keep soils healthy",
+          "scale": "practice",
+          "rows": [
+            {
+              "id": "minimize-disturbance",
+              "label": "Minimize soil disturbance, compaction and displacement in management activities"
+            },
+            { "id": "equipment-on-trails", "label": "Keep heavy equipment on roads and predesignated skid trails" },
+            { "id": "revegetate-quickly", "label": "Reforest/revegetate disturbed areas as quickly as possible" },
+            { "id": "balance-litter-slash", "label": "Balance retention of litterfall and slash for nutrition with fire concerns" }
+          ]
+        },
+        {
+          "id": "manage-weeds",
+          "title": "Prevent and manage invasive weeds",
+          "scale": "practice",
+          "rows": [
+            { "id": "monitor-weeds", "label": "Monitor occurrence of noxious weeds; focus on roadsides and disturbed areas" },
+            {
+              "id": "ipm-weeds",
+              "label": "Manage/eradicate noxious weeds using appropriate integrated pest management methods"
+            },
+            {
+              "id": "prevent-introductions",
+              "label": "Prevent new weed introductions via vehicles, equipment and contaminated material"
+            }
+          ]
+        },
+        {
+          "id": "reduce-fire-threat",
+          "title": "Reduce the threat of fire",
+          "scale": "practice",
+          "rows": [
+            { "id": "fire-access-roads", "label": "Design/maintain access roads to meet fire suppression vehicle standards" },
+            {
+              "id": "reduce-surface-fuels",
+              "label": "Minimize and reduce continuity of high-risk surface fuels; treat excess slash"
+            },
+            { "id": "reduce-ladder-fuels", "label": "Reduce ladder fuels by thinning and pruning" },
+            { "id": "break-crown-continuity", "label": "Break up crown continuity by creating openings in stand" },
+            { "id": "retain-fire-resistant", "label": "Where possible, retain larger trees of the most fire-resistant species" },
+            { "id": "strategic-fuels", "label": "Focus fuels reduction in strategic locations" }
+          ]
+        },
+        {
+          "id": "healthy-trees",
+          "title": "Maintain healthy trees and forest",
+          "scale": "practice",
+          "rows": [
+            { "id": "assess-regularly", "label": "Assess condition of forest/woodland regularly" },
+            {
+              "id": "match-species",
+              "label": "Match tree species to site conditions; plant and thin to favor best-suited species"
+            },
+            { "id": "thin-dense", "label": "Thin overly dense stands or patches to appropriate levels" },
+            { "id": "retain-vigorous", "label": "In thinning, retain vigorous, high-quality trees of desired species" },
+            {
+              "id": "space-shade-intolerant",
+              "label": "Provide wider spacing around pines, oaks and other shade-intolerant species"
+            }
+          ]
+        },
+        {
+          "id": "reforestation",
+          "title": "Reforestation",
+          "scale": "practice",
+          "rows": [
+            { "id": "seed-zone", "label": "Choose site-adapted species of correct seed zone and elevation" },
+            { "id": "seedling-handling", "label": "Use proper seedling handling and planting techniques" },
+            { "id": "site-prep", "label": "Provide adequate site prep and follow-up care to ensure survival and growth" }
+          ]
+        },
+        {
+          "id": "wildlife-habitat",
+          "title": "Maintain and improve wildlife habitat",
+          "scale": "practice",
+          "rows": [
+            { "id": "inventory-habitat", "label": "Inventory for habitat features; monitor wildlife presence" },
+            { "id": "promote-habitat", "label": "Maintain/promote habitat for desired species" },
+            {
+              "id": "diverse-structure",
+              "label": "Promote diverse composition and structure. Remember “variety is the spice of life”"
+            },
+            { "id": "retain-snags", "label": "Retain some snags, down logs and decayed trees" }
+          ]
+        },
+        {
+          "id": "follow-the-rules",
+          "title": "Follow the rules",
+          "scale": "practice",
+          "rows": [
+            { "id": "follow-fpa", "label": "Follow Oregon Forest Practices Act regulations regarding forestry operations" },
+            { "id": "notification", "label": "Submit a Notification of Operations prior to forestry operations" }
+          ]
+        }
+      ]
+    }
+  ],
+  "review": {
+    "afterWorksheet": "resource",
+    "concerns": {
+      "prompt": "Review your responses to Worksheet 1. Are there areas of concern or that require improvement? List the most important ones.",
+      "prioritize": true
+    },
+    "healthy": { "prompt": "Review healthy conditions present. List the most significant ones." },
+    "investigate": { "prompt": "Review the items marked “not sure” on Worksheet 1. List topics to investigate further." }
+  },
+  "conditionsWorksheet": "resource",
+  "results": {
+    "prompt": "Review the results of Worksheets 1 & 2. Consider any resource concerns and healthy conditions identified in Worksheet 1, and practices that you checked in the “Need to do” and “Consider” columns in Worksheet 2. What are the most important potential follow-up actions? List and briefly describe these."
+  },
+  "relatedGuidelines": [
+    {
+      "publication": "EM 9244",
+      "title": "Streams and Riparian Areas: Clean Water, Diverse Habitat",
+      "url": "https://catalog.extension.oregonstate.edu/em9244"
+    },
+    {
+      "publication": "EM 9247",
+      "title": "The Home Ignition Zone: Protecting Your Property from Wildfire",
+      "url": "https://catalog.extension.oregonstate.edu/em9247"
+    },
+    {
+      "publication": "EM 9250",
+      "title": "Wildlife Habitat: Nurturing a Diverse Mix of Flora and Fauna",
+      "url": "https://catalog.extension.oregonstate.edu/em9250"
+    }
+  ],
+  "references": [
+    {
+      "title": "What are Forestry Best Management Practices?",
+      "source": "SUNY College of Forestry and Environmental Science",
+      "url": "https://www.esf.edu/pubprog/forestmanage/"
+    },
+    {
+      "title": "Forestry Best Management Practices",
+      "source": "American Forest Foundation",
+      "url": "https://mylandplan.org/content/forestry-best-management-practices-0"
+    },
+    {
+      "title": "Oregon Forest Practices Act",
+      "source": "Oregon Department of Forestry",
+      "url": "https://www.oregon.gov/ODF/Working/Pages/FPA.aspx"
+    },
+    {
+      "title": "Oregon’s Forest Protection Laws: An Illustrated Manual, Third Edition",
+      "source": "Oregon Forest Resources Institute",
+      "url": "https://oregonforests.org/pub/oregons-forest-protection-laws-illustrated-manual"
+    },
+    { "title": "Pacific Northwest Weed Management Handbook", "url": "https://pnwhandbooks.org/weed" },
+    {
+      "title": "Oregon Forest Management Planning: Woodland Discovery",
+      "source": "Oregon State University Extension",
+      "url": "https://blogs.oregonstate.edu/forestplanning/",
+      "from": "course-2026"
+    },
+    {
+      "title": "Oregon Forest Management Planning: Resources",
+      "source": "Oregon State University Extension",
+      "url": "https://blogs.oregonstate.edu/forestplanning/resources/",
+      "from": "course-2026"
+    },
+    {
+      "title": "3 Surprising Ways Water Depends on Healthy Forests",
+      "source": "World Resources Institute",
+      "url": "https://www.wri.org/insights/3-surprising-ways-water-depends-healthy-forests",
+      "from": "course-2026"
+    },
+    {
+      "title": "The Role of Trees and Forests in Healthy Watersheds",
+      "source": "Penn State Extension",
+      "url": "https://extension.psu.edu/the-role-of-trees-and-forests-in-healthy-watersheds",
+      "from": "course-2026"
+    },
+    {
+      "title": "Keeping Your Forest Soils Healthy and Productive",
+      "source": "Washington State University Extension",
+      "url": "https://pubs.extension.wsu.edu/product/keeping-your-forest-soils-healthy-and-productive/",
+      "from": "course-2026"
+    },
+    {
+      "title": "Best Management Practices for Maintaining Soil Productivity in the Douglas-fir Region (EM 9023)",
+      "source": "Oregon State University Extension",
+      "url": "https://catalog.extension.oregonstate.edu/em9023",
+      "from": "course-2026"
+    },
+    {
+      "title": "Know Your Forest: Weeds and Invasive Plants",
+      "source": "Oregon Forest Resources Institute",
+      "url": "https://knowyourforest.org/education/climate-fire-and-forest-health/weeds-and-invasive-plants",
+      "from": "course-2026"
+    },
+    {
+      "title": "Noxious Weed Control",
+      "source": "Oregon Department of Agriculture",
+      "url": "https://www.oregon.gov/oda/weeds/pages/default.aspx",
+      "from": "course-2026"
+    },
+    {
+      "title": "Know Your Forest: Forest Health",
+      "source": "Oregon Forest Resources Institute",
+      "url": "https://knowyourforest.org/education/climate-fire-and-forest-health/forest-health",
+      "from": "course-2026"
+    },
+    {
+      "title": "Competition and Density in Woodland Stands (EM 9206)",
+      "source": "Oregon State University Extension",
+      "url": "https://catalog.extension.oregonstate.edu/em9206",
+      "from": "course-2026"
+    },
+    {
+      "title": "Know Your Forest: Reducing Fire Hazards",
+      "source": "Oregon Forest Resources Institute",
+      "url": "https://knowyourforest.org/education/climate-fire-and-forest-health/reducing-fire-hazards",
+      "from": "course-2026"
+    },
+    {
+      "title": "Fire-Resistant Plants for Home Landscapes (PNW 590)",
+      "source": "Pacific Northwest Extension",
+      "url": "https://catalog.extension.oregonstate.edu/pnw590",
+      "from": "course-2026"
+    },
+    {
+      "title": "Know Your Forest: Planting Trees",
+      "source": "Oregon Forest Resources Institute",
+      "url": "https://knowyourforest.org/education/get-started/planting-trees",
+      "from": "course-2026"
+    },
+    {
+      "title": "Establishing and Managing Forest Trees in Western Oregon",
+      "source": "Oregon Forest Resources Institute",
+      "url": "https://oregonforests.org/publication-library/establishing-and-managing-forest-trees-western-oregon",
+      "from": "course-2026"
+    },
+    {
+      "title": "Sources of Native Forest Nursery Seedlings",
+      "source": "Oregon Department of Forestry",
+      "url": "https://www.oregon.gov/ODF/Documents/WorkingForests/seedling-catalog.pdf",
+      "from": "course-2026"
+    },
+    { "title": "My Land Plan", "source": "American Forest Foundation", "url": "https://www.mylandplan.org/", "from": "course-2026" },
+    {
+      "title": "Know Your Forest: Learning Library",
+      "source": "Oregon Forest Resources Institute",
+      "url": "https://knowyourforest.org/education",
+      "from": "course-2026"
+    },
+    {
+      "title": "Forestry and Natural Resources Extension",
+      "source": "Oregon State University",
+      "url": "https://www.forestry.oregonstate.edu/extension",
+      "from": "course-2026"
+    }
+  ],
+  "videos": [
+    {
+      "title": "Native and Non-Native Insect Pests of Forest Trees: Diagnosis and Management",
+      "url": "https://www.youtube.com/watch?v=Vxi4qkbR6JM",
+      "from": "course-2026"
+    },
+    {
+      "title": "Forest Fact Break: Forestry and Water",
+      "source": "Oregon Forest Resources Institute",
+      "url": "https://www.youtube.com/watch?v=ac918NmQyqk",
+      "from": "course-2026"
+    },
+    {
+      "title": "Forest Water Quality, Part 1: Keeping Water Clean",
+      "source": "University of Idaho",
+      "url": "https://www.youtube.com/watch?v=dABUT1VRPTU",
+      "from": "course-2026"
+    },
+    { "title": "Healthy Soils Build Healthy Ecosystems", "url": "https://www.youtube.com/watch?v=Glf72lg1ocA", "from": "course-2026" },
+    {
+      "title": "Forest Fact Break: Wildfire",
+      "source": "Oregon Forest Resources Institute",
+      "url": "https://www.youtube.com/watch?v=zNoqpqbeJ3M",
+      "from": "course-2026"
+    },
+    {
+      "title": "How to Make Your Home and Property Firesafe",
+      "source": "Oregon Department of Forestry",
+      "url": "https://www.youtube.com/watch?v=Ufi3rFFh1MM",
+      "from": "course-2026"
+    }
+  ]
+}

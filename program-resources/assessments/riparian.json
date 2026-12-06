@@ -1,0 +1,245 @@
+{
+  "schemaVersion": 1,
+  "id": "riparian",
+  "publication": "EM 9244",
+  "title": "Streams and Riparian Areas: Clean Water, Diverse Habitat",
+  "shortTitle": "Streams and riparian areas",
+  "authors": "Rachel Werling and Max Bennett",
+  "published": "December 2019",
+  "url": "https://catalog.extension.oregonstate.edu/em9244",
+  "transcription": {
+    "source": "EM 9244, pages 2 and 5–9 (the course copy titled “Streams And Riparian Areas”)",
+    "notes": [
+      "Worksheet 1’s instructions read “assess your water systems” on both pages, carried over from Water Systems (EM 9243) — here “assess your streams and riparian areas”. “Use extra paper if necessary” is dropped from both worksheets’ instructions; lists here take as many lines as needed.",
+      "Worksheet 1: “Forest ractices rules” — corrected to “Forest practices rules”.",
+      "Worksheet 1’s review prints its prompts as headings under the checklist; here “Review your responses above” and “For the above questions” name Worksheet 1, since the Review is its own step. “List below” becomes “List them”.",
+      "The paper rates overall condition Excellent, Fair, Poor or Not sure — it prints no “Good”, so neither does the app here.",
+      "Worksheet 2 has no section heading above its practices on paper; “Management practices” is Groundwork’s, so the section has a title. Its “Create and maintain a vegetated buffer strip”, “Keep yard waste and other contaminants out”, “Leave it natural” and “Manage livestock and grazing to minimize impacts” read like headings, but the paper gives them answer boxes and the course’s filled-in example ticks them, so they are answerable rows here.",
+      "Worksheet 2’s first column is “Already present/doing” and its last “N/A or not feasible”.",
+      "“Others (navigation?)” and “Other rules” are write-in rows, so the user can say which.",
+      "“Livestock grazing in or near riparian zone” sits under Beneficial uses, so it describes the stream rather than reading as a concern.",
+      "The “3 easy steps” point to Worksheet 1 on page 6 and Worksheet 2 on page 8; the page numbers are left out here.",
+      "Related guidelines: Forests and Woodlands is cited by number (p. 3, printed “Forest and Woodlands”); pastures is “pasture guidelines in the Rural Resource Series” (p. 4), given here as EM 9303. “See other publications in this series” for road design (p. 4) names none, so nothing is added for it.",
+      "References: addresses are printed without “https://”, which is added. The Extension Foundation address’s printed ending, “#.VdzNBUa1Z1A”, is a page-tracking fragment and is dropped.",
+      "Links marked \"from\": \"course-2026\" are not in the printed guideline: they come from the 2026 Land Steward Training Canvas course's resource libraries and class pages, checked and placed on 2026-11-12 (docs/sources.md). Moved links are stored at their current address."
+    ]
+  },
+  "about": {
+    "summary": "The strip of land along a stream — its riparian area — does more for water quality and wildlife than almost any other part of a property: its plants slow erosion, filter runoff, shade the water and shelter wildlife. This guideline covers keeping a vegetated buffer, keeping waste and chemicals out, leaving natural features in place, managing livestock near the water, and the rules that apply. It helps you take stock of your stream and decide what to do next.",
+    "steps": [
+      "Read the guideline (link below). It covers vegetated buffer strips, keeping streams clean, leaving wildlife habitat and the stream’s natural course in place, culverts and roads, livestock and grazing, and the rules.",
+      "Use Worksheet 1 to assess the condition of your stream and riparian area, then review the concerns and beneficial conditions you found.",
+      "Use Worksheet 2 to assess your current management practices and spot areas to improve.",
+      "Summarize your goals, main findings and follow-up actions for your plan."
+    ],
+    "help": "If you have questions, contact your local county Extension office, Soil and Water Conservation District, watershed council, state or federal Fish and Wildlife officials, watermaster, or other local resources. Most activities in and near streams are regulated, so check the rules for your area before starting any work."
+  },
+  "worksheets": [
+    {
+      "id": "resource",
+      "title": "Worksheet 1: Resource assessment for streams and riparian areas",
+      "instructions": "Use this checklist of characteristics to assess your streams and riparian areas.",
+      "sections": [
+        {
+          "id": "stream-type",
+          "title": "Stream type: What is your stream like?",
+          "scale": "yes-no",
+          "rows": [
+            { "id": "type-perennial", "label": "Runs all year (perennial)", "reads": "describes" },
+            { "id": "type-intermittent", "label": "Runs seasonally (intermittent)", "reads": "describes" },
+            { "id": "type-ephemeral", "label": "Has defined channel but only runs during a storm event (ephemeral)", "reads": "describes" }
+          ]
+        },
+        {
+          "id": "beneficial-uses",
+          "title": "Beneficial uses: Is your stream used for/by these?",
+          "scale": "yes-no",
+          "rows": [
+            { "id": "use-fish", "label": "Fish-bearing", "reads": "describes" },
+            { "id": "use-wildlife", "label": "Other wildlife", "reads": "describes" },
+            { "id": "use-irrigation", "label": "Irrigation", "reads": "describes" },
+            { "id": "use-domestic", "label": "Domestic use", "reads": "describes" },
+            { "id": "use-recreation", "label": "Recreation", "reads": "describes" },
+            { "id": "use-livestock", "label": "Livestock grazing in or near riparian zone", "reads": "describes" },
+            { "id": "use-other", "label": "Others (navigation?)", "reads": "describes", "writeIn": true }
+          ]
+        },
+        {
+          "id": "vegetation",
+          "title": "Riparian vegetation/buffer strip: Are these beneficial conditions present?",
+          "scale": "yes-no",
+          "rows": [
+            { "id": "diverse-cover", "label": "Diverse, dense cover of trees, shrubs, and other plants along stream", "reads": "good-if-yes" },
+            { "id": "buffer-width", "label": "Width of buffer is adequate (meets regulations, provides functions critical for beneficial uses)", "reads": "good-if-yes" },
+            { "id": "stream-shaded", "label": "Stream is shaded", "reads": "good-if-yes" },
+            { "id": "woody-material", "label": "Woody material present (logs and sticks, debris jams)", "reads": "good-if-yes" },
+            { "id": "wildlife-signs", "label": "Wildlife or signs of wildlife present", "reads": "good-if-yes" }
+          ]
+        },
+        {
+          "id": "water-quality",
+          "title": "Water quality: Are any of these concerns present?",
+          "scale": "yes-no",
+          "rows": [
+            { "id": "signs-of-pollution", "label": "Obvious signs of pollution (oil, odor, etc.) in water", "reads": "concern-if-yes" },
+            { "id": "muddy-after-storms", "label": "Water is muddy during or after storms", "reads": "concern-if-yes" },
+            { "id": "muddy-without-storms", "label": "Water is muddy even in the absence of storms", "reads": "concern-if-yes" },
+            { "id": "heavy-algae", "label": "Heavy algae growth", "reads": "concern-if-yes" },
+            { "id": "runoff-into-stream", "label": "Muddy/polluted runoff from adjacent land directly into stream", "reads": "concern-if-yes" }
+          ]
+        },
+        {
+          "id": "streamside",
+          "title": "Streamside area: Are any of these concerns present?",
+          "scale": "yes-no",
+          "rows": [
+            { "id": "eroding-banks", "label": "Steep, eroding banks", "reads": "concern-if-yes" },
+            { "id": "invasive-species", "label": "Problems with invasive species", "reads": "concern-if-yes" },
+            { "id": "bare-soil", "label": "Bare areas of soil in floodplain", "reads": "concern-if-yes" },
+            { "id": "lawn-to-edge", "label": "Lawn mowed down to edge of bank or streamside", "reads": "concern-if-yes" },
+            { "id": "waste-in-floodplain", "label": "Waste material (raked grass, manure, junk) present in floodplain", "reads": "concern-if-yes" },
+            { "id": "stream-incised", "label": "Stream is incised (down-cut in the landscape, does not spread out in floodplain at high flows)", "reads": "concern-if-yes" }
+          ]
+        },
+        {
+          "id": "infrastructure",
+          "title": "Infrastructure: Check for these potential concerns",
+          "scale": "yes-no",
+          "rows": [
+            { "id": "buildings-floodplain", "label": "Buildings in floodplain", "reads": "concern-if-yes" },
+            { "id": "buildings-meander", "label": "Buildings in meander zone", "reads": "concern-if-yes" },
+            { "id": "bridges-inadequate", "label": "Bridges not adequate for stream flow", "reads": "concern-if-yes" },
+            { "id": "culverts-inadequate", "label": "Culverts not adequate for stream flow", "reads": "concern-if-yes" },
+            { "id": "culverts-fish-barrier", "label": "Culverts not adequate for fish passage (fish barriers)", "reads": "concern-if-yes" }
+          ]
+        },
+        {
+          "id": "rules-apply",
+          "title": "Follow the rules: Which apply to your stream or riparian area?",
+          "scale": "yes-no",
+          "rows": [
+            { "id": "applies-county-city", "label": "County and/or city ordinance", "reads": "describes" },
+            { "id": "applies-agricultural", "label": "Agricultural use rules", "reads": "describes" },
+            { "id": "applies-forest", "label": "Forest practices rules", "reads": "describes" },
+            { "id": "applies-other", "label": "Other rules", "reads": "describes", "writeIn": true }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "management",
+      "title": "Worksheet 2: Management activity assessment for streams and riparian areas",
+      "instructions": "Use the checklist of management practices below to identify activities you incorporate in your stream and riparian areas. This is a checklist of things to consider; be sure to know which specific regulations apply to your activity in your area.",
+      "columnLabels": { "ongoing": "Already present/doing" },
+      "sections": [
+        {
+          "id": "practices",
+          "title": "Management practices",
+          "scale": "practice",
+          "rows": [
+            { "id": "maintain-buffer", "label": "Create and maintain a vegetated buffer strip" },
+            { "id": "leave-native-vegetation", "label": "Leave native riparian vegetation intact" },
+            { "id": "remove-invasives", "label": "Remove invasive species, such as blackberries" },
+            { "id": "reestablish-trees", "label": "Re-establish trees and shrubs if appropriate for site" },
+            { "id": "no-bare-soil", "label": "Leave no bare soil; plant native grasses, forbs, etc., in bare areas" },
+            { "id": "no-lawn-in-buffer", "label": "Don’t maintain lawns or remove native vegetation within the buffer" },
+            { "id": "native-recolonize", "label": "Allow native species to re-colonize riparian zone" },
+            { "id": "keep-waste-out", "label": "Keep yard waste and other contaminants out" },
+            { "id": "no-debris-on-bank", "label": "Don’t pile or deposit leaves & other debris on bank or in stream" },
+            { "id": "compost-away", "label": "Locate compost piles and other organic material away from riparian zones" },
+            { "id": "avoid-chemicals", "label": "Avoid application of pesticides/fertilizer in riparian zones" },
+            { "id": "keep-manure-out", "label": "Keep animal waste/manure out of riparian/aquatic zone" },
+            { "id": "leave-it-natural", "label": "Leave it natural" },
+            { "id": "respect-meander-zone", "label": "Respect the meander zone (infrastructure kept out of meander zone)" },
+            { "id": "avoid-building", "label": "Avoid building in the riparian zone/next to stream" },
+            { "id": "size-culverts-bridges", "label": "Size culverts and bridges to accommodate high flows and allow fish passage" },
+            { "id": "keep-woody-material", "label": "Maintain logs and other natural woody material in riparian/aquatic zone" },
+            { "id": "manage-grazing", "label": "Manage livestock and grazing to minimize impacts" },
+            { "id": "careful-grazing", "label": "Carefully manage grazing to avoid damaging streambanks and riparian plants" },
+            { "id": "consider-fencing", "label": "Consider fencing riparian zone" },
+            { "id": "avoid-muddy-runoff", "label": "Avoid direct runoff of muddy pastures or manure into stream" }
+          ]
+        },
+        {
+          "id": "rules-comply",
+          "title": "Follow the rules: Do your practices comply?",
+          "scale": "yes-no",
+          "rows": [
+            { "id": "comply-county-city", "label": "County and/or city riparian ordinance", "reads": "good-if-yes" },
+            { "id": "comply-agricultural", "label": "Agricultural water quality management rules", "reads": "good-if-yes" },
+            { "id": "comply-forest", "label": "Forest practices rules", "reads": "good-if-yes" },
+            { "id": "comply-city", "label": "City rules", "reads": "good-if-yes" }
+          ]
+        }
+      ]
+    }
+  ],
+  "review": {
+    "afterWorksheet": "resource",
+    "concerns": {
+      "prompt": "Review your responses to Worksheet 1. Are there areas of concern or that require improvement? List them.",
+      "prioritize": false
+    },
+    "healthy": {
+      "prompt": "Review which beneficial conditions are present."
+    },
+    "overallCondition": {
+      "prompt": "How would you characterize the overall condition of your stream and riparian area?",
+      "choices": ["excellent", "fair", "poor", "not-sure"]
+    },
+    "investigate": {
+      "prompt": "Review the column “Not sure” on Worksheet 1. List topics to investigate further."
+    }
+  },
+  "conditionsWorksheet": "resource",
+  "results": {
+    "prompt": "Review the results of Worksheets 1 and 2. Consider any resource concerns and healthy conditions identified in Worksheet 1, and practices that you checked in the “Need to do” and “Consider” columns in Worksheet 2. What are the most important potential follow-up actions? List and briefly describe these."
+  },
+  "relatedGuidelines": [
+    { "publication": "EM 9245", "title": "Forests and Woodlands: Protecting an Ecosystem", "url": "https://catalog.extension.oregonstate.edu/em9245" },
+    { "publication": "EM 9303", "title": "Pastures: Stewarding a Working Landscape", "url": "https://catalog.extension.oregonstate.edu/em9303" }
+  ],
+  "references": [
+    {
+      "title": "Riparian Systems",
+      "source": "USDA Natural Resources Conservation Service",
+      "url": "https://www.nrcs.usda.gov/Internet/FSE_DOCUMENTS/nrcs143_010137.pdf"
+    },
+    {
+      "title": "Riparian Health: Evaluating the Health of Riparian Areas, an Overview",
+      "source": "Extension Foundation",
+      "url": "https://www.extension.org/pages/55552/riparian-health-evaluating-the-health-of-riparian-areas-an-overview"
+    },
+    {
+      "title": "Polluted Runoff: Nonpoint Source Pollution",
+      "source": "Environmental Protection Agency",
+      "url": "https://water.epa.gov/polwaste/nps/wetlands.cfm"
+    },
+    {
+      "title": "The National Pollutant Discharge Elimination System: an Oregon NPDES pesticide general permit is required for certain pesticide applications in, over, or near water",
+      "source": "Oregon Department of Agriculture; contact the Oregon Department of Environmental Quality for information",
+      "url": "https://oregon.gov/oda/programs/Pesticides/Water/Pages/NPDES.aspx"
+    },
+    {
+      "title": "Guide to Oregon Permits in Riparian Areas (verify the most up-to-date regulations with the proper governing body)",
+      "source": "Oregon Department of State Lands",
+      "url": "https://oregon.gov/dsl/WW/Documents/water_related_permits_user_guide_2012.pdf"
+    },
+    {
+      "title": "Restoring Riparian Habitats in Southern Oregon and Northern California: A Guide for Private Landowners",
+      "source": "Klamath Bird Observatory and Lomakatsi Restoration Project",
+      "url": "https://avianknowledgenorthwest.net/wp-content/uploads/2021/02/KBO-and-LRP-2020-Riparian-Landowner-Guide_low-res.pdf",
+      "from": "course-2026"
+    },
+    {
+      "title": "Streams and Steep Slopes Mapping Tool",
+      "source": "Oregon Department of Forestry",
+      "url": "https://geo.maps.arcgis.com/apps/webappviewer/index.html?id=dde877f74cf84fdba53bd4b57204c2fe",
+      "from": "course-2026"
+    }
+  ],
+  "videos": [
+    { "title": "Riparian Forest Restoration", "url": "https://www.youtube.com/watch?v=4J8TbwGVMYs", "from": "course-2026" },
+    { "title": "Repairing Watersheds: How We Fix the World, with Andrew Millison", "url": "https://www.youtube.com/watch?v=g2xc8LJVRyk", "from": "course-2026" }
+  ]
+}

@@ -1,0 +1,334 @@
+{
+  "schemaVersion": 1,
+  "id": "economics",
+  "publication": "EM 9315",
+  "title": "Economics and Enterprise: Financial Considerations of Rural Life",
+  "shortTitle": "Economics and enterprise",
+  "authors": "Rachel Werling and Max Bennett",
+  "published": "June 2021",
+  "url": "https://catalog.extension.oregonstate.edu/em9315",
+  "transcription": {
+    "source": "EM 9315, pages 2 and 7–11 (course copy 9ECONOMICSem9315.pdf)",
+    "notes": [
+      "The paper has one worksheet and no review page, so this guideline has no Review step. The worksheet’s closing “Summary” list is the Summary’s follow-up actions (docs/assessments.md).",
+      "“Personal resources” has no answer columns on paper; its questions are written answers, with a box for each printed sub-point (docs/assessments.md, “What Economics adds”).",
+      "“Natural resources” rows link to the matching assessments; “Water/stream” links to both Water systems and Streams.",
+      "Goal questions and example goals are from “Defining your economic goals” (p. 8). The “Land resources” and “Personal resources” bullets there repeat the worksheet’s own sections and are left out.",
+      "Typos fixed: “Land charactistics and resources” → “Land characteristics and resources”; “maintenace” → “maintenance”.",
+      "Trailing colons on fill-in labels (“Water/stream:”, “Other:”) are dropped; the row’s note takes the writing. “Use extra paper if necessary” is dropped from the instructions, since notes have room.",
+      "The Summary prompt drops “below”, which pointed at the paper’s numbered lines.",
+      "The Soil guideline is cited on p. 5 as “EM 9394” with the link catalog.extension.edu/em9304; it is EM 9304, and the related-guideline link uses the working catalog address.",
+      "Two printed references are left out because their addresses now lead to unrelated sites (checked 2026-10-19): “Ties to the Land: succession planning for forest owners” (OSU, tiestotheland.org — now an online poker site) and “Farmer to Farmer Podcast” (farmertofarmerpodcast.com/episodes — now a recipe site).",
+      "Links printed without “https://” have it added; a link broken across lines (the alternative crops list) is joined. Otherwise links are as printed (2021).",
+      "All other labels are as printed, including punctuation.",
+      "Links marked \"from\": \"course-2026\" are not in the printed guideline: they come from the 2026 Land Steward Training Canvas course's resource libraries and class pages, checked and placed on 2026-11-12 (docs/sources.md). Moved links are stored at their current address."
+    ]
+  },
+  "about": {
+    "summary": "Whether your land is a quiet retreat, a family homestead or a farm business, economics are part of the picture. This guideline helps you work out what you want your land to do for you financially — from keeping a special tax assessment, to covering the costs of upkeep, to earning a living — and whether your land, your time and your finances can support it.",
+    "steps": [
+      "Read the guideline (link below). It covers zoning and special tax assessments, the costs of land management and ways to save, income from woodlands, farm and ranch enterprises, finding capital, and the future of your land through succession planning and conservation easements.",
+      "Use the worksheet to clarify the economic goals you have for your property. It asks you to look back over your other resource assessments for issues that affect those goals.",
+      "Summarize your goals, main findings and follow-up actions for your plan."
+    ],
+    "time": "This worksheet is done at a table, not outside — have your other resource assessments to hand.",
+    "help": "If you have questions, contact your local Extension office, Soil and Water Conservation District or other local resources."
+  },
+  "worksheets": [
+    {
+      "id": "resource",
+      "title": "Worksheet: Economics resource assessment",
+      "instructions": "Use this checklist to help clarify your economic goals for your land.",
+      "sections": [
+        {
+          "id": "values-and-vision",
+          "title": "Values and vision",
+          "scale": "yes-no",
+          "rows": [
+            { "heading": "How will my land create income?" },
+            {
+              "id": "income-natural-resources",
+              "label": "Income from natural resources (timber, nonforest products, etc.)",
+              "reads": "describes"
+            },
+            { "id": "income-agriculture", "label": "Income from agricultural products or business", "reads": "describes" },
+            { "id": "income-real-estate", "label": "Real estate investment or speculation", "reads": "describes" },
+            { "id": "income-other", "label": "Other", "reads": "describes", "writeIn": true },
+            { "heading": "Level of economic return desired" },
+            { "id": "money-not-an-issue", "label": "Money is not an issue or motivation", "reads": "describes" },
+            { "id": "retirement-plan", "label": "The value of the land is part of my retirement plan", "reads": "describes" },
+            {
+              "id": "offset-costs-nice",
+              "label": "Offsetting property management costs would be nice, but is not essential",
+              "reads": "describes"
+            },
+            { "id": "offset-costs-essential", "label": "Offsetting property management costs is essential", "reads": "describes" },
+            {
+              "id": "maintain-tax-status",
+              "label": "Need enough income to maintain tax status (farmland, forest, etc.)",
+              "reads": "describes"
+            },
+            { "id": "regular-income", "label": "Want to generate regular income from property", "reads": "describes" },
+            { "id": "periodic-income", "label": "Want to generate periodic income from property", "reads": "describes" },
+            { "id": "main-income", "label": "Farm or property business is a main source of income", "reads": "describes" },
+            { "id": "return-other", "label": "Other", "reads": "describes", "writeIn": true },
+            { "heading": "How does your enterprise relate to your quality of life and values?" },
+            { "id": "care-for-land", "label": "I want to take care of the land", "reads": "describes" },
+            { "id": "food-for-family", "label": "I want to grow food for my family", "reads": "describes" },
+            { "id": "food-for-community", "label": "I want to grow food for the community", "reads": "describes" },
+            { "id": "time-with-family", "label": "I want to spend time with my family", "reads": "describes" },
+            { "id": "own-boss", "label": "I want to be my own boss", "reads": "describes" },
+            { "id": "quality-other", "label": "Other", "reads": "describes", "writeIn": true },
+            { "heading": "What are your plans for the future of your land beyond your time?" },
+            { "id": "sell-land", "label": "I plan to sell land as real estate investment", "reads": "describes" },
+            { "id": "pass-to-family", "label": "I plan to pass the land or business on to family members", "reads": "describes" },
+            { "id": "succession-plan", "label": "I have a succession plan in place", "reads": "describes" },
+            { "id": "conservation-easement", "label": "I have a conservation easement created", "reads": "describes" },
+            { "id": "donate-land", "label": "I plan to donate the land", "reads": "describes" },
+            { "id": "future-other", "label": "Other", "reads": "describes", "writeIn": true }
+          ]
+        },
+        {
+          "id": "land-characteristics",
+          "title": "Land characteristics and resources",
+          "scale": "yes-no",
+          "rows": [
+            { "heading": "Are there any zoning or tax issues that affect your economic goals?" },
+            { "id": "zoning-questions", "label": "Zoning questions?", "reads": "concern-if-yes" },
+            { "id": "special-assessment", "label": "Special assessment?", "reads": "concern-if-yes" },
+            {
+              "id": "other-regulations",
+              "label": "Other regulations? (land use, farm, forest, food handling, liability?)",
+              "reads": "concern-if-yes"
+            },
+            { "id": "land-other", "label": "Other", "reads": "concern-if-yes", "writeIn": true }
+          ]
+        },
+        {
+          "id": "infrastructure",
+          "title": "Infrastructure",
+          "scale": "yes-no",
+          "rows": [
+            {
+              "id": "necessary-infrastructure",
+              "label": "Do you have the necessary infrastructure for your enterprise? List any new infrastructure needs here:",
+              "reads": "good-if-yes"
+            },
+            {
+              "id": "maintenance-upgrades",
+              "label": "Do you need to perform maintenance or upgrades? List here.",
+              "reads": "concern-if-yes"
+            }
+          ]
+        },
+        {
+          "id": "natural-resources",
+          "title": "Natural resources",
+          "scale": "yes-no",
+          "rows": [
+            {
+              "heading": "Review your assessments from the other Land Steward Rural Resource Guidelines. Are there any issues that pertain to your economic goals for your land? List them briefly below."
+            },
+            { "id": "issues-water", "label": "Water/stream", "reads": "concern-if-yes", "guidelines": ["water", "riparian"] },
+            { "id": "issues-forest", "label": "Forest/woodland", "reads": "concern-if-yes", "guidelines": ["forests"] },
+            { "id": "issues-wildfire", "label": "Wildfire preparation", "reads": "concern-if-yes", "guidelines": ["wildfire"] },
+            {
+              "id": "issues-wildlife",
+              "label": "Wildlife habitat or management",
+              "reads": "concern-if-yes",
+              "guidelines": ["wildlife"]
+            },
+            { "id": "issues-pasture", "label": "Pasture", "reads": "concern-if-yes", "guidelines": ["pastures"] },
+            { "id": "issues-soil", "label": "Soil", "reads": "concern-if-yes", "guidelines": ["soils"] },
+            { "id": "issues-other", "label": "Other", "reads": "concern-if-yes", "writeIn": true }
+          ]
+        },
+        {
+          "id": "personal-resources",
+          "kind": "questions",
+          "title": "Personal resources",
+          "questions": [
+            {
+              "id": "time-energy",
+              "label": "How much time/energy do you have to put into your enterprise?",
+              "parts": [
+                { "id": "time-energy-now", "label": "Currently" },
+                { "id": "time-energy-5-years", "label": "In five years" },
+                { "id": "time-energy-10-years", "label": "In 10 years" }
+              ]
+            },
+            {
+              "id": "physical-work",
+              "label": "Who will do the physical work on the property? (Fencing, mowing? Treating animals? Farm labor, etc.?)"
+            },
+            {
+              "id": "relationships",
+              "label": "Describe how your family or management relationships might influence how you manage your land/enterprise."
+            },
+            { "id": "financial-needs", "label": "What financial resources do you need for your enterprise?" },
+            {
+              "id": "financial-sources",
+              "label": "Where will you secure these resources?",
+              "parts": [
+                { "id": "sources-personal", "label": "Personal resources (savings, second job, etc.)" },
+                { "id": "sources-family", "label": "Family resources" },
+                { "id": "sources-borrowing", "label": "Borrowing/financing resources" }
+              ]
+            },
+            { "id": "business-plan", "label": "Do you have a current business plan?" }
+          ]
+        }
+      ]
+    }
+  ],
+  "conditionsWorksheet": "resource",
+  "results": {
+    "prompt": "Review your responses. What are the most important potential follow-up actions needed? List and briefly describe these. Summarize your findings in your management plan."
+  },
+  "goalPrompts": {
+    "questions": [
+      "What are your needs and values (personal, family, community, business)?",
+      "What are your income goals? Consider supplemental vs. whole income.",
+      "What are your stewardship values?"
+    ],
+    "examples": [
+      "Maintain special assessment tax status.",
+      "Reduce maintenance costs.",
+      "Generate enough income to cover taxes.",
+      "Have an enjoyable small rural enterprise that covers the cost of operation.",
+      "Provide some extra income.",
+      "Have a successful farm business."
+    ]
+  },
+  "relatedGuidelines": [
+    {
+      "publication": "EM 9245",
+      "title": "Forests and Woodlands: Protecting an Ecosystem",
+      "url": "https://catalog.extension.oregonstate.edu/em9245"
+    },
+    {
+      "publication": "EM 9304",
+      "title": "Soil: The Dirty Secrets of a Living Landscape",
+      "url": "https://catalog.extension.oregonstate.edu/em9304"
+    },
+    {
+      "publication": "EM 9243",
+      "title": "Water Systems: Taking Care of a Precious Resource",
+      "url": "https://catalog.extension.oregonstate.edu/em9243"
+    }
+  ],
+  "references": [
+    {
+      "title": "Oregon’s statewide land planning goals",
+      "source": "Oregon Department of Land Conservation and Development",
+      "url": "https://www.oregon.gov/LCD/Pages/goals.aspx"
+    },
+    {
+      "title": "Oregon Assessment of Farmland in an EFU Zone",
+      "source": "Oregon Department of Revenue",
+      "url": "https://www.oregon.gov/DOR/forms/FormsPubs/assessment-farmland-zone_303-644.pdf"
+    },
+    {
+      "title": "Oregon Assessment of Farmland Not in an EFU Zone",
+      "source": "Oregon Department of Revenue",
+      "url": "https://www.oregon.gov/DOR/forms/FormsPubs/assessment-farmland-not-zone_303-645.pdf"
+    },
+    {
+      "title": "Oregon Special Assessment Programs for Forestland",
+      "source": "Oregon Department of Revenue",
+      "url": "https://www.oregon.gov/DOR/forms/FormsPubs/special-assessment-programs-forestland_441-649.pdf"
+    },
+    {
+      "title": "Financial assistance programs",
+      "source": "My Land Plan, American Forest Foundation",
+      "url": "https://mylandplan.org/content/financial-assistance-programs"
+    },
+    {
+      "title": "Helping small landowners break into carbon markets",
+      "source": "Ecotrust",
+      "url": "https://ecotrust.org/helping-small-landowners-break-into-carbon-markets/"
+    },
+    {
+      "title": "Small-Scale Harvesting for Woodland Owners (EM 9129)",
+      "source": "OSU Extension",
+      "url": "https://catalog.extension.oregonstate.edu/em9129"
+    },
+    {
+      "title": "Logging and selling timber",
+      "source": "Partnership for Forestry Education",
+      "url": "https://knowyourforest.org/learning-library/logging-and-selling-timber"
+    },
+    {
+      "title": "Nontimber forest products",
+      "source": "Partnership for Forestry Education",
+      "url": "https://knowyourforest.org/learning-library/non-timber-forest-products"
+    },
+    {
+      "title": "Profit from Your Woods",
+      "source": "My Land Plan, American Forest Foundation",
+      "url": "https://mylandplan.org/profit-your-woods"
+    },
+    {
+      "title": "A Guide to Collecting Soil Samples for Farms and Gardens (EC 628)",
+      "source": "OSU Extension",
+      "url": "https://catalog.extension.oregonstate.edu/ec628"
+    },
+    {
+      "title": "Analytical Laboratories Serving Oregon (EM 8677)",
+      "source": "OSU Extension",
+      "url": "https://catalog.extension.oregonstate.edu/em8677"
+    },
+    {
+      "title": "Soil Test Interpretation Guide (EC 1478)",
+      "source": "OSU Extension",
+      "url": "https://catalog.extension.oregonstate.edu/ec1478"
+    },
+    { "title": "Friends of Family Farmers", "url": "http://www.friendsoffamilyfarmers.org/" },
+    { "title": "Farm finances", "source": "Center for Rural Affairs", "url": "https://www.cfra.org/farm-food/farm-finances" },
+    {
+      "title": "Small Farm Funding Resources",
+      "source": "USDA National Agricultural Library",
+      "url": "https://www.nal.usda.gov/ric/small-farm-funding-resources"
+    },
+    {
+      "title": "What Can I Do With My Small Farm? Selecting an Enterprise for Small Acreages (EC 1529)",
+      "source": "OSU Extension",
+      "url": "https://catalog.extension.oregonstate.edu/ec1529"
+    },
+    {
+      "title": "How to Begin Your Small Farm Dream",
+      "source": "Sustainable Agriculture Research and Education",
+      "url": "https://www.sare.org/resources/how-to-begin-your-small-farm-dream/"
+    },
+    {
+      "title": "Succession resources",
+      "source": "Oregon Department of Agriculture",
+      "url": "https://www.oregon.gov/ODA/programs/NaturalResources/Pages/LandUse.aspx"
+    },
+    {
+      "title": "Family farm succession planning",
+      "source": "Oregon Farm Link",
+      "url": "https://oregonfarmlink.org/search-resources/family-farm-succession-planning/"
+    },
+    { "title": "Coalition of Land Trusts", "url": "http://oregonlandtrusts.org" },
+    { "title": "Land Trust Alliance", "url": "https://www.landtrustalliance.org" },
+    { "title": "The Capital Press", "url": "http://www.capitalpress.com" },
+    { "title": "Growing for Market", "url": "http://www.growingformarket.com" },
+    { "title": "OSU Small Farms", "url": "http://smallfarms.oregonstate.edu" },
+    {
+      "title": "Alternative crops and enterprises for small farm diversification",
+      "source": "USDA Alternative Farming Systems Information Center",
+      "url": "http://afsic.nal.usda.gov/list-alternative-crops-enterprises-small-farm-diversification"
+    },
+    { "title": "New England Small Farm Institute", "url": "https://smallfarm.org/", "from": "course-2026" }
+  ],
+  "videos": [
+    { "title": "Rural Economics, with Maud Powell", "url": "https://www.youtube.com/watch?v=xkuCb_XWFYY", "from": "course-2026" },
+    {
+      "title": "Small Farm Economics, with Maud Powell (class recording)",
+      "source": "OSU Land Steward Program",
+      "url": "https://www.youtube.com/watch?v=pjjQgRpPRrI",
+      "from": "course-2026"
+    }
+  ]
+}

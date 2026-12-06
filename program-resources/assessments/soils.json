@@ -1,0 +1,330 @@
+{
+  "schemaVersion": 1,
+  "id": "soils",
+  "publication": "EM 9304",
+  "title": "Soil: The Dirty Secrets of a Living Landscape",
+  "shortTitle": "Soil",
+  "authors": "Gordon B. Jones, Scott Goode and Rhianna Simes",
+  "published": "December 2020",
+  "url": "https://catalog.extension.oregonstate.edu/em9304",
+  "transcription": {
+    "source": "EM 9304, pages 2–4 and 7–11 (the course copy titled “Soil - The Dirty Secrets of a Living Landscape”)",
+    "notes": [
+      "This course copy prints “EM 9250” on its cover; this is EM 9304 (EM 9335, p. 4, and the other course copy, 6SOILem9304.pdf). The two copies’ worksheets are identical; this one credits a third author, Rhianna Simes.",
+      "References to the publication’s own pages are pointed at this guideline’s About step instead: “Soil type” (“see Know Your Soils in ‘Resources,’ page 7” — there is no item of that name in Resources; the Web Soil Survey links are on page 3), its closing tip (“See ‘Resources,’ page 7”), and “Aggregates dissolve in water (See slake test, page 3)”.",
+      "“Soil type” is a fill-in table on paper (soil name and texture, two rows, “Use extra paper as needed”); here it takes as many soils as needed.",
+      "The list asked for at the end of Worksheet 2 is folded into the Summary’s follow-up actions (docs/assessments.md).",
+      "The summary box for soil map units is from the plan template (p. 8), which says “USGS Web Soil Survey”; the Web Soil Survey is USDA NRCS’s, so the prompt says “Web Soil Survey”.",
+      "All other labels are as printed, including punctuation. Links are as printed (2020).",
+      "Links marked \"from\": \"course-2026\" are not in the printed guideline: they come from the 2026 Land Steward Training Canvas course's resource libraries and class pages, checked and placed on 2026-11-12 (docs/sources.md). Moved links are stored at their current address."
+    ]
+  },
+  "about": {
+    "summary": "Soil is a living ecosystem — minerals, air, water, organic matter and the creatures that live in it. This guideline helps you learn what soils you have, check their health with simple at-home tests, and build healthy soil with four principles: maximize continuous living roots, minimize disturbance, maximize soil cover, and maximize biodiversity.",
+    "steps": [
+      "Read the guideline (link below). It covers soil texture and structure, finding your soils on the Web Soil Survey, at-home tests (the jar test and slake test), soil fertility testing, and practices that build healthy soil.",
+      "Look up your soil types on the Web Soil Survey, then walk your land with Worksheet 1 to assess your soil’s uses and condition.",
+      "Use Worksheet 2 to assess your current management practices and spot areas to improve.",
+      "Summarize your goals, main findings, soil map units and follow-up actions for your plan."
+    ],
+    "help": "If you have questions, contact your local Extension office, Soil and Water Conservation District or other local resources."
+  },
+  "worksheets": [
+    {
+      "id": "resource",
+      "title": "Worksheet 1: Resource assessment for soils",
+      "instructions": "",
+      "sections": [
+        {
+          "id": "beneficial-uses",
+          "title": "Beneficial uses of my soil",
+          "scale": "yes-no",
+          "rows": [
+            { "id": "use-food-plants", "label": "Growing food plants", "reads": "describes" },
+            { "id": "use-landscape-plants", "label": "Growing landscape plants", "reads": "describes" },
+            { "id": "use-pasture-forage", "label": "Growing pasture or forage for livestock", "reads": "describes" },
+            { "id": "use-trees", "label": "Growing trees or forests", "reads": "describes" },
+            { "id": "use-crops-for-sale", "label": "Growing crops for sale", "reads": "describes" },
+            { "id": "use-turf", "label": "Growing turf for recreation or aesthetics", "reads": "describes" },
+            { "id": "use-structures", "label": "Support for structures", "reads": "describes" },
+            { "id": "use-wildlife-habitat", "label": "Habitat for wildlife or beneficial creatures", "reads": "describes" },
+            { "id": "use-water", "label": "Water retention or water purification", "reads": "describes" },
+            { "id": "use-carbon", "label": "Carbon sequestration", "reads": "describes" }
+          ]
+        },
+        {
+          "id": "soil-type",
+          "kind": "records",
+          "title": "Soil type",
+          "instructions": "NRCS soil type determined by Web Soil Survey (see the links under About). You may have more than one soil type. List all.",
+          "fields": [
+            { "id": "name", "label": "NRCS soil name", "example": "Ruch" },
+            { "id": "texture", "label": "NRCS soil texture", "example": "silty loam" }
+          ],
+          "afterNote": "“Ground truth” different soil types with the soil texture jar test (see the links under About)."
+        },
+        {
+          "id": "soil-quality",
+          "title": "Evaluate soil quality. Are any of these concerns present?",
+          "scale": "yes-no",
+          "rows": [
+            {
+              "id": "bare-soil",
+              "label": "Soil is bare (less than 30% groundcover of plants or mulch in a given area)",
+              "reads": "concern-if-yes"
+            },
+            { "id": "crusted-surface", "label": "Soil surface is crusted", "reads": "concern-if-yes" },
+            {
+              "id": "fork-wont-penetrate",
+              "label": "A spading fork will not penetrate the soil to full fork depth (as hard as a rock)",
+              "reads": "concern-if-yes"
+            },
+            {
+              "id": "few-earthworms",
+              "label": "No/few earthworm/macroinvertebrates present in a representative shovelful",
+              "reads": "concern-if-yes"
+            },
+            { "id": "does-not-crumble", "label": "A shovelful of surface soil does not crumble easily", "reads": "concern-if-yes" },
+            {
+              "id": "aggregates-dissolve",
+              "label": "Aggregates dissolve in water (see the slake test under About)",
+              "reads": "concern-if-yes"
+            },
+            { "id": "puddles-persist", "label": "Puddles present for hours after a rain event", "reads": "concern-if-yes" },
+            { "id": "erosion-evident", "label": "Evidence of erosion (soil movement) present", "reads": "concern-if-yes" },
+            {
+              "id": "intensive-past-use",
+              "label": "Was the site historically used for intensive crop production or orcharding?",
+              "reads": "concern-if-yes"
+            },
+            {
+              "id": "plants-variable",
+              "label": "Landscape or garden plants look variable — some areas healthier than others",
+              "reads": "concern-if-yes"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "management",
+      "title": "Worksheet 2: Management activity assessment for soil",
+      "instructions": "Use the checklist of management practices below to identify activities you incorporate in your soils management.",
+      "sections": [
+        {
+          "id": "know-your-soil",
+          "title": "Know your soil",
+          "scale": "practice",
+          "rows": [
+            { "id": "create-soil-map", "label": "Create a soil map of your property." },
+            {
+              "id": "investigate-soil-types",
+              "label": "Investigate soil types present. (Conduct a soil texture jar test, or evaluate soil by hand or by digging a hole.)"
+            },
+            {
+              "id": "slake-test",
+              "label": "Conduct a slake test. Compare a tilled area like a garden to an untilled area like a lawn."
+            },
+            { "id": "fertility-test", "label": "Perform a soil test to evaluate fertility." },
+            { "id": "contaminant-test", "label": "Consider a soil test for contaminants, heavy metals or legacy pesticides." }
+          ]
+        },
+        {
+          "id": "protect-your-soil",
+          "title": "Protect your soil",
+          "scale": "practice",
+          "rows": [
+            { "id": "cover-bare-ground", "label": "Cover bare ground with mulch or living plants." },
+            {
+              "id": "seasonal-cover-plan",
+              "label": "Consider your soil through the seasons. Do you have a plan to keep the soil covered?"
+            },
+            { "id": "minimize-tillage", "label": "Develop a plan to minimize tillage." },
+            { "id": "scrap-rototiller", "label": "Scrap or donate your rototiller." },
+            { "id": "low-disturbance-weed-control", "label": "Plan to control weeds with minimal soil disturbance." },
+            {
+              "id": "prevent-compaction",
+              "label": "Prevent soil compaction. Do you know where vehicles will drive when it’s wet?"
+            },
+            {
+              "id": "hardened-livestock-area",
+              "label": "Develop a hardened area for livestock during wintry, wet conditions."
+            }
+          ]
+        },
+        {
+          "id": "feed-your-soil",
+          "title": "Feed your soil",
+          "scale": "practice",
+          "rows": [
+            { "id": "year-round-roots", "label": "Plan to have living roots (plants) occupy your soil year-round." },
+            { "id": "limit-monoculture", "label": "Limit the amount of plant monoculture on your property." },
+            { "id": "maximize-perennials", "label": "Maximize the proportion of perennial plants." },
+            {
+              "id": "multispecies-cover-crops",
+              "label": "Plant cover crops of multiple species following annual gardening or cropping."
+            },
+            { "id": "crop-rotation", "label": "Plan a crop rotation for gardens and annual crops." },
+            {
+              "id": "agroforestry-polycultures",
+              "label": "Consider opportunities for agroforestry, intercropping and perennial polycultures."
+            },
+            { "id": "integrate-livestock", "label": "Integrate livestock to improve nutrient cycling." },
+            {
+              "id": "amend-per-soil-test",
+              "label": "Amend with organic matter and nutrients based on soil test results."
+            }
+          ]
+        }
+      ],
+      "closingPrompt": "Review the “need to do” and “consider” columns. List management practices that would be beneficial to incorporate into your soil management."
+    }
+  ],
+  "conditionsWorksheet": "resource",
+  "results": {
+    "prompt": "Review the results of Worksheets 1 and 2. Consider any resource concerns and healthy conditions identified in Worksheet 1, and practices that you checked in the “Need to do” and “Consider” columns in Worksheet 2. What are the most important potential follow-up actions? List and briefly describe these."
+  },
+  "summaryBoxes": [
+    {
+      "id": "soil-map-units",
+      "title": "Major soil map units",
+      "prompt": "Major soil map units from the Web Soil Survey. Include soil name, main uses, key limitations and productivity.",
+      "showsRecordsFrom": "soil-type"
+    }
+  ],
+  "relatedGuidelines": [],
+  "references": [
+    { "title": "Web Soil Survey", "source": "USDA Natural Resources Conservation Service", "url": "https://websoilsurvey.sc.egov.usda.gov/App/HomePage.htm" },
+    {
+      "title": "Web Soil Survey: getting started",
+      "source": "USDA Natural Resources Conservation Service",
+      "url": "https://websoilsurvey.sc.egov.usda.gov/app/gettingstarted.htm"
+    },
+    {
+      "title": "Soil texture jar test instructions",
+      "source": "University of California Agriculture and Natural Resources",
+      "url": "https://ucanr.edu/sites/UrbanAg/files/263165.pdf"
+    },
+    { "title": "Labs serving Washington", "url": "http://analyticallabs.puyallup.wsu.edu" },
+    { "title": "Labs serving California", "url": "http://ccmg.ucanr.edu/files/51308.pdf" },
+    {
+      "title": "Agroforestry for Ecosystem Services and Environmental Benefits",
+      "source": "The Center for Agroforestry",
+      "url": "http://www.centerforagroforestry.org/academy/2013/Jose-EcosystemServices.pdf"
+    },
+    { "title": "Analytical Laboratories Serving Oregon (EM 8677)", "url": "https://catalog.extension.oregonstate.edu/em8677" },
+    {
+      "title": "Building Soils for Better Crops: Sustainable Soil Management",
+      "source": "Sustainable Agriculture Research and Education",
+      "url": "https://www.sare.org/Learning-Center/Books/Building-Soils-for-Better-Crops-3rd-Edition"
+    },
+    {
+      "title": "Conservation Buffers: Design Guidelines for Buffers, Corridors, and Greenways (General Technical Report SRS-109)",
+      "source": "U.S. Department of Agriculture, U.S. Forest Service",
+      "url": "https://www.fs.usda.gov/nac/buffers/docs/conservation_buffers.pdf"
+    },
+    {
+      "title": "Cover Crop Innovators Video Series",
+      "source": "Sustainable Agriculture Research and Education",
+      "url": "https://www.sare.org/Learning-Center/Multimedia/Cover-Crop-Innovators-Video-Series"
+    },
+    {
+      "title": "Cover Crops for Soil Health Workshop",
+      "source": "SARE",
+      "url": "https://www.sare.org/Events/Cover-Crop-Conferences/Cover-Crops-for-Soil-Health-Workshop/Cover-Crop-Cocktails"
+    },
+    {
+      "title": "Crop Rotation on Organic Farms",
+      "source": "SARE",
+      "url": "https://www.sare.org/Learning-Center/Books/Crop-Rotation-on-Organic-Farms/Text-Version"
+    },
+    {
+      "title": "Does Glomulin Hold Your Farm Together?",
+      "source": "USDA Agricultural Research Service",
+      "url": "https://www.nrcs.usda.gov/Internet/FSE_DOCUMENTS/stelprdb1144429.pdf"
+    },
+    {
+      "title": "A Guide to Collecting Soil Samples for Farms and Gardens (EC 628)",
+      "url": "https://catalog.extension.oregonstate.edu/ec628"
+    },
+    {
+      "title": "Integrating Livestock and Crops: Improving Soil, Solving Problems, Increasing Income",
+      "source": "ATTRA — Sustainable Agriculture Program",
+      "url": "https://attra.ncat.org/attra-pub-summaries/?pub=481"
+    },
+    {
+      "title": "Living Mulch Builds Profits, Soil",
+      "source": "American Society of Agronomy",
+      "url": "https://www.agronomy.org/science-news/living-mulch-builds-profits-soil"
+    },
+    {
+      "title": "Managing Cover Crops Profitably",
+      "source": "SARE",
+      "url": "https://www.sare.org/Learning-Center/Books/Managing-Cover-Crops-Profitably-3rd-Edition/Text-Version"
+    },
+    {
+      "title": "Rototill Sparingly",
+      "source": "University of Maryland Extension",
+      "url": "http://extension.umd.edu/sites/extension.umd.edu/files/_docs/locations/frederick_county/MG%20Article-03-05-15%20Rototill%20Sparingly%20by%20Ron%20Dudley.pdf"
+    },
+    {
+      "title": "Sheet mulching — aka lasagna composting — builds soil, saves time",
+      "source": "OSU Extension Service",
+      "url": "https://extension.oregonstate.edu/gardening/techniques/sheet-mulch-lasagna-composting"
+    },
+    { "title": "Silvopasture: An Agroforestry Practice (EM 8989)", "url": "https://catalog.extension.oregonstate.edu/em8989" },
+    {
+      "title": "Soil Food Web",
+      "source": "Natural Resources Conservation Service",
+      "url": "https://www.nrcs.usda.gov/wps/portal/nrcs/detailfull/soils/health/biology/?cid=nrcs142p2_053868"
+    },
+    { "title": "Soil Health", "source": "NRCS", "url": "https://www.nrcs.usda.gov/wps/portal/nrcs/main/soils/health/" },
+    { "title": "Soil Health Institute", "url": "https://soilhealthinstitute.org" },
+    { "title": "Soil Test Interpretation Guide (EC 1478)", "url": "https://catalog.extension.oregonstate.edu/ec1478" },
+    {
+      "title": "Soil Health Management",
+      "source": "USDA Natural Resources Conservation Service",
+      "url": "https://www.nrcs.usda.gov/conservation-basics/soil/soil-health/soil-health-management",
+      "from": "course-2026"
+    },
+    {
+      "title": "Soil Health Demonstration Videos: Montana",
+      "source": "USDA Natural Resources Conservation Service",
+      "url": "https://www.nrcs.usda.gov/resources/education-and-teaching-materials/soil-health-demonstration-videos-montana",
+      "from": "course-2026"
+    },
+    { "title": "Soil Food Web", "url": "https://www.soilfoodweb.com/", "from": "course-2026" },
+    {
+      "title": "Keeping Your Forest Soils Healthy and Productive",
+      "source": "Washington State University Extension",
+      "url": "https://pubs.extension.wsu.edu/product/keeping-your-forest-soils-healthy-and-productive/",
+      "from": "course-2026"
+    },
+    {
+      "title": "Best Management Practices for Maintaining Soil Productivity in the Douglas-fir Region (EM 9023)",
+      "source": "Oregon State University Extension",
+      "url": "https://catalog.extension.oregonstate.edu/em9023",
+      "from": "course-2026"
+    }
+  ],
+  "videos": [
+    { "title": "Web Soil Survey demonstration", "url": "https://www.youtube.com/watch?v=tX_eRTIw1kY" },
+    { "title": "Slake test", "source": "Ray Archuleta, NRCS (USDA video)", "url": "https://www.youtube.com/watch?v=5UfnbiBo-Ds" },
+    { "title": "The Five Factors of Soil Formation", "source": "Virtual Soil Science Learning Resources", "url": "https://www.youtube.com/watch?v=bTzslvAD1Es" },
+    { "title": "No-Till Cover Crop Roller", "source": "Rodale Institute", "url": "https://www.youtube.com/watch?v=PW4mwVJPS9A" },
+    { "title": "Soils Introduction for OSU Land Steward Training", "url": "https://www.youtube.com/watch?v=wzw2yhvadsk", "from": "course-2026" },
+    { "title": "Healthy Soils Build Healthy Ecosystems", "url": "https://www.youtube.com/watch?v=Glf72lg1ocA", "from": "course-2026" },
+    {
+      "title": "Growing Healthy Soils, with Scott Goode and Anna Eichner (2025 class recording)",
+      "source": "OSU Land Steward Program",
+      "url": "https://www.youtube.com/watch?v=3LyFnhIwZ_c",
+      "from": "course-2026"
+    },
+    {
+      "title": "Soils, with Scott Goode (2026 class recording)",
+      "source": "OSU Land Steward Program",
+      "url": "https://www.youtube.com/watch?v=L_-rpUr5tEg",
+      "from": "course-2026"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "9f3a6c05-2b5d-4c7e-8364-5e6f7a8b9c05",
+  "file": "2026-05-02 Creek crossing 9f3a.png",
+  "takenOn": {
+    "year": 2026,
+    "month": 5,
+    "day": 2
+  },
+  "caption": "Third spring after planting.",
+  "places": [
+    "point:point-creek",
+    "assessment:riparian"
+  ],
+  "addedAt": "2026-10-02T17:04:00.000Z"
+}

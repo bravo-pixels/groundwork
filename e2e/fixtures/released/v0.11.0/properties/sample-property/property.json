@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "sample-property",
+  "cover": {
+    "ownerName": "Sam and Alex Example",
+    "mailingAddress": "PO Box 100, Applegate, OR 97530",
+    "email": "hello@example.com",
+    "planDate": {
+      "year": 2026,
+      "season": "fall"
+    }
+  },
+  "name": "Madrone Hollow",
+  "address": "100 Example Ridge Road, Applegate, OR 97530",
+  "legalDescription": "Sample only — not a real parcel. Township 39S, Range 3W, Section 00, Tax Lot 000.",
+  "location": "Applegate River watershed, Applegate Valley community",
+  "county": "Jackson",
+  "acreage": 38,
+  "acreageBreakdown": {
+    "homeSite": 2,
+    "irrigated": 8,
+    "nonIrrigated": 6,
+    "forestWoodland": 12,
+    "oakHabitats": 9,
+    "other": 1
+  },
+  "zoning": "Exclusive Farm Use (EFU)",
+  "specialAssessments": "Farm Use",
+  "fireProtectionDistrict": "Applegate Valley Fire District",
+  "notes": "Sample plan for development. Everything here is made up.",
+  "assessments": [
+    "forests",
+    "wildfire",
+    "wildlife",
+    "riparian",
+    "pastures",
+    "soils",
+    "water",
+    "economics"
+  ],
+  "createdAt": "2026-10-01T17:00:00.000Z",
+  "updatedAt": "2026-10-01T17:00:00.000Z"
+}

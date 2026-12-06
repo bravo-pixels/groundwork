@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: A security problem
+    url: https://github.com/bravo-pixels/groundwork/security/advisories/new
+    about: Report it privately, so it can be fixed before anyone else knows.
+  - name: Something private, or a question
+    url: mailto:support@bravopixels.com
+    about: Email support@bravopixels.com.

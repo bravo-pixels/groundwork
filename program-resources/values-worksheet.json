@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "source": {
+    "publication": "EM 9335",
+    "title": "From Vision to Reality: Creating a Land Steward Property Management Plan",
+    "page": 8,
+    "credit": "Adapted from Mentored Management Planning, OSU Forestry and Natural Resources Extension Program"
+  },
+  "title": "My land stewardship values",
+  "intro": "Complete this worksheet to help clarify your vision for your land. Consider your property and how you use it.",
+  "question": "How important is each of the following to you?",
+  "topics": [
+    { "id": "real-estate-investment", "label": "Real estate investment" },
+    { "id": "long-term-financial-security", "label": "Long-term financial security" },
+    { "id": "income-natural-resources", "label": "Income from natural resources (timber, etc.)" },
+    { "id": "income-agriculture-enterprises", "label": "Income from agriculture or other enterprises" },
+    { "id": "vacation-property", "label": "Use as a vacation property" },
+    { "id": "personal-residence", "label": "Personal residence (my home)" },
+    { "id": "legacy-for-heirs", "label": "A legacy for my heirs" },
+    { "id": "aesthetics-beauty", "label": "Aesthetics/beauty" },
+    { "id": "keeping-it-natural", "label": "Keeping it “natural”" },
+    { "id": "attachment-to-land", "label": "Personal or sentimental attachment to land" },
+    { "id": "recreation", "label": "Recreation (walking, camping, etc.)" },
+    { "id": "fishing-hunting", "label": "Fishing or hunting" },
+    { "id": "benefits-to-society", "label": "Providing benefits to society such as clean water or clean air" },
+    { "id": "reducing-wildfire-risk", "label": "Reducing wildfire risk" },
+    { "id": "place-for-wildlife", "label": "A place for wildlife to exist" },
+    { "id": "satisfaction-owning-land", "label": "Satisfaction from owning land" },
+    { "id": "ecological-legacy", "label": "Providing an ecological legacy (conservation)" }
+  ],
+  "otherTopicSlots": 4
+}

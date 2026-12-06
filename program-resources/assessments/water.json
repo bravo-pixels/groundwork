@@ -1,0 +1,749 @@
+{
+  "schemaVersion": 1,
+  "id": "water",
+  "publication": "EM 9243",
+  "title": "Water Systems: Taking Care of a Precious Resource",
+  "shortTitle": "Water systems",
+  "authors": "Stan Dean and Rachel Werling",
+  "published": "December 2019",
+  "url": "https://catalog.extension.oregonstate.edu/em9243",
+  "transcription": {
+    "source": "EM 9243, pages 2 and 7–12 (the course copy “8WaterSystemsEM9243”)",
+    "notes": [
+      "Worksheet 1 ends with “Given your responses above, how would you characterize your current water systems? Check one description. What actions are required, if any?” and seven systems, A–G, each rated and each with five lines of actions. Here they are the Review’s systems (docs/assessments.md, “What Water Systems adds”): one rating and one list of actions per system, taking as many actions as needed. The letters A–G are dropped.",
+      "The systems are rated Excellent, Fair, Poor or Not sure — the paper prints no “Good”, so neither does the app.",
+      "Which Worksheet 1 sections each system draws its suggestions from is Groundwork’s reading: Potable water ← both potable water sections; Irrigation water ← agricultural irrigation water; Ponds ← ponds; Wastewater ← septic systems; Rainwater harvest, Graywater and Stormwater ← their own sections. Water sources, water rights and infrastructure management aren’t tied to one system.",
+      "Worksheet 1’s explanations after a question (“pH, bacteria, nitrates…”, “No leaks, …”) are printed in italics; here they follow the question in the label.",
+      "Worksheet 1: “After significant rain, is water left standing in undesirable areas (…)” has no question mark on paper — added.",
+      "Worksheet 2: “Exotic plants and animals are not put in ponds than can overflow…” — “than” corrected to “that”.",
+      "Worksheet 2’s instructions read “management.Use” on paper — a space added. “Use extra paper if necessary” is dropped from both worksheets’ instructions; lists here take as many lines as needed.",
+      "The “3 easy steps” point to Worksheet 1 on page 8 and Worksheet 2 on page 11; the page numbers are left out here.",
+      "References: the five OSU Extension publications under “More OSU Extension publications” are listed with their numbers; rvcog.org, www.rvsss.us and www.stream-smart.com are printed without “https://”, which is added.",
+      "Links marked \"from\": \"course-2026\" are not in the printed guideline: they come from the 2026 Land Steward Training Canvas course's resource libraries and class pages, checked and placed on 2026-11-12 (docs/sources.md). Moved links are stored at their current address."
+    ]
+  },
+  "about": {
+    "summary": "Everyone needs safe, reliable water, and there is only so much of it. This guideline covers the water systems a rural property may have — wells, springs, irrigation water, ponds, septic and graywater systems, rainwater harvest and stormwater drainage — with practices that keep each working and protect streams, lakes and groundwater, and the rules that govern each. It helps you take stock of your systems, rate each one, and decide what to do next.",
+    "steps": [
+      "Read the guideline (link below). It covers wells, springs, agricultural irrigation water, ponds, septic systems, rainwater harvest, graywater, stormwater drainage, infrastructure management, and the rules for each kind of system.",
+      "Use Worksheet 1 to assess your water systems, then rate each system and list the actions it needs.",
+      "Use Worksheet 2 to assess your current management practices and spot areas to improve.",
+      "Summarize your goals, main findings and follow-up actions for your plan."
+    ],
+    "help": "If you have questions, contact your local Extension office, Soil and Water Conservation District, or regulators, such as the watermaster from the Department of Water Resources or the Department of Environmental Quality."
+  },
+  "worksheets": [
+    {
+      "id": "resource",
+      "title": "Worksheet 1: Resource assessment for water systems",
+      "instructions": "Use this checklist of characteristics to assess your water systems.",
+      "sections": [
+        {
+          "id": "water-sources",
+          "title": "Water sources",
+          "scale": "yes-no",
+          "rows": [
+            {
+              "id": "source-well",
+              "label": "Well",
+              "reads": "describes"
+            },
+            {
+              "id": "source-municipal",
+              "label": "Municipal water",
+              "reads": "describes"
+            },
+            {
+              "id": "source-spring",
+              "label": "Spring",
+              "reads": "describes"
+            },
+            {
+              "id": "source-stream-diversion",
+              "label": "Stream diversion",
+              "reads": "describes"
+            },
+            {
+              "id": "source-irrigation-district",
+              "label": "Irrigation district delivery",
+              "reads": "describes"
+            },
+            {
+              "id": "source-rainwater",
+              "label": "Rainwater harvest",
+              "reads": "describes"
+            },
+            {
+              "id": "source-graywater",
+              "label": "Graywater",
+              "reads": "describes"
+            }
+          ]
+        },
+        {
+          "id": "water-rights",
+          "title": "Water rights",
+          "scale": "yes-no",
+          "rows": [
+            {
+              "id": "rights-documented",
+              "label": "Do you have documented water rights or agreements? Water rights may be required for wells and are required for stream diversions. Agreements with irrigation districts are usually required.",
+              "reads": "good-if-yes"
+            },
+            {
+              "id": "rights-understood",
+              "label": "Do you understand the requirements and limitations of the water rights or agreements?",
+              "reads": "good-if-yes"
+            }
+          ]
+        },
+        {
+          "id": "potable-well",
+          "title": "Potable water (assuming well water supply)",
+          "scale": "yes-no",
+          "rows": [
+            {
+              "id": "well-enough",
+              "label": "Find out how much water the well produces. Is this enough?",
+              "reads": "good-if-yes"
+            },
+            {
+              "id": "well-quality",
+              "label": "Is the quality of the water adequate? pH, bacteria, nitrates, other chemicals, sand, etc.",
+              "reads": "good-if-yes"
+            },
+            {
+              "id": "well-functions",
+              "label": "Does the system function properly? No leaks, mechanical and electrical equipment works, water pressure is adequate, etc.",
+              "reads": "good-if-yes"
+            },
+            {
+              "id": "well-accessible",
+              "label": "Are facilities accessible?",
+              "reads": "good-if-yes"
+            }
+          ]
+        },
+        {
+          "id": "potable-spring",
+          "title": "Potable water (assuming a spring)",
+          "scale": "yes-no",
+          "rows": [
+            {
+              "id": "spring-enough",
+              "label": "Does the spring produce enough water?",
+              "reads": "good-if-yes"
+            },
+            {
+              "id": "spring-quality",
+              "label": "Is the quality of the water adequate? pH, bacteria, nitrates, other chemicals, debris, etc.",
+              "reads": "good-if-yes"
+            },
+            {
+              "id": "spring-functions",
+              "label": "Does the system function properly? No leaks, equipment is working, water pressure is adequate, etc.",
+              "reads": "good-if-yes"
+            },
+            {
+              "id": "spring-box",
+              "label": "Is there a spring box that protects the water from vectors?",
+              "reads": "good-if-yes"
+            },
+            {
+              "id": "spring-accessible",
+              "label": "Are facilities accessible?",
+              "reads": "good-if-yes"
+            }
+          ]
+        },
+        {
+          "id": "irrigation",
+          "title": "Agricultural irrigation water",
+          "scale": "yes-no",
+          "rows": [
+            {
+              "id": "irrigation-enough",
+              "label": "Find out how much water is available. Is it enough?",
+              "reads": "good-if-yes"
+            },
+            {
+              "id": "irrigation-timing",
+              "label": "Is the time when water is available suitable?",
+              "reads": "good-if-yes"
+            },
+            {
+              "id": "irrigation-quality",
+              "label": "Is the quality of the water adequate? Bacteria, nutrients, chemicals, algae and debris, etc.",
+              "reads": "good-if-yes"
+            },
+            {
+              "id": "irrigation-functions",
+              "label": "Does the system function properly? No leaks, equipment is working, water pressure is adequate, etc.",
+              "reads": "good-if-yes"
+            },
+            {
+              "id": "irrigation-accessible",
+              "label": "Are facilities accessible?",
+              "reads": "good-if-yes"
+            },
+            {
+              "id": "irrigation-type-suitable",
+              "label": "Is the type of irrigation system suitable for the use? Flood, drip, spray, etc.",
+              "reads": "good-if-yes"
+            }
+          ]
+        },
+        {
+          "id": "ponds",
+          "title": "Ponds",
+          "scale": "yes-no",
+          "rows": [
+            {
+              "id": "pond-source-known",
+              "label": "Is the source of the water for the pond known?",
+              "reads": "good-if-yes"
+            },
+            {
+              "id": "pond-holds-water",
+              "label": "Does the pond hold water as intended?",
+              "reads": "good-if-yes"
+            },
+            {
+              "id": "pond-dikes-adequate",
+              "label": "Do dikes and overflow facilities appear adequate to contain and release water?",
+              "reads": "good-if-yes"
+            },
+            {
+              "id": "pond-nuisance",
+              "label": "Are nuisance conditions present (e.g. weeds, odor, mosquitoes)?",
+              "reads": "concern-if-yes"
+            }
+          ]
+        },
+        {
+          "id": "septic",
+          "title": "Septic systems",
+          "scale": "yes-no",
+          "rows": [
+            {
+              "id": "septic-functions",
+              "label": "Does the system function properly? No odors present, no backups or overflows, no soggy soils, no seepage that comes back to the surface, working mechanical and electrical equipment, etc.",
+              "reads": "good-if-yes"
+            },
+            {
+              "id": "septic-accessible",
+              "label": "Are facilities accessible?",
+              "reads": "good-if-yes"
+            }
+          ]
+        },
+        {
+          "id": "rainwater",
+          "title": "Rainwater harvest system",
+          "scale": "yes-no",
+          "rows": [
+            {
+              "id": "rainwater-uses",
+              "label": "Identify the uses of the rainwater. Are the uses appropriate?",
+              "reads": "good-if-yes"
+            },
+            {
+              "id": "rainwater-quantity",
+              "label": "Does the quantity of available rainwater match needs?",
+              "reads": "good-if-yes"
+            },
+            {
+              "id": "rainwater-functions",
+              "label": "Does the system function properly? No leaks, debris kept out of system, freeze protection works, water pressure is adequate, mechanical and electrical equipment works",
+              "reads": "good-if-yes"
+            },
+            {
+              "id": "rainwater-accessible",
+              "label": "Are facilities accessible?",
+              "reads": "good-if-yes"
+            }
+          ]
+        },
+        {
+          "id": "graywater",
+          "title": "Graywater systems",
+          "scale": "yes-no",
+          "rows": [
+            {
+              "id": "graywater-uses",
+              "label": "Identify the uses of the graywater. Are the uses appropriate?",
+              "reads": "good-if-yes"
+            },
+            {
+              "id": "graywater-quantity",
+              "label": "Does the quantity of available graywater match needs?",
+              "reads": "good-if-yes"
+            },
+            {
+              "id": "graywater-functions",
+              "label": "Does the system function properly? Odors not present, no leaks, mechanical and electrical equipment works",
+              "reads": "good-if-yes"
+            },
+            {
+              "id": "graywater-accessible",
+              "label": "Are facilities accessible?",
+              "reads": "good-if-yes"
+            }
+          ]
+        },
+        {
+          "id": "stormwater",
+          "title": "Stormwater drainage systems",
+          "scale": "yes-no",
+          "rows": [
+            {
+              "id": "stormwater-standing",
+              "label": "After significant rain, is water left standing in undesirable areas (such as adjacent structures, wells and septic systems)?",
+              "reads": "concern-if-yes"
+            },
+            {
+              "id": "downspouts-directed",
+              "label": "Do roof downspouts direct stormwater in desirable directions?",
+              "reads": "good-if-yes"
+            },
+            {
+              "id": "stormwater-erosion",
+              "label": "Does stormwater drainage contribute to soil erosion?",
+              "reads": "concern-if-yes"
+            },
+            {
+              "id": "stormwater-contaminants",
+              "label": "Does stormwater drainage move through areas where it can pick up contaminants?",
+              "reads": "concern-if-yes"
+            }
+          ]
+        },
+        {
+          "id": "infrastructure",
+          "title": "Infrastructure management",
+          "scale": "yes-no",
+          "rows": [
+            {
+              "id": "conservation",
+              "label": "Do water systems prevent waste through water conservation?",
+              "reads": "good-if-yes"
+            },
+            {
+              "id": "good-working-order",
+              "label": "Are systems in good working order?",
+              "reads": "good-if-yes"
+            },
+            {
+              "id": "underground-known",
+              "label": "Are locations of underground facilities known?",
+              "reads": "good-if-yes"
+            },
+            {
+              "id": "instructions-available",
+              "label": "Are operations and maintenance instructions available?",
+              "reads": "good-if-yes"
+            },
+            {
+              "id": "contingency-plans",
+              "label": "Are there contingency plans for failure of parts of the system?",
+              "reads": "good-if-yes"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "practices",
+      "title": "Worksheet 2: Management activity assessment for water systems",
+      "instructions": "Use the checklist of management practices below to identify activities you incorporate in your water systems management.",
+      "sections": [
+        {
+          "id": "practice-well",
+          "title": "Potable supply with well water",
+          "scale": "practice",
+          "rows": [
+            {
+              "id": "well-flow-checked",
+              "label": "Well flow is periodically checked."
+            },
+            {
+              "id": "well-quality-checked",
+              "label": "Well water quality is periodically checked."
+            },
+            {
+              "id": "well-accessible-all-seasons",
+              "label": "The system components are accessible in all seasons."
+            }
+          ]
+        },
+        {
+          "id": "practice-spring",
+          "title": "Potable supply with spring water",
+          "scale": "practice",
+          "rows": [
+            {
+              "id": "spring-flow-checked",
+              "label": "Spring flow is periodically checked."
+            },
+            {
+              "id": "spring-quality-checked",
+              "label": "Spring water quality is periodically checked."
+            },
+            {
+              "id": "spring-protected",
+              "label": "A secure spring box or equivalent means of protection is in place such as water treatment."
+            }
+          ]
+        },
+        {
+          "id": "practice-irrigation",
+          "title": "Agricultural irrigation water",
+          "scale": "practice",
+          "rows": [
+            {
+              "id": "diversions-screened",
+              "label": "Surface water diversions are screened."
+            },
+            {
+              "id": "farming-minimizes-soil-loss",
+              "label": "Farming techniques minimize soil loss."
+            },
+            {
+              "id": "runoff-minimized",
+              "label": "Runoff amount is minimized."
+            },
+            {
+              "id": "chemicals-used-appropriately",
+              "label": "Fertilizers, pesticides, and herbicides are used appropriately."
+            }
+          ]
+        },
+        {
+          "id": "practice-ponds",
+          "title": "Ponds",
+          "scale": "practice",
+          "rows": [
+            {
+              "id": "pond-vegetation-control",
+              "label": "Mechanisms for keeping ponds from getting overgrown with vegetation and becoming stagnant are available, if desired."
+            },
+            {
+              "id": "pond-pests-controlled",
+              "label": "Mosquitoes and other pests are controlled."
+            },
+            {
+              "id": "pond-nutrients-kept-out",
+              "label": "Excessive nutrient loads are kept from entering ponds."
+            },
+            {
+              "id": "pond-no-exotics",
+              "label": "Exotic plants and animals are not put in ponds that can overflow and connect with other surface waters."
+            }
+          ]
+        },
+        {
+          "id": "practice-septic",
+          "title": "Septic systems",
+          "scale": "practice",
+          "rows": [
+            {
+              "id": "septic-no-harmful-wastes",
+              "label": "Harmful wastes are not put into the system."
+            },
+            {
+              "id": "septic-pumped",
+              "label": "Septic tank is pumped at appropriate intervals."
+            },
+            {
+              "id": "drain-field-no-trees",
+              "label": "Trees and woody vegetation are kept off drain field areas."
+            },
+            {
+              "id": "drain-field-kept-clear",
+              "label": "Pavement, vehicles, structures, and heavy animals are kept off the drain field."
+            },
+            {
+              "id": "septic-accessible-all-seasons",
+              "label": "The system components are accessible in all seasons."
+            }
+          ]
+        },
+        {
+          "id": "practice-rainwater",
+          "title": "Rainwater harvest systems",
+          "scale": "practice",
+          "rows": [
+            {
+              "id": "rainwater-debris-control",
+              "label": "System has good mechanisms for control of debris, mosquitoes, and freezing conditions."
+            },
+            {
+              "id": "nonpotable-identified",
+              "label": "Systems that do not provide potable water are clearly identified as nonpotable."
+            }
+          ]
+        },
+        {
+          "id": "practice-graywater",
+          "title": "Graywater systems",
+          "scale": "practice",
+          "rows": [
+            {
+              "id": "graywater-no-harmful-wastes",
+              "label": "Harmful wastes are not put in the system."
+            }
+          ]
+        },
+        {
+          "id": "practice-stormwater",
+          "title": "Stormwater drainage systems",
+          "scale": "practice",
+          "rows": [
+            {
+              "id": "conveyed-from-structures",
+              "label": "Water is deliberately conveyed away from structures."
+            },
+            {
+              "id": "velocity-controlled",
+              "label": "Velocity of conveyed water is controlled."
+            },
+            {
+              "id": "stormwater-clean",
+              "label": "Stormwater does not pick up contaminants."
+            },
+            {
+              "id": "stormwater-percolates",
+              "label": "Stormwater is encouraged to percolate into groundwater (through use of permeable pavement, for example)."
+            },
+            {
+              "id": "vegetative-systems",
+              "label": "Vegetative systems such as rain gardens, bioswales, and buffer strips are used to enhance water quality."
+            }
+          ]
+        },
+        {
+          "id": "practice-infrastructure",
+          "title": "Infrastructure (applies to all systems)",
+          "scale": "practice",
+          "rows": [
+            {
+              "id": "conservation-practiced",
+              "label": "Water conservation practices are followed."
+            },
+            {
+              "id": "components-inspected",
+              "label": "System components are periodically inspected and repaired as needed."
+            },
+            {
+              "id": "underground-documented",
+              "label": "Location of underground facilities is known and documented."
+            },
+            {
+              "id": "instructions-kept",
+              "label": "Written operation and maintenance instructions are kept and updated when system changes are made."
+            },
+            {
+              "id": "contingency-in-place",
+              "label": "Contingency plans are in place in the event of loss of critical systems."
+            }
+          ]
+        },
+        {
+          "id": "practice-rules",
+          "title": "Know the rules (applies to all systems)",
+          "scale": "practice",
+          "rows": [
+            {
+              "id": "knows-regulations",
+              "label": "Owner is familiar with applicable regulations."
+            },
+            {
+              "id": "permits-in-place",
+              "label": "Facilities have all required permits and agreements."
+            },
+            {
+              "id": "built-to-regulations",
+              "label": "Facilities are built, operated and maintained in accordance with regulations."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "review": {
+    "afterWorksheet": "resource",
+    "systems": {
+      "prompt": "Given your responses above, how would you characterize your current water systems? Check one description. What actions are required, if any?",
+      "choices": [
+        "excellent",
+        "fair",
+        "poor",
+        "not-sure"
+      ],
+      "systems": [
+        {
+          "id": "potable",
+          "title": "Potable water",
+          "prompt": "List actions you can take to improve or maintain potable water.",
+          "sections": [
+            "potable-well",
+            "potable-spring"
+          ]
+        },
+        {
+          "id": "irrigation-water",
+          "title": "Irrigation water",
+          "prompt": "List actions you can take to manage irrigation water.",
+          "sections": [
+            "irrigation"
+          ]
+        },
+        {
+          "id": "ponds-system",
+          "title": "Ponds",
+          "prompt": "List actions you can take to improve or maintain ponds.",
+          "sections": [
+            "ponds"
+          ]
+        },
+        {
+          "id": "wastewater",
+          "title": "Wastewater (septic systems, etc.)",
+          "prompt": "List actions you can take to improve or maintain wastewater systems.",
+          "sections": [
+            "septic"
+          ]
+        },
+        {
+          "id": "rainwater-system",
+          "title": "Rainwater harvest",
+          "prompt": "List actions you can take to manage rainwater.",
+          "sections": [
+            "rainwater"
+          ]
+        },
+        {
+          "id": "graywater-system",
+          "title": "Graywater",
+          "prompt": "List actions you can take to manage graywater.",
+          "sections": [
+            "graywater"
+          ]
+        },
+        {
+          "id": "stormwater-system",
+          "title": "Stormwater",
+          "prompt": "List actions you can take to manage stormwater.",
+          "sections": [
+            "stormwater"
+          ]
+        }
+      ]
+    }
+  },
+  "conditionsWorksheet": "resource",
+  "results": {
+    "prompt": "Review the results of Worksheets 1 & 2. Consider any resource concerns and healthy conditions identified in Worksheet 1, and practices that you checked in the “Need to do” and “Consider” columns in Worksheet 2. What are the most important potential follow-up actions? List and briefly describe these."
+  },
+  "relatedGuidelines": [],
+  "references": [
+    {
+      "title": "Harvesting Rainwater for Use in the Garden (EM 9101)",
+      "source": "S. Angima, OSU Extension",
+      "url": "https://catalog.extension.oregonstate.edu/em9101"
+    },
+    {
+      "title": "Woodland Ponds: A Field Guide (EM 9104)",
+      "source": "S. Bowers, OSU Extension",
+      "url": "https://catalog.extension.oregonstate.edu/em9104"
+    },
+    {
+      "title": "Rain Gardens: Low-impact development fact sheet (EM 9207)",
+      "source": "M. Cahill, D. Godwin and J. Tilt, OSU Extension",
+      "url": "https://catalog.extension.oregonstate.edu/em9207"
+    },
+    {
+      "title": "Keeping Your Well Water Well (EM 8752)",
+      "source": "C. Lucas and M. Livesay, OSU Extension",
+      "url": "https://catalog.extension.oregonstate.edu/em8752"
+    },
+    {
+      "title": "Twelve Simple Things You Can Do to Protect Your Well Water (EM 8651)",
+      "source": "C. Lucas and M. Livesay, OSU Extension",
+      "url": "https://catalog.extension.oregonstate.edu/em8651"
+    },
+    {
+      "title": "Septic systems, graywater systems and stormwater permitting (see the Septic Smart page)",
+      "source": "Oregon Department of Environmental Quality",
+      "url": "http://www.oregon.gov/deq"
+    },
+    {
+      "title": "Wells, water rights, dams, water law, water conservation, and more",
+      "source": "Oregon Water Resources Department",
+      "url": "http://www.oregon.gov/OWRD"
+    },
+    {
+      "title": "Oregon Smart Guide: Rainwater Harvesting",
+      "source": "Oregon Department of Consumer and Business Services",
+      "url": "https://www.oregon.gov/bcd/Documents/brochures/3660.pdf"
+    },
+    {
+      "title": "Stormwater resources (under Natural Resources)",
+      "source": "Rogue Valley Council of Governments",
+      "url": "https://rvcog.org"
+    },
+    {
+      "title": "Stormwater resources (under Stormwater Quality)",
+      "source": "Rogue Valley Sewer Services",
+      "url": "https://www.rvsss.us"
+    },
+    {
+      "title": "Stream Smart: information on stormwater",
+      "url": "https://www.stream-smart.com"
+    },
+    {
+      "title": "The Oregon Rain Garden Guide",
+      "source": "Oregon Sea Grant",
+      "url": "https://seagrant.oregonstate.edu/sgpubs/oregon-rain-garden-guide",
+      "from": "course-2026"
+    },
+    {
+      "title": "Understanding Rural Water Systems",
+      "source": "Mother Earth News",
+      "url": "https://www.motherearthnews.com/homesteading-and-livestock/rural-water-systems-zmaz87sozgoe/",
+      "from": "course-2026"
+    },
+    {
+      "title": "About Home Water Treatment Systems",
+      "source": "Centers for Disease Control and Prevention",
+      "url": "https://www.cdc.gov/drinking-water/about/about-home-water-treatment-systems.html",
+      "from": "course-2026"
+    },
+    {
+      "title": "How to Care for Your Septic System",
+      "source": "U.S. Environmental Protection Agency",
+      "url": "https://www.epa.gov/septic/how-care-your-septic-system",
+      "from": "course-2026"
+    },
+    {
+      "title": "Building Codes Division",
+      "source": "Oregon Department of Consumer and Business Services",
+      "url": "https://www.oregon.gov/bcd",
+      "from": "course-2026"
+    },
+    {
+      "title": "Medford AgriMet Weather Station",
+      "source": "U.S. Bureau of Reclamation",
+      "url": "https://www.usbr.gov/pn/agrimet/agrimetmap/mdfoda.html",
+      "from": "course-2026"
+    }
+  ],
+  "videos": [
+    {
+      "title": "Rural Water Systems, with Stan Dean (class recording)",
+      "source": "OSU Land Steward Program",
+      "url": "https://www.youtube.com/watch?v=6352iup9UxM",
+      "from": "course-2026"
+    }
+  ]
+}

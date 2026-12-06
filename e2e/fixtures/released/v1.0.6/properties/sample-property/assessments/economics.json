@@ -1,0 +1,189 @@
+{
+  "schemaVersion": 1,
+  "guideline": "economics",
+  "assessedOn": {
+    "year": 2026,
+    "season": "fall"
+  },
+  "answers": {
+    "income-natural-resources": {
+      "value": "yes",
+      "note": ""
+    },
+    "income-agriculture": {
+      "value": "yes",
+      "note": ""
+    },
+    "offset-costs-nice": {
+      "value": "yes",
+      "note": ""
+    },
+    "maintain-tax-status": {
+      "value": "yes",
+      "note": ""
+    },
+    "periodic-income": {
+      "value": "yes",
+      "note": ""
+    },
+    "care-for-land": {
+      "value": "yes",
+      "note": ""
+    },
+    "food-for-family": {
+      "value": "yes",
+      "note": ""
+    },
+    "time-with-family": {
+      "value": "yes",
+      "note": ""
+    },
+    "pass-to-family": {
+      "value": "yes",
+      "note": ""
+    },
+    "income-real-estate": {
+      "value": "no",
+      "note": ""
+    },
+    "money-not-an-issue": {
+      "value": "no",
+      "note": ""
+    },
+    "offset-costs-essential": {
+      "value": "no",
+      "note": ""
+    },
+    "regular-income": {
+      "value": "no",
+      "note": ""
+    },
+    "main-income": {
+      "value": "no",
+      "note": ""
+    },
+    "own-boss": {
+      "value": "no",
+      "note": ""
+    },
+    "sell-land": {
+      "value": "no",
+      "note": ""
+    },
+    "conservation-easement": {
+      "value": "no",
+      "note": ""
+    },
+    "donate-land": {
+      "value": "no",
+      "note": ""
+    },
+    "retirement-plan": {
+      "value": "not-sure",
+      "note": ""
+    },
+    "food-for-community": {
+      "value": "not-sure",
+      "note": ""
+    },
+    "succession-plan": {
+      "value": "not-sure",
+      "note": ""
+    },
+    "income-other": {
+      "value": "yes",
+      "note": "",
+      "writeIn": "Firewood sales"
+    },
+    "special-assessment": {
+      "value": "yes",
+      "note": "Need to sell about $1,000 a year of beef to keep farm deferral."
+    },
+    "zoning-questions": {
+      "value": "no",
+      "note": ""
+    },
+    "other-regulations": {
+      "value": "no",
+      "note": ""
+    },
+    "necessary-infrastructure": {
+      "value": "no",
+      "note": "Need a small loading chute and a covered hay shed."
+    },
+    "maintenance-upgrades": {
+      "value": "yes",
+      "note": "Cross fence, ditch pipe repair."
+    },
+    "issues-pasture": {
+      "value": "yes",
+      "note": "Uneven irrigation limits how many cattle we can sell."
+    },
+    "issues-wildlife": {
+      "value": "no",
+      "note": ""
+    },
+    "issues-soil": {
+      "value": "no",
+      "note": ""
+    },
+    "issues-forest": {
+      "value": "yes",
+      "note": "Thinning the fir costs money; firewood sales might cover some of it."
+    },
+    "issues-wildfire": {
+      "value": "yes",
+      "note": "Fuel reduction around the house is the biggest single cost ahead."
+    },
+    "issues-water": {
+      "value": "yes",
+      "note": "Fencing the creek means a new water source for the cattle."
+    }
+  },
+  "records": {},
+  "responses": {
+    "time-energy-now": "About 15 hours a week between the two of us.",
+    "time-energy-5-years": "More once Alex retires — maybe 25 hours a week.",
+    "time-energy-10-years": "Less heavy work; we'll want help with fencing and wood.",
+    "physical-work": "Mostly us. A neighbor helps move cattle; we hire out the big brush clearing.",
+    "relationships": "We decide together. Our daughter may take on the cattle one day, so we want her involved in plans.",
+    "financial-needs": "About $8,000 over three years for fencing, the chute and fuel reduction.",
+    "sources-personal": "Savings and firewood sales.",
+    "sources-borrowing": "Would rather not borrow; will look at NRCS cost share first.",
+    "business-plan": "No — a simple budget for the cattle would be a good start."
+  },
+  "review": {
+    "healthy": [],
+    "concerns": [],
+    "overallCondition": null,
+    "investigate": []
+  },
+  "summary": {
+    "goals": [
+      {
+        "id": "e-g1",
+        "text": "Maintain special assessment tax status.",
+        "from": "example-goal:0"
+      },
+      {
+        "id": "e-g2",
+        "text": "Reduce maintenance costs.",
+        "from": "example-goal:1"
+      }
+    ],
+    "findings": "<p>The cattle keep the farm tax deferral and roughly cover their own costs. The big expenses ahead — creek fencing, fuel reduction and cross fencing — are stewardship work rather than income, so cost-share programs matter more than new income.</p>",
+    "followUps": [
+      {
+        "id": "e-f1",
+        "text": "Ask NRCS and the Soil and Water Conservation District about cost share for creek fencing and fuel reduction"
+      },
+      {
+        "id": "e-f2",
+        "text": "Keep a simple cattle budget for one year",
+        "from": "business-plan"
+      }
+    ],
+    "extra": {}
+  },
+  "updatedAt": "2026-10-01T17:00:00.000Z"
+}

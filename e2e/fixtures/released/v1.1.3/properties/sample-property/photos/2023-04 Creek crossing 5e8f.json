@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "5e8f2b94-1a4c-4b6d-b253-4d5e6f7a8b04",
+  "file": "2023-04 Creek crossing 5e8f.png",
+  "takenOn": {
+    "year": 2023,
+    "month": 4
+  },
+  "caption": "Before fencing and planting willow cuttings.",
+  "places": [
+    "point:point-creek",
+    "zone:zone-creek",
+    "action:action-creek-fence"
+  ],
+  "addedAt": "2026-10-02T17:03:00.000Z"
+}

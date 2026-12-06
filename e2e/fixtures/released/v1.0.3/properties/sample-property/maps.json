@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "maps": [
+    {
+      "id": "sketch",
+      "image": "sketch.png",
+      "caption": "Property sketch with management zones (sample drawing)",
+      "page": 1
+    }
+  ],
+  "updatedAt": "2026-10-01T17:00:00.000Z"
+}

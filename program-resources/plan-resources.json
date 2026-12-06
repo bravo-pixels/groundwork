@@ -1,0 +1,54 @@
+{
+  "source": "EM 9335, From Vision to Reality (2021), p. 6, Resources",
+  "links": [
+    {
+      "section": "map",
+      "group": "Creating a map of your land",
+      "title": "How to Create a Property Map with Google Maps",
+      "source": "a tutorial by Amy Grotta",
+      "url": "https://www.youtube.com/watch?v=7XIw3fqOxWM"
+    },
+    {
+      "section": "map",
+      "group": "Creating a map of your land",
+      "title": "Landmapper",
+      "url": "https://landmapper.ecotrust.org"
+    },
+    {
+      "section": "map",
+      "group": "Creating a map of your land",
+      "title": "Digital mapping tools: part one, the basics",
+      "source": "OSU Extension",
+      "url": "https://extension.oregonstate.edu/forests/health-managment/digital-mapping-tools-part-1-basics"
+    },
+    {
+      "section": "map",
+      "group": "Creating a map of your land",
+      "title": "Land Survey and Mapping: An Introduction for Woodland Owners (PNW 581)",
+      "url": "https://catalog.extension.oregonstate.edu/pnw581"
+    },
+    {
+      "section": "map",
+      "group": "Creating a map of your land",
+      "title": "Using Digital Mapping Apps",
+      "source": "Oregon State University Extension",
+      "url": "https://blogs.oregonstate.edu/woodlandmappingapps/class-materials/",
+      "from": "course-2026"
+    },
+    {
+      "section": "map",
+      "group": "Creating a map of your land",
+      "title": "Tree School Online: Making Maps for Management Planning",
+      "source": "Oregon State University Extension",
+      "url": "https://www.youtube.com/watch?v=uVWIU3K7_0I",
+      "from": "course-2026"
+    },
+    {
+      "section": "photos",
+      "group": "Photo point monitoring",
+      "title": "Quick Guide to Photo Point Monitoring",
+      "source": "USDA Natural Resources Conservation Service",
+      "url": "https://efotg.sc.egov.usda.gov/references/public/NM/bio61a6_PhotoDocumentation_Protocol.pdf"
+    }
+  ]
+}

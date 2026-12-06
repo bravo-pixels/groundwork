@@ -1,0 +1,472 @@
+{
+  "schemaVersion": 1,
+  "guideline": "water",
+  "assessedOn": {
+    "year": 2026,
+    "season": "fall"
+  },
+  "answers": {
+    "source-well": {
+      "value": "yes",
+      "note": "Domestic well by the house, drilled 1998, 180 ft"
+    },
+    "source-municipal": {
+      "value": "no",
+      "note": ""
+    },
+    "source-spring": {
+      "value": "no",
+      "note": ""
+    },
+    "source-stream-diversion": {
+      "value": "no",
+      "note": ""
+    },
+    "source-irrigation-district": {
+      "value": "yes",
+      "note": "Ditch delivery for the pasture, April to September"
+    },
+    "source-rainwater": {
+      "value": "yes",
+      "note": "1,500-gallon tank off the barn roof, for the garden"
+    },
+    "source-graywater": {
+      "value": "no",
+      "note": ""
+    },
+    "rights-documented": {
+      "value": "yes",
+      "note": "District agreement in the house file"
+    },
+    "rights-understood": {
+      "value": "not-sure",
+      "note": ""
+    },
+    "well-enough": {
+      "value": "yes",
+      "note": "About 8 gallons a minute, tested 2021"
+    },
+    "well-quality": {
+      "value": "not-sure",
+      "note": "Not tested since we bought the place"
+    },
+    "well-functions": {
+      "value": "yes",
+      "note": ""
+    },
+    "well-accessible": {
+      "value": "yes",
+      "note": ""
+    },
+    "spring-enough": {
+      "value": "na",
+      "note": ""
+    },
+    "spring-quality": {
+      "value": "na",
+      "note": ""
+    },
+    "spring-functions": {
+      "value": "na",
+      "note": ""
+    },
+    "spring-box": {
+      "value": "na",
+      "note": ""
+    },
+    "spring-accessible": {
+      "value": "na",
+      "note": ""
+    },
+    "irrigation-enough": {
+      "value": "yes",
+      "note": ""
+    },
+    "irrigation-timing": {
+      "value": "yes",
+      "note": ""
+    },
+    "irrigation-quality": {
+      "value": "yes",
+      "note": ""
+    },
+    "irrigation-functions": {
+      "value": "no",
+      "note": "The ditch pipe leaks at the second paddock"
+    },
+    "irrigation-accessible": {
+      "value": "yes",
+      "note": ""
+    },
+    "irrigation-type-suitable": {
+      "value": "no",
+      "note": "Flood irrigation misses the high side"
+    },
+    "pond-source-known": {
+      "value": "yes",
+      "note": "Fed by the ditch"
+    },
+    "pond-holds-water": {
+      "value": "yes",
+      "note": ""
+    },
+    "pond-dikes-adequate": {
+      "value": "not-sure",
+      "note": ""
+    },
+    "pond-nuisance": {
+      "value": "yes",
+      "note": "Algae every August"
+    },
+    "septic-functions": {
+      "value": "yes",
+      "note": ""
+    },
+    "septic-accessible": {
+      "value": "no",
+      "note": "Lid is under the deck"
+    },
+    "rainwater-uses": {
+      "value": "yes",
+      "note": ""
+    },
+    "rainwater-quantity": {
+      "value": "no",
+      "note": "Tank runs dry by mid-July"
+    },
+    "rainwater-functions": {
+      "value": "yes",
+      "note": ""
+    },
+    "rainwater-accessible": {
+      "value": "yes",
+      "note": ""
+    },
+    "graywater-uses": {
+      "value": "na",
+      "note": ""
+    },
+    "graywater-quantity": {
+      "value": "na",
+      "note": ""
+    },
+    "graywater-functions": {
+      "value": "na",
+      "note": ""
+    },
+    "graywater-accessible": {
+      "value": "na",
+      "note": ""
+    },
+    "stormwater-standing": {
+      "value": "yes",
+      "note": "Puddles against the barn's north wall"
+    },
+    "downspouts-directed": {
+      "value": "no",
+      "note": ""
+    },
+    "stormwater-erosion": {
+      "value": "no",
+      "note": ""
+    },
+    "stormwater-contaminants": {
+      "value": "not-sure",
+      "note": "Barn runoff passes the manure pile"
+    },
+    "conservation": {
+      "value": "yes",
+      "note": ""
+    },
+    "good-working-order": {
+      "value": "yes",
+      "note": ""
+    },
+    "underground-known": {
+      "value": "no",
+      "note": "Not sure where the well line runs"
+    },
+    "instructions-available": {
+      "value": "no",
+      "note": ""
+    },
+    "contingency-plans": {
+      "value": "no",
+      "note": ""
+    },
+    "well-flow-checked": {
+      "value": "ongoing",
+      "note": ""
+    },
+    "well-quality-checked": {
+      "value": "need-to-do",
+      "note": ""
+    },
+    "well-accessible-all-seasons": {
+      "value": "ongoing",
+      "note": ""
+    },
+    "spring-flow-checked": {
+      "value": "na",
+      "note": ""
+    },
+    "spring-quality-checked": {
+      "value": "na",
+      "note": ""
+    },
+    "spring-protected": {
+      "value": "na",
+      "note": ""
+    },
+    "diversions-screened": {
+      "value": "na",
+      "note": ""
+    },
+    "farming-minimizes-soil-loss": {
+      "value": "ongoing",
+      "note": ""
+    },
+    "runoff-minimized": {
+      "value": "consider",
+      "note": ""
+    },
+    "chemicals-used-appropriately": {
+      "value": "ongoing",
+      "note": ""
+    },
+    "pond-vegetation-control": {
+      "value": "consider",
+      "note": ""
+    },
+    "pond-pests-controlled": {
+      "value": "ongoing",
+      "note": "Mosquito fish"
+    },
+    "pond-nutrients-kept-out": {
+      "value": "need-to-do",
+      "note": ""
+    },
+    "pond-no-exotics": {
+      "value": "ongoing",
+      "note": ""
+    },
+    "septic-no-harmful-wastes": {
+      "value": "ongoing",
+      "note": ""
+    },
+    "septic-pumped": {
+      "value": "need-to-do",
+      "note": "Last pumped 2019"
+    },
+    "drain-field-no-trees": {
+      "value": "ongoing",
+      "note": ""
+    },
+    "drain-field-kept-clear": {
+      "value": "ongoing",
+      "note": ""
+    },
+    "septic-accessible-all-seasons": {
+      "value": "need-to-do",
+      "note": ""
+    },
+    "rainwater-debris-control": {
+      "value": "completed",
+      "note": "Screened inlet added 2025"
+    },
+    "nonpotable-identified": {
+      "value": "need-to-do",
+      "note": ""
+    },
+    "graywater-no-harmful-wastes": {
+      "value": "na",
+      "note": ""
+    },
+    "conveyed-from-structures": {
+      "value": "need-to-do",
+      "note": ""
+    },
+    "velocity-controlled": {
+      "value": "ongoing",
+      "note": ""
+    },
+    "stormwater-clean": {
+      "value": "consider",
+      "note": ""
+    },
+    "stormwater-percolates": {
+      "value": "consider",
+      "note": ""
+    },
+    "vegetative-systems": {
+      "value": "consider",
+      "note": ""
+    },
+    "conservation-practiced": {
+      "value": "ongoing",
+      "note": ""
+    },
+    "components-inspected": {
+      "value": "ongoing",
+      "note": ""
+    },
+    "underground-documented": {
+      "value": "need-to-do",
+      "note": ""
+    },
+    "instructions-kept": {
+      "value": "consider",
+      "note": ""
+    },
+    "contingency-in-place": {
+      "value": "consider",
+      "note": ""
+    },
+    "knows-regulations": {
+      "value": "ongoing",
+      "note": ""
+    },
+    "permits-in-place": {
+      "value": "completed",
+      "note": ""
+    },
+    "built-to-regulations": {
+      "value": "ongoing",
+      "note": ""
+    }
+  },
+  "records": {},
+  "responses": {},
+  "review": {
+    "healthy": [],
+    "concerns": [],
+    "overallCondition": null,
+    "investigate": [],
+    "systems": {
+      "potable": {
+        "condition": "fair",
+        "actions": [
+          {
+            "id": "w-p1",
+            "text": "Test the well for bacteria, nitrate and arsenic",
+            "from": "well-quality"
+          },
+          {
+            "id": "w-p2",
+            "text": "Map where the well line runs to the house"
+          }
+        ]
+      },
+      "irrigation-water": {
+        "condition": "fair",
+        "actions": [
+          {
+            "id": "w-i1",
+            "text": "Fix the leaking ditch pipe at the second paddock",
+            "from": "irrigation-functions"
+          },
+          {
+            "id": "w-i2",
+            "text": "Ask the district about gated pipe to reach the high side",
+            "from": "irrigation-type-suitable"
+          }
+        ]
+      },
+      "ponds-system": {
+        "condition": "poor",
+        "actions": [
+          {
+            "id": "w-o1",
+            "text": "Keep cattle and pasture runoff out of the pond",
+            "from": "pond-nuisance"
+          },
+          {
+            "id": "w-o2",
+            "text": "Have the dike looked at",
+            "from": "pond-dikes-adequate"
+          }
+        ]
+      },
+      "wastewater": {
+        "condition": "fair",
+        "actions": [
+          {
+            "id": "w-s1",
+            "text": "Have the septic tank pumped and inspected"
+          },
+          {
+            "id": "w-s2",
+            "text": "Put a hatch in the deck over the tank lid",
+            "from": "septic-accessible"
+          }
+        ]
+      },
+      "rainwater-system": {
+        "condition": "excellent",
+        "actions": [
+          {
+            "id": "w-r1",
+            "text": "Label the barn tank “not for drinking”"
+          }
+        ]
+      },
+      "stormwater-system": {
+        "condition": "poor",
+        "actions": [
+          {
+            "id": "w-t1",
+            "text": "Add gutters and a downspout on the barn's north side",
+            "from": "stormwater-standing"
+          },
+          {
+            "id": "w-t2",
+            "text": "Move the manure pile out of the barn runoff",
+            "from": "stormwater-contaminants"
+          }
+        ]
+      }
+    }
+  },
+  "summary": {
+    "goals": [
+      {
+        "id": "w-g1",
+        "text": "Safe drinking water, tested every year"
+      },
+      {
+        "id": "w-g2",
+        "text": "Irrigation that reaches the whole pasture without waste"
+      }
+    ],
+    "findings": "<p>The domestic well gives plenty of water but hasn't been tested since we bought the place. The ditch delivery is adequate, but the pipe leaks and flood irrigation misses the high side. The pond grows algae every August — likely runoff from the pasture. The septic system works but the tank is under the deck and was last pumped in 2019. The barn roof sends water against the north wall and past the manure pile. Healthy: plenty of well water, a well-screened rainwater tank, and permits and agreements in order.</p>",
+    "followUps": [
+      {
+        "id": "w-f1",
+        "text": "Test the well for bacteria, nitrate and arsenic",
+        "from": "system-action:w-p1"
+      },
+      {
+        "id": "w-f2",
+        "text": "Have the septic tank pumped and inspected",
+        "from": "septic-pumped"
+      },
+      {
+        "id": "w-f3",
+        "text": "Add gutters and a downspout on the barn's north side",
+        "from": "system-action:w-t1"
+      },
+      {
+        "id": "w-f4",
+        "text": "Fix the leaking ditch pipe at the second paddock",
+        "from": "system-action:w-i1"
+      },
+      {
+        "id": "w-f5",
+        "text": "Draw a map of buried lines and tanks, and keep it with the house papers",
+        "from": "underground-documented"
+      }
+    ],
+    "extra": {}
+  },
+  "updatedAt": "2026-10-01T17:00:00.000Z"
+}

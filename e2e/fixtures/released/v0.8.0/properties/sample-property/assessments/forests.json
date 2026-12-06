@@ -1,0 +1,471 @@
+{
+  "schemaVersion": 1,
+  "guideline": "forests",
+  "assessedOn": {
+    "year": 2026,
+    "season": "fall"
+  },
+  "answers": {
+    "conifer-forest": {
+      "value": "no",
+      "note": ""
+    },
+    "conifer-hardwood-mix": {
+      "value": "yes",
+      "note": ""
+    },
+    "hardwood-forest": {
+      "value": "no",
+      "note": ""
+    },
+    "oak-woodland": {
+      "value": "yes",
+      "note": ""
+    },
+    "trees-and-brush": {
+      "value": "yes",
+      "note": "Buckbrush and manzanita on the upper oak slope."
+    },
+    "species-mix-other": {
+      "value": "no",
+      "note": ""
+    },
+    "aspect-flat": {
+      "value": "no",
+      "note": ""
+    },
+    "terrain-steep": {
+      "value": "no",
+      "note": ""
+    },
+    "terrain-flat-moderate": {
+      "value": "no",
+      "note": ""
+    },
+    "terrain-varied": {
+      "value": "yes",
+      "note": ""
+    },
+    "access-most": {
+      "value": "yes",
+      "note": ""
+    },
+    "access-limited": {
+      "value": "yes",
+      "note": "No way into the top of the fir slope except on foot."
+    },
+    "bare-soil": {
+      "value": "no",
+      "note": ""
+    },
+    "recent-erosion": {
+      "value": "yes",
+      "note": "Rills on the old skid trail above the creek."
+    },
+    "soil-compaction": {
+      "value": "no",
+      "note": ""
+    },
+    "roads-eroding": {
+      "value": "not-sure",
+      "note": ""
+    },
+    "culverts-undersized": {
+      "value": "no",
+      "note": ""
+    },
+    "many-stream-crossings": {
+      "value": "no",
+      "note": ""
+    },
+    "roads-drain-to-streams": {
+      "value": "no",
+      "note": ""
+    },
+    "streams-unbuffered": {
+      "value": "no",
+      "note": "Shaded in the woods; the open stretch is in the pasture (see Wildlife)."
+    },
+    "weeds-numerous": {
+      "value": "no",
+      "note": ""
+    },
+    "excess-ground-fuels": {
+      "value": "yes",
+      "note": "Slash piles from the 2023 firewood cutting were never burned."
+    },
+    "excess-ladder-fuels": {
+      "value": "yes",
+      "note": "Young fir under the oaks all along the north slope."
+    },
+    "density-high": {
+      "value": "yes",
+      "note": "Fir crowding the older oaks."
+    },
+    "density-very-high": {
+      "value": "yes",
+      "note": "Fir crowding the older oaks."
+    },
+    "recent-mortality": {
+      "value": "no",
+      "note": ""
+    },
+    "dieback": {
+      "value": "not-sure",
+      "note": "Some fir tops browning — drought or beetles?"
+    },
+    "low-vigor": {
+      "value": "yes",
+      "note": ""
+    },
+    "lacks-undergrowth": {
+      "value": "no",
+      "note": ""
+    },
+    "few-snags-logs": {
+      "value": "no",
+      "note": ""
+    },
+    "soils-deep": {
+      "value": "yes",
+      "note": ""
+    },
+    "roads-good-drainage": {
+      "value": "yes",
+      "note": ""
+    },
+    "roads-no-sediment": {
+      "value": "yes",
+      "note": ""
+    },
+    "streams-clear": {
+      "value": "yes",
+      "note": ""
+    },
+    "streams-buffered": {
+      "value": "yes",
+      "note": ""
+    },
+    "weed-free": {
+      "value": "yes",
+      "note": ""
+    },
+    "fire-resistant-trees": {
+      "value": "yes",
+      "note": ""
+    },
+    "fuels-light": {
+      "value": "no",
+      "note": ""
+    },
+    "crown-ratios": {
+      "value": "not-sure",
+      "note": ""
+    },
+    "forest-diverse": {
+      "value": "yes",
+      "note": "Black and white oak, madrone, Douglas-fir, a few ponderosa pine."
+    },
+    "not-overly-dense": {
+      "value": "no",
+      "note": ""
+    },
+    "mortality-scattered": {
+      "value": "yes",
+      "note": ""
+    },
+    "dead-wood-abundant": {
+      "value": "yes",
+      "note": ""
+    },
+    "habitat-features": {
+      "value": "yes",
+      "note": ""
+    },
+    "wildlife-use": {
+      "value": "yes",
+      "note": "Deer trails, woodpecker holes, a bobcat on the trail camera."
+    },
+    "forested-stream-buffer": {
+      "value": "ongoing",
+      "note": ""
+    },
+    "no-equipment-in-streams": {
+      "value": "ongoing",
+      "note": ""
+    },
+    "roads-away-from-streams": {
+      "value": "ongoing",
+      "note": ""
+    },
+    "roads-minimize-runoff": {
+      "value": "na",
+      "note": ""
+    },
+    "size-culverts": {
+      "value": "na",
+      "note": ""
+    },
+    "herbicide-label": {
+      "value": "ongoing",
+      "note": ""
+    },
+    "maintain-cover": {
+      "value": "ongoing",
+      "note": ""
+    },
+    "monitor-runoff": {
+      "value": "need-to-do",
+      "note": ""
+    },
+    "restore-eroding": {
+      "value": "need-to-do",
+      "note": "The old skid trail above the creek."
+    },
+    "minimize-disturbance": {
+      "value": "ongoing",
+      "note": ""
+    },
+    "equipment-on-trails": {
+      "value": "ongoing",
+      "note": ""
+    },
+    "revegetate-quickly": {
+      "value": "consider",
+      "note": ""
+    },
+    "balance-litter-slash": {
+      "value": "consider",
+      "note": ""
+    },
+    "monitor-weeds": {
+      "value": "ongoing",
+      "note": "Walk the road every spring for broom."
+    },
+    "ipm-weeds": {
+      "value": "completed",
+      "note": "Pulled the broom patch at the gate, 2025."
+    },
+    "prevent-introductions": {
+      "value": "ongoing",
+      "note": ""
+    },
+    "fire-access-roads": {
+      "value": "consider",
+      "note": ""
+    },
+    "reduce-surface-fuels": {
+      "value": "need-to-do",
+      "note": "Burn or chip the 2023 slash piles."
+    },
+    "reduce-ladder-fuels": {
+      "value": "need-to-do",
+      "note": ""
+    },
+    "break-crown-continuity": {
+      "value": "consider",
+      "note": ""
+    },
+    "retain-fire-resistant": {
+      "value": "need-to-do",
+      "note": ""
+    },
+    "strategic-fuels": {
+      "value": "consider",
+      "note": ""
+    },
+    "assess-regularly": {
+      "value": "ongoing",
+      "note": ""
+    },
+    "match-species": {
+      "value": "consider",
+      "note": ""
+    },
+    "thin-dense": {
+      "value": "need-to-do",
+      "note": ""
+    },
+    "retain-vigorous": {
+      "value": "need-to-do",
+      "note": ""
+    },
+    "space-shade-intolerant": {
+      "value": "need-to-do",
+      "note": ""
+    },
+    "seed-zone": {
+      "value": "na",
+      "note": ""
+    },
+    "seedling-handling": {
+      "value": "na",
+      "note": ""
+    },
+    "site-prep": {
+      "value": "na",
+      "note": ""
+    },
+    "inventory-habitat": {
+      "value": "ongoing",
+      "note": ""
+    },
+    "promote-habitat": {
+      "value": "ongoing",
+      "note": ""
+    },
+    "diverse-structure": {
+      "value": "consider",
+      "note": ""
+    },
+    "retain-snags": {
+      "value": "ongoing",
+      "note": ""
+    },
+    "follow-fpa": {
+      "value": "ongoing",
+      "note": ""
+    },
+    "notification": {
+      "value": "need-to-do",
+      "note": "Before the thinning."
+    }
+  },
+  "records": {
+    "slope-aspect": [
+      {
+        "id": "a-1",
+        "values": {
+          "from": "SE",
+          "to": "W"
+        }
+      },
+      {
+        "id": "a-2",
+        "values": {
+          "from": "NW",
+          "to": "NE"
+        }
+      }
+    ],
+    "main-tree-species": [
+      {
+        "id": "t-1",
+        "values": {
+          "species": "Douglas-fir"
+        }
+      },
+      {
+        "id": "t-2",
+        "values": {
+          "species": "Oregon white oak"
+        }
+      },
+      {
+        "id": "t-3",
+        "values": {
+          "species": "California black oak"
+        }
+      },
+      {
+        "id": "t-4",
+        "values": {
+          "species": "Pacific madrone"
+        }
+      },
+      {
+        "id": "t-5",
+        "values": {
+          "species": "Ponderosa pine"
+        }
+      }
+    ]
+  },
+  "responses": {},
+  "review": {
+    "healthy": [
+      {
+        "id": "f-h1",
+        "text": "Big old oaks and pines still standing among the fir",
+        "from": "fire-resistant-trees"
+      },
+      {
+        "id": "f-h2",
+        "text": "A good mix of species, with plenty of wildlife sign",
+        "from": "forest-diverse"
+      }
+    ],
+    "concerns": [
+      {
+        "id": "f-c1",
+        "text": "Fir crowding the older oaks on the north slope",
+        "from": "density-very-high"
+      },
+      {
+        "id": "f-c2",
+        "text": "Ladder fuels under the oaks",
+        "from": "excess-ladder-fuels"
+      },
+      {
+        "id": "f-c3",
+        "text": "Unburned slash piles from 2023",
+        "from": "excess-ground-fuels"
+      },
+      {
+        "id": "f-c4",
+        "text": "Old skid trail eroding above the creek",
+        "from": "recent-erosion"
+      }
+    ],
+    "overallCondition": null,
+    "investigate": [
+      {
+        "id": "f-i1",
+        "text": "Why are some fir tops browning — drought or bark beetles?",
+        "from": "dieback"
+      },
+      {
+        "id": "f-i2",
+        "text": "Ask the ODF stewardship forester about crown ratios when they visit",
+        "from": "crown-ratios"
+      }
+    ]
+  },
+  "summary": {
+    "goals": [
+      {
+        "id": "f-g1",
+        "text": "Release the big oaks from the fir"
+      },
+      {
+        "id": "f-g2",
+        "text": "A woodland that can take a wildfire without losing its overstory"
+      }
+    ],
+    "findings": "<p>A mixed oak and conifer woodland in fair shape. Douglas-fir has filled in under and around the older oaks on the north slope, building ladder fuels and crowding the oaks. The 2023 slash piles are still there. The old skid trail above the creek is eroding. Healthy: big fire-resistant oaks and pines remain, the mix of species is good, and wildlife use is high.</p>",
+    "followUps": [
+      {
+        "id": "f-f1",
+        "text": "Thin the fir away from the big oaks on the north slope, keeping some dense patches for cover",
+        "from": "thin-dense"
+      },
+      {
+        "id": "f-f2",
+        "text": "Burn or chip the 2023 slash piles this winter",
+        "from": "reduce-surface-fuels"
+      },
+      {
+        "id": "f-f3",
+        "text": "Water-bar and seed the old skid trail above the creek",
+        "from": "restore-eroding"
+      },
+      {
+        "id": "f-f4",
+        "text": "File a notification of operations with ODF before thinning",
+        "from": "notification"
+      }
+    ],
+    "extra": {}
+  },
+  "updatedAt": "2026-10-01T17:00:00.000Z"
+}

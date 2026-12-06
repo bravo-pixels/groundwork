@@ -1,0 +1,52 @@
+name: Something isn't working
+description: Groundwork did something wrong, or something you expected didn't happen.
+labels: ["problem"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time. Please leave out anything private from your plan: names,
+        addresses, notes or photos. For a security problem, use SECURITY.md instead of an issue.
+  - type: input
+    id: version
+    attributes:
+      label: Groundwork version
+      description: It's at the bottom of the sidebar, and in Settings › About.
+      placeholder: "1.3.0"
+    validations:
+      required: true
+  - type: dropdown
+    id: system
+    attributes:
+      label: Your computer
+      options:
+        - macOS
+        - Windows
+        - Linux
+    validations:
+      required: true
+  - type: input
+    id: system-version
+    attributes:
+      label: System version
+      placeholder: "macOS 15.2, Windows 11, Ubuntu 24.04…"
+  - type: textarea
+    id: steps
+    attributes:
+      label: What you did
+      description: The steps, one by one, so someone else can do the same.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+    validations:
+      required: true
+  - type: textarea
+    id: happened
+    attributes:
+      label: What happened instead
+      description: Any message Groundwork showed, word for word. A screenshot helps, if nothing private is in it.
+    validations:
+      required: true

@@ -1,0 +1,359 @@
+{
+  "schemaVersion": 1,
+  "guideline": "wildlife",
+  "assessedOn": {
+    "year": 2026,
+    "season": "fall"
+  },
+  "answers": {
+    "evidence-of-wildlife": {
+      "value": "yes",
+      "note": ""
+    },
+    "native-species-present": {
+      "value": "yes",
+      "note": ""
+    },
+    "habitat-oak": {
+      "value": "yes",
+      "note": ""
+    },
+    "habitat-mixed-conifer": {
+      "value": "yes",
+      "note": ""
+    },
+    "habitat-meadows": {
+      "value": "yes",
+      "note": ""
+    },
+    "habitat-riparian": {
+      "value": "yes",
+      "note": ""
+    },
+    "berry-plants": {
+      "value": "yes",
+      "note": ""
+    },
+    "seed-plants": {
+      "value": "yes",
+      "note": ""
+    },
+    "vegetation-structure": {
+      "value": "yes",
+      "note": ""
+    },
+    "snags-logs-brush": {
+      "value": "yes",
+      "note": ""
+    },
+    "neighbors-habitat": {
+      "value": "yes",
+      "note": ""
+    },
+    "habitat-connections": {
+      "value": "yes",
+      "note": ""
+    },
+    "habitat-grasslands": {
+      "value": "no",
+      "note": ""
+    },
+    "habitat-wetlands": {
+      "value": "no",
+      "note": ""
+    },
+    "habitat-open-water": {
+      "value": "no",
+      "note": ""
+    },
+    "habitat-shrublands": {
+      "value": "no",
+      "note": ""
+    },
+    "human-made-water": {
+      "value": "no",
+      "note": ""
+    },
+    "cover-crops": {
+      "value": "no",
+      "note": ""
+    },
+    "nesting-boxes": {
+      "value": "no",
+      "note": ""
+    },
+    "amphibian-fish-habitat": {
+      "value": "no",
+      "note": ""
+    },
+    "water-vegetation-cover": {
+      "value": "not-sure",
+      "note": ""
+    },
+    "cavity-trees": {
+      "value": "not-sure",
+      "note": ""
+    },
+    "insect-host-plants": {
+      "value": "not-sure",
+      "note": ""
+    },
+    "invasive-problem-areas": {
+      "value": "yes",
+      "note": "Himalayan blackberry along the creek; Scotch broom spreading on the upper road cut."
+    },
+    "year-round-water": {
+      "value": "no",
+      "note": "Creek is dry from mid-July to the first fall rains."
+    },
+    "shaded-streams": {
+      "value": "no",
+      "note": "Only the lower 200 feet has alders; the pasture stretch is open."
+    },
+    "water-disturbance": {
+      "value": "yes",
+      "note": "Cattle cross the creek in two places and the banks are broken down."
+    },
+    "habitat-other": {
+      "value": "yes",
+      "note": "",
+      "writeIn": "Rock outcrops on the ridge"
+    },
+    "food-other": {
+      "value": "yes",
+      "note": "",
+      "writeIn": "Acorns"
+    },
+    "horticultural-flowers": {
+      "value": "yes",
+      "note": ""
+    },
+    "field-borders": {
+      "value": "yes",
+      "note": ""
+    },
+    "fencerows-present": {
+      "value": "yes",
+      "note": ""
+    },
+    "native-grass-cover": {
+      "value": "yes",
+      "note": ""
+    },
+    "list-native-wildlife": {
+      "value": "ongoing",
+      "note": ""
+    },
+    "list-habitat-resources": {
+      "value": "ongoing",
+      "note": ""
+    },
+    "check-invasive-use": {
+      "value": "ongoing",
+      "note": ""
+    },
+    "list-expectations": {
+      "value": "completed",
+      "note": ""
+    },
+    "list-wildlife-to-attract": {
+      "value": "completed",
+      "note": ""
+    },
+    "compare-neighbors": {
+      "value": "completed",
+      "note": ""
+    },
+    "plant-native-food": {
+      "value": "completed",
+      "note": ""
+    },
+    "clean-birdfeeders": {
+      "value": "completed",
+      "note": ""
+    },
+    "fence-riparian-grazing": {
+      "value": "need-to-do",
+      "note": ""
+    },
+    "plant-riparian": {
+      "value": "need-to-do",
+      "note": ""
+    },
+    "invasive-treatment-protocols": {
+      "value": "need-to-do",
+      "note": ""
+    },
+    "create-brush-piles": {
+      "value": "consider",
+      "note": ""
+    },
+    "leave-snags": {
+      "value": "consider",
+      "note": ""
+    },
+    "build-boxes": {
+      "value": "consider",
+      "note": ""
+    },
+    "plant-hedgerow": {
+      "value": "consider",
+      "note": ""
+    },
+    "rain-garden": {
+      "value": "consider",
+      "note": ""
+    },
+    "stabilize-banks": {
+      "value": "na",
+      "note": ""
+    },
+    "clean-birdbaths": {
+      "value": "na",
+      "note": ""
+    },
+    "ponds-free-of-invasives": {
+      "value": "na",
+      "note": ""
+    },
+    "butterfly-puddling": {
+      "value": "na",
+      "note": ""
+    },
+    "plant-cover-crops": {
+      "value": "na",
+      "note": ""
+    },
+    "create-field-border": {
+      "value": "na",
+      "note": ""
+    },
+    "list-invasive-wildlife": {
+      "value": "consider",
+      "note": ""
+    },
+    "list-pest-wildlife": {
+      "value": "consider",
+      "note": ""
+    },
+    "list-treatment-plans": {
+      "value": "consider",
+      "note": ""
+    },
+    "contact-agencies-goals": {
+      "value": "consider",
+      "note": ""
+    },
+    "list-species-abundance": {
+      "value": "consider",
+      "note": ""
+    },
+    "plant-native-thickets": {
+      "value": "consider",
+      "note": ""
+    },
+    "plant-native-grass": {
+      "value": "consider",
+      "note": ""
+    },
+    "plant-host-plants": {
+      "value": "consider",
+      "note": ""
+    },
+    "improve-amphibian-habitat": {
+      "value": "consider",
+      "note": ""
+    },
+    "landscape-continuity": {
+      "value": "consider",
+      "note": ""
+    },
+    "wildlife-friendly-fencing": {
+      "value": "consider",
+      "note": ""
+    },
+    "agency-recommendations": {
+      "value": "yes",
+      "note": ""
+    },
+    "state-wildlife-rules": {
+      "value": "yes",
+      "note": ""
+    },
+    "migratory-bird-act": {
+      "value": "yes",
+      "note": ""
+    },
+    "oregon-forest-laws": {
+      "value": "not-sure",
+      "note": "Does thinning for firewood need a notification?"
+    }
+  },
+  "records": {},
+  "responses": {},
+  "review": {
+    "healthy": [],
+    "concerns": [
+      {
+        "id": "w-c1",
+        "text": "Cattle breaking down the creek banks at two crossings",
+        "from": "water-disturbance"
+      },
+      {
+        "id": "w-c2",
+        "text": "Blackberry and Scotch broom spreading",
+        "from": "invasive-problem-areas"
+      },
+      {
+        "id": "w-c3",
+        "text": "No shade over the creek where it crosses the pasture",
+        "from": "shaded-streams"
+      }
+    ],
+    "overallCondition": "fair",
+    "investigate": [
+      {
+        "id": "w-i1",
+        "text": "Which of our oaks have cavities worth protecting?",
+        "from": "cavity-trees"
+      },
+      {
+        "id": "w-i2",
+        "text": "Whether firewood thinning needs a forest-practices notification",
+        "from": "oregon-forest-laws"
+      }
+    ]
+  },
+  "summary": {
+    "goals": [
+      {
+        "id": "w-g1",
+        "text": "Keep the oak woodland open and healthy for acorn-eating wildlife"
+      },
+      {
+        "id": "w-g2",
+        "text": "Get shade and willows back along the creek"
+      }
+    ],
+    "findings": "<p>Habitat is fair. Oak and conifer woodland, a meadow edge and rock outcrops give good variety, and neighbors' land connects to ours. The weak points are the creek — open, trampled and dry by July — and blackberry and broom spreading along it and the road.</p>",
+    "followUps": [
+      {
+        "id": "w-f1",
+        "text": "Fence the creek from the pasture and put in one hardened crossing",
+        "from": "fence-riparian-grazing"
+      },
+      {
+        "id": "w-f2",
+        "text": "Plant willow and alder stakes along the open stretch of creek",
+        "from": "plant-riparian"
+      },
+      {
+        "id": "w-f3",
+        "text": "Cut and treat blackberry and broom each spring",
+        "from": "invasive-treatment-protocols"
+      }
+    ],
+    "extra": {}
+  },
+  "updatedAt": "2026-10-01T17:00:00.000Z"
+}

@@ -1,0 +1,355 @@
+{
+  "schemaVersion": 1,
+  "id": "wildlife",
+  "publication": "EM 9250",
+  "title": "Wildlife Habitat: Nurturing a Diverse Mix of Flora and Fauna",
+  "shortTitle": "Wildlife habitat",
+  "authors": "Rachel Werling and Cat Kizer",
+  "published": "July 2020",
+  "url": "https://catalog.extension.oregonstate.edu/em9250",
+  "transcription": {
+    "source": "EM 9250, pages 5–10",
+    "notes": [
+      "Worksheet 2, “Inventory your resources”: the printed “Check for use of habitat by for invasive species” is given as “Check for use of habitat by invasive species”.",
+      "All other labels are as printed, including punctuation.",
+      "Links the publication prints without “https://” have it added; otherwise links are as printed (2020).",
+      "Links marked \"from\": \"course-2026\" are not in the printed guideline: they come from the 2026 Land Steward Training Canvas course's resource libraries and class pages, checked and placed on 2026-11-12 (docs/sources.md). Moved links are stored at their current address."
+    ]
+  },
+  "about": {
+    "summary": "Wildlife habitat has four parts: water, food, shelter and space. This guideline helps you see what your land already offers wildlife, what's missing, and which of your management practices help or could help — while keeping an eye on invasive species and the rules that protect wildlife.",
+    "steps": [
+      "Read the guideline (link below). It covers identifying the wildlife you have and want, providing water, food, shelter and space, wildlife-friendly fencing, invasive species, and the rules.",
+      "Walk your land with Worksheet 1 to assess its habitat conditions, then review what you found.",
+      "Use Worksheet 2 to assess your current management practices and spot areas to improve.",
+      "Summarize your goals, main findings and follow-up actions for your plan."
+    ],
+    "help": "If you have questions, contact your local Extension office, state Department of Fish and Wildlife, state Department of Forestry or other local resources."
+  },
+  "worksheets": [
+    {
+      "id": "resource",
+      "title": "Worksheet 1: Resource assessment for wildlife habitat",
+      "instructions": "Use this checklist of characteristics to assess habitat conditions.",
+      "sections": [
+        {
+          "id": "inventory-of-species",
+          "title": "Inventory of species",
+          "scale": "yes-no",
+          "rows": [
+            {
+              "id": "evidence-of-wildlife",
+              "label": "Evidence of wildlife presence (nests, dens, ground holes, scat, paths, tree cavities, sapsucker holes in bark, etc.)",
+              "reads": "good-if-yes"
+            },
+            { "id": "native-species-present", "label": "Native/beneficial species present", "reads": "good-if-yes" },
+            {
+              "id": "invasive-problem-areas",
+              "label": "Problem areas of invasive/noxious/pest animal or plant species",
+              "reads": "concern-if-yes"
+            }
+          ]
+        },
+        {
+          "id": "habitat-types-present",
+          "title": "Habitat types present",
+          "scale": "yes-no",
+          "rows": [
+            { "id": "habitat-mixed-conifer", "label": "Mixed conifer forest", "reads": "describes" },
+            { "id": "habitat-oak", "label": "Oak woodland/savannah", "reads": "describes" },
+            { "id": "habitat-meadows", "label": "Meadows", "reads": "describes" },
+            { "id": "habitat-grasslands", "label": "Grasslands", "reads": "describes" },
+            { "id": "habitat-riparian", "label": "Riparian areas", "reads": "describes" },
+            { "id": "habitat-wetlands", "label": "Wetlands (marsh, fen, bog, swamp)", "reads": "describes" },
+            { "id": "habitat-open-water", "label": "Open water (ponds, lakes)", "reads": "describes" },
+            { "id": "habitat-shrublands", "label": "Shrublands or chaparral", "reads": "describes" },
+            { "id": "habitat-other", "label": "Other", "reads": "describes", "writeIn": true }
+          ]
+        },
+        {
+          "id": "water-sources",
+          "title": "Water sources",
+          "scale": "yes-no",
+          "rows": [
+            {
+              "id": "year-round-water",
+              "label": "Year-round natural, unpolluted water sources (streams, ponds, wetlands, springs, seeps, etc.)",
+              "reads": "good-if-yes"
+            },
+            {
+              "id": "human-made-water",
+              "label": "Human-made water features (ponds, pools, fountains, puddling areas, rain gardens)",
+              "reads": "good-if-yes"
+            },
+            { "id": "shaded-streams", "label": "Streams with tree shade to keep water cooler", "reads": "good-if-yes" },
+            {
+              "id": "water-vegetation-cover",
+              "label": "Water source has protective vegetation cover nearby",
+              "reads": "good-if-yes"
+            },
+            {
+              "id": "water-disturbance",
+              "label": "Excess disturbance or contamination of water sources (livestock access, erosion, stormwater or other contaminants entering water source)",
+              "reads": "concern-if-yes"
+            }
+          ]
+        },
+        {
+          "id": "food-sources",
+          "title": "Food sources",
+          "scale": "yes-no",
+          "rows": [
+            { "id": "berry-plants", "label": "Berry-producing native plants, shrubs, trees present", "reads": "good-if-yes" },
+            { "id": "seed-plants", "label": "Seed-producing native plants, shrubs, trees present", "reads": "good-if-yes" },
+            {
+              "id": "horticultural-flowers",
+              "label": "Beneficial horticultural flowering plant species cultivated",
+              "reads": "good-if-yes"
+            },
+            {
+              "id": "field-borders",
+              "label": "Field borders or hedgerows with diverse species/food-producing species",
+              "reads": "good-if-yes"
+            },
+            {
+              "id": "cover-crops",
+              "label": "Cover crops planted to provide forage/seed sources",
+              "reads": "good-if-yes"
+            },
+            { "id": "food-other", "label": "Other", "reads": "good-if-yes", "writeIn": true }
+          ]
+        },
+        {
+          "id": "shelter-or-cover",
+          "title": "Shelter or cover",
+          "scale": "yes-no",
+          "rows": [
+            {
+              "id": "vegetation-structure",
+              "label": "Variety of vegetation structure: diverse heights and density of plants, shrubs, trees",
+              "reads": "good-if-yes"
+            },
+            { "id": "fencerows-present", "label": "Fencerows or hedgerows present", "reads": "good-if-yes" },
+            { "id": "nesting-boxes", "label": "Nesting and roosting boxes provided", "reads": "good-if-yes" },
+            { "id": "cavity-trees", "label": "Wildlife trees with cavities", "reads": "good-if-yes" },
+            { "id": "native-grass-cover", "label": "Areas of native grass cover present", "reads": "good-if-yes" },
+            { "id": "insect-host-plants", "label": "Host plants for insects (know your species)", "reads": "good-if-yes" },
+            { "id": "amphibian-fish-habitat", "label": "Water habitat for amphibians and/or fish", "reads": "good-if-yes" },
+            { "id": "snags-logs-brush", "label": "Snags, logs, limbs, brush piles present", "reads": "good-if-yes" },
+            {
+              "id": "neighbors-habitat",
+              "label": "Neighboring properties provide quality habitat features",
+              "reads": "good-if-yes"
+            },
+            {
+              "id": "habitat-connections",
+              "label": "Accessible connections to wildlife between my land’s habitat and the habitat of neighboring properties",
+              "reads": "good-if-yes"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "management",
+      "title": "Worksheet 2: Management activity assessment for wildlife habitat",
+      "instructions": "Use this checklist of management practices to identify activities you incorporate into your wildlife habitat.",
+      "sections": [
+        {
+          "id": "log-and-identify",
+          "title": "Log and identify wildlife",
+          "scale": "practice",
+          "rows": [
+            {
+              "id": "list-native-wildlife",
+              "label": "List current native wildlife, including mammals, reptiles, amphibians, insects, plants, fungi."
+            },
+            { "id": "list-invasive-wildlife", "label": "List current non-native, noxious, invasive wildlife, including plants." },
+            { "id": "list-pest-wildlife", "label": "List current “pest” wildlife, whether native or non-native." }
+          ]
+        },
+        {
+          "id": "identify-goals",
+          "title": "Identify your goals",
+          "scale": "practice",
+          "rows": [
+            { "id": "list-expectations", "label": "List your realistic expectations." },
+            { "id": "list-wildlife-to-attract", "label": "List wildlife that you would like to attract." },
+            {
+              "id": "list-treatment-plans",
+              "label": "Broadly list your “treatment” plans for wildlife that you intend to exclude."
+            },
+            { "id": "contact-agencies-goals", "label": "Contact agencies when necessary." }
+          ]
+        },
+        {
+          "id": "inventory-resources",
+          "title": "Inventory your resources",
+          "scale": "practice",
+          "rows": [
+            {
+              "id": "list-habitat-resources",
+              "label": "List your property’s current habitat resources (food, water, shelter, space)."
+            },
+            {
+              "id": "list-species-abundance",
+              "label": "List your wildlife species and their abundance (for example, monarch butterflies in decline)."
+            },
+            { "id": "compare-neighbors", "label": "Compare your property with the neighboring properties." },
+            {
+              "id": "check-invasive-use",
+              "label": "Check for use of habitat by invasive species (feeders, water features, boxes, etc.)."
+            }
+          ]
+        },
+        {
+          "id": "water-management",
+          "title": "Water source management practices",
+          "scale": "practice",
+          "rows": [
+            { "heading": "Improve the quality of freshwater ecosystems." },
+            { "id": "fence-riparian-grazing", "label": "Control grazing by fencing pastures at riparian zones." },
+            { "id": "stabilize-banks", "label": "Stabilize banks." },
+            { "id": "plant-riparian", "label": "Plant riparian areas with native trees, shrubs and forbs." },
+            { "heading": "Maintain human-made water features." },
+            { "id": "clean-birdbaths", "label": "Birdbaths refreshed and cleaned frequently" },
+            { "id": "ponds-free-of-invasives", "label": "Ponds free of invasive species (bullfrogs, etc.)" },
+            { "heading": "Consider creating more water features." },
+            { "id": "rain-garden", "label": "Rain garden?" },
+            { "id": "butterfly-puddling", "label": "Puddling areas for butterflies?" }
+          ]
+        },
+        {
+          "id": "food-management",
+          "title": "Food source management practices",
+          "scale": "practice",
+          "rows": [
+            { "id": "plant-native-food", "label": "Plant native forbs, shrubs and trees." },
+            { "id": "clean-birdfeeders", "label": "Clean birdfeeders regularly." },
+            { "id": "plant-cover-crops", "label": "Plant cover crops." },
+            {
+              "id": "create-field-border",
+              "label": "Create a field border on outside edge or turning pivot in pasture or crop row."
+            }
+          ]
+        },
+        {
+          "id": "create-shelter",
+          "title": "Create shelter or cover",
+          "scale": "practice",
+          "rows": [
+            { "id": "plant-native-thickets", "label": "Plant native trees, shrubs and thickets." },
+            { "id": "create-brush-piles", "label": "Create brush piles (two piles per acre)." },
+            { "id": "plant-hedgerow", "label": "Plant a fencerow or hedgerow with native plants." },
+            { "id": "build-boxes", "label": "Build nest and roosting boxes for birds, bats and pollinators." },
+            { "id": "plant-native-grass", "label": "Plant native grass areas." },
+            { "id": "plant-host-plants", "label": "Plant host plants for insects." },
+            { "id": "improve-amphibian-habitat", "label": "Create or improve habitat for amphibians and fish." },
+            { "id": "leave-snags", "label": "Leave or create snags, logs and dead branches." }
+          ]
+        },
+        {
+          "id": "provide-space",
+          "title": "Provide space",
+          "scale": "practice",
+          "rows": [
+            {
+              "id": "landscape-continuity",
+              "label": "Understand and support the role of your property in overall landscape habitat continuity."
+            },
+            { "id": "wildlife-friendly-fencing", "label": "Use wildlife-friendly fencing practices." },
+            {
+              "id": "invasive-treatment-protocols",
+              "label": "Develop treatment protocols for invasive, noxious or pest wildlife."
+            }
+          ]
+        },
+        {
+          "id": "follow-the-rules",
+          "title": "Follow the rules",
+          "scale": "yes-no",
+          "rows": [
+            { "id": "agency-recommendations", "label": "Contact agencies for recommendations.", "reads": "good-if-yes" },
+            {
+              "id": "state-wildlife-rules",
+              "label": "Contact state agencies for wildlife management rules.",
+              "reads": "good-if-yes"
+            },
+            {
+              "id": "migratory-bird-act",
+              "label": "Become familiar with Federal Migratory Bird Treaty Act.",
+              "reads": "good-if-yes"
+            },
+            { "id": "oregon-forest-laws", "label": "Follow Oregon forest laws, if applicable.", "reads": "good-if-yes" }
+          ]
+        }
+      ]
+    }
+  ],
+  "review": {
+    "afterWorksheet": "resource",
+    "concerns": { "prompt": "Review the results of Worksheet 1. Prioritize any areas of concern.", "prioritize": true },
+    "overallCondition": { "prompt": "How would you characterize the overall condition of your wildlife habitat?" },
+    "investigate": { "prompt": "Review any questions marked “not sure.” List topics to investigate further." }
+  },
+  "conditionsWorksheet": "resource",
+  "results": {
+    "prompt": "Review the results of Worksheets 1 and 2. Consider any resource concerns and healthy conditions identified in Worksheet 1, and practices that you checked in the “Need to do” and “Consider” columns in Worksheet 2. What are the most important potential follow-up actions? List and briefly describe these."
+  },
+  "relatedGuidelines": [
+    { "publication": "EM 9244", "title": "Streams and Riparian Areas: Clean Water, Diverse Habitat", "url": "https://catalog.extension.oregonstate.edu/em9244" },
+    { "publication": "EM 9245", "title": "Forests and Woodlands: Protecting an Ecosystem", "url": "https://catalog.extension.oregonstate.edu/em9245" },
+    { "publication": "EM 9247", "title": "The Home Ignition Zone: Protecting Your Property from Wildfire", "url": "https://catalog.extension.oregonstate.edu/em9247" }
+  ],
+  "references": [
+    { "title": "Garden for Wildlife", "source": "National Wildlife Federation", "url": "https://www.nwf.org/garden-for-wildlife" },
+    { "title": "Trees and Snags", "source": "National Wildlife Federation", "url": "https://www.nwf.org/Garden-for-Wildlife/Cover/Trees-and-Snags" },
+    { "title": "Creating Brush Piles for Upland Wildlife", "source": "Natural Resources Conservation Service", "url": "https://www.nrcs.usda.gov/Internet/FSE_DOCUMENTS/stelprdb1081685.pdf" },
+    { "title": "Wildlife Habitat", "source": "Natural Resources Conservation Service", "url": "https://www.nrcs.usda.gov/wps/portal/nrcs/detail/national/home/?cid=nrcs143_023553" },
+    { "title": "Native Plants and Trees of Oregon", "source": "Oregon Department of Forestry", "url": "https://www.oregon.gov/ODF/Documents/AboutODF/NativeTreesPlants.pdf" },
+    { "title": "Oregon Forest Laws", "source": "Oregon Forest Resources Institute", "url": "https://oregonforestlaws.org/wildlife-habitat/" },
+    { "title": "The Wildlife Garden: Create a Garden Pond for Wildlife (EC 1548)", "source": "Oregon State University Extension Service", "url": "https://catalog.extension.oregonstate.edu/ec1548" },
+    { "title": "A Guide to Hedgerows: Plantings That Enhance Biodiversity, Sustainability and Functionality (EM 8721)", "source": "Oregon State University Extension Service", "url": "https://catalog.extension.oregonstate.edu/em8721" },
+    { "title": "Pollinator Conservation Resources – Pacific NW Region", "source": "The Xerces Society", "url": "https://www.xerces.org/pollinators-pacific-northwest-region/" },
+    {
+      "title": "Oregon Conservation Strategy",
+      "source": "Oregon Department of Fish and Wildlife",
+      "url": "https://www.dfw.state.or.us/conservationstrategy/",
+      "from": "course-2026"
+    },
+    { "title": "iNaturalist", "url": "https://www.inaturalist.org/", "from": "course-2026" },
+    {
+      "title": "Bird Habitat and Populations in Oak Ecosystems of the Pacific Northwest",
+      "source": "American Bird Conservancy",
+      "url": "https://abcbirds.org/wp-content/uploads/2015/05/QuercusGuidePart1.pdf",
+      "from": "course-2026"
+    },
+    { "title": "Wildlife Insights", "url": "https://www.wildlifeinsights.org/", "from": "course-2026" },
+    {
+      "title": "The Value of Dead Wood",
+      "source": "Oregon Forest Resources Institute",
+      "url": "https://oregonforests.org/blog/value-dead-wood",
+      "from": "course-2026"
+    },
+    {
+      "title": "Hedgerow Planting (422) for Pollinators: Western Oregon and Washington",
+      "source": "The Xerces Society",
+      "url": "https://xerces.org/sites/default/files/2018-05/14-018_04_XercesSoc_HabitatInstallGuide_West-OR-WA_Hedgerow422_web.pdf",
+      "from": "course-2026"
+    }
+  ],
+  "videos": [
+    { "title": "Enhancing Wildlife Habitat on Your Forestland", "source": "Oregon State University Extension", "url": "https://www.youtube.com/watch?v=8aP2o1in5j0" },
+    { "title": "Improving Wildlife Habitats", "source": "Nick Fuhrman, professor, University of Georgia", "url": "https://www.youtube.com/watch?v=gDkUoBc4lrU" },
+    { "title": "Wildlife habitat series: Brush pile", "source": "Tom Venesky", "url": "https://www.youtube.com/watch?v=ZN2OGIOD8c8" },
+    { "title": "Dead Trees and Logs", "source": "Nick Fuhrman", "url": "https://www.youtube.com/watch?v=itik-sQ2diI" },
+    { "title": "Dealing with Nuisance Wildlife on Private Land", "url": "https://www.youtube.com/watch?v=4bXlQoj8DuA", "from": "course-2026" },
+    {
+      "title": "Pollinator Stewardship: Including Pollinators in a Land or Forest Management Plan",
+      "url": "https://www.youtube.com/watch?v=L7QpRf56pus",
+      "from": "course-2026"
+    },
+    { "title": "The Magic of Woodpeckers, with Shannon Rio", "url": "https://www.youtube.com/watch?v=6NS7GeCiunA", "from": "course-2026" },
+    { "title": "Steps to Improving Wildlife Habitat on Your Property", "url": "https://vimeo.com/11312260", "from": "course-2026" }
+  ]
+}

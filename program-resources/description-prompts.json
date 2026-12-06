@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "transcription": {
+    "source": "Land Steward Property Management Plan Template, p. 4, Property description",
+    "notes": [
+      "The printed template has its prompts shifted one box down (docs/plan-template-mapping.md); here each prompt is matched to its correct heading.",
+      "Terrain and topography has no prompt on the template, so it is not here: Groundwork's own prompt for it is in src/features/description/descriptionParts.ts."
+    ]
+  },
+  "parts": {
+    "history": {
+      "heading": "Background and history",
+      "prompt": "Answer the question: “This is what I know about the history of my property.”"
+    },
+    "currentUses": {
+      "heading": "Current uses",
+      "prompt": "Describe how you are currently using your property. Do you live on the property? If not, how often do you visit or work on it?"
+    },
+    "landscapeContext": {
+      "heading": "Landscape context",
+      "prompt": "Describe how your property fits in the context of the surrounding landscape. For example, are you in a rapidly urbanizing area? Adjacent to public land? Are there any regional assessments or initiatives that recognize the importance of where your land is located, whether it be for watershed health, species conservation or other factors? For example, are you located within a Conservation Opportunity Area?"
+    }
+  }
+}

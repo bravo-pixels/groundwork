@@ -1,0 +1,365 @@
+{
+  "schemaVersion": 1,
+  "id": "pastures",
+  "publication": "EM 9303",
+  "title": "Pastures: Stewarding a Working Landscape",
+  "shortTitle": "Pastures",
+  "authors": "Clint Nichols and Gordon Jones",
+  "published": "December 2020",
+  "url": "https://catalog.extension.oregonstate.edu/em9303",
+  "transcription": {
+    "source": "EM 9303, pages 2 and 4–9 (from the page images: the PDF's text layer is missing letters on many lines)",
+    "notes": [
+      "The course PDF prints “EM 9250” on its cover; this is EM 9303 (EM 9335, p. 4).",
+      "References: “National Resources Conservation Service” is given as “Natural Resources Conservation Service”.",
+      "All worksheet labels are as printed, including punctuation.",
+      "Links the publication prints without “https://” have it added; otherwise links are as printed (2020).",
+      "Links marked \"from\": \"course-2026\" are not in the printed guideline: they come from the 2026 Land Steward Training Canvas course's resource libraries and class pages, checked and placed on 2026-11-12 (docs/sources.md). Moved links are stored at their current address.",
+      "\"Guide to basic infiltration tests\" is printed as www.nrcs.usda.gov/Internet/FSE_DOCUMENTS/nrcs142p2_052494.pdf, which no longer exists (404, 2026-11-12). It points instead to NRCS's soil health demonstration videos, which include an infiltration test; the 2026 Canvas course links that page."
+    ]
+  },
+  "about": {
+    "summary": "A healthy pasture keeps its soil healthy, produces good yields, crowds out weeds and protects nearby streams. This guideline looks at your soil, how you graze and harvest forage, weeds, the state of your fences and irrigation, and how your pasture affects water and wildlife — with management, more than any amount of fertilizer, seed, water or herbicide, as the key.",
+    "steps": [
+      "Read the guideline (link below). It covers soil health, grazing and hay harvest, integrated pest management for weeds, protecting streams and wildlife, and the rules.",
+      "Walk your pasture with Worksheet 1 to assess its condition, then review what you found.",
+      "Use Worksheet 2 to assess your current management practices and spot areas to improve.",
+      "Summarize your goals, main findings and follow-up actions for your plan."
+    ],
+    "help": "If you have questions, contact your local Extension office, Soil and Water Conservation District or other local resources."
+  },
+  "worksheets": [
+    {
+      "id": "resource",
+      "title": "Worksheet 1: Resource assessment for pastures",
+      "instructions": "Use this checklist of characteristics to assess conditions.",
+      "sections": [
+        {
+          "id": "production-objectives",
+          "title": "Production objectives: What is the purpose of your pasture?",
+          "scale": "yes-no",
+          "rows": [
+            { "id": "purpose-livestock", "label": "Livestock pasture", "reads": "describes" },
+            { "id": "purpose-hay", "label": "Hay production", "reads": "describes" },
+            { "id": "purpose-horse-boarding", "label": "Horse boarding", "reads": "describes" },
+            { "id": "purpose-wildlife", "label": "Wildlife habitat", "reads": "describes" }
+          ]
+        },
+        {
+          "id": "forage",
+          "title": "Forage: What is the existing forage like?",
+          "scale": "yes-no",
+          "rows": [
+            { "id": "forage-grazed-low", "label": "Desired forage species grazed low to the ground", "reads": "concern-if-yes" },
+            { "id": "bare-ground", "label": "More than 30% bare ground (field average)", "reads": "concern-if-yes" },
+            {
+              "id": "forage-unhealthy",
+              "label": "Forage appears yellow, spotted with disease, largely dead or brown",
+              "reads": "concern-if-yes"
+            }
+          ]
+        },
+        {
+          "id": "weeds",
+          "title": "Weeds: Are any of these concerns present?",
+          "scale": "yes-no",
+          "rows": [
+            {
+              "id": "significant-weeds",
+              "label": "Significant presence of weeds (such as starthistle, medusahead, teasel)",
+              "reads": "concern-if-yes"
+            },
+            {
+              "id": "undesirable-riparian-plants",
+              "label": "Undesirable riparian or aquatic plants present (rushes, sedges, blackberries)",
+              "reads": "concern-if-yes"
+            }
+          ]
+        },
+        {
+          "id": "infrastructure",
+          "title": "Infrastructure: What is the current state of fences, irrigation systems, etc.?",
+          "scale": "yes-no",
+          "rows": [
+            {
+              "id": "irrigation-uneven",
+              "label": "Irrigation coverage is uneven, leaving dry spots or areas with standing water",
+              "reads": "concern-if-yes"
+            },
+            {
+              "id": "irrigation-leaks",
+              "label": "Irrigation infrastructure has leaks, overvegetated ditches, gopher holes",
+              "reads": "concern-if-yes"
+            },
+            { "id": "perimeter-fencing-poor", "label": "Perimeter fencing in poor condition or absent", "reads": "concern-if-yes" },
+            { "id": "cross-fencing-poor", "label": "Cross/electric fencing in poor condition or absent", "reads": "concern-if-yes" },
+            {
+              "id": "water-tanks-poor",
+              "label": "Stock water tanks in poor condition, surrounded by eroding soil or absent",
+              "reads": "concern-if-yes"
+            },
+            {
+              "id": "shade-structure-poor",
+              "label": "Livestock shade structure surrounded by erosion, in poor condition, absent",
+              "reads": "concern-if-yes"
+            },
+            {
+              "id": "mineral-supplements-poor",
+              "label": "Mineral supplements surrounded by erosion, in poor condition, absent",
+              "reads": "concern-if-yes"
+            },
+            {
+              "id": "congregation-erosion",
+              "label": "Soil erosion or compaction where livestock congregate",
+              "reads": "concern-if-yes"
+            }
+          ]
+        },
+        {
+          "id": "environment",
+          "title": "Environment: Is there the potential for negative impacts?",
+          "scale": "yes-no",
+          "rows": [
+            { "id": "irrigation-runoff-stream", "label": "Irrigation runoff returns to stream", "reads": "concern-if-yes" },
+            { "id": "riparian-buffers-absent", "label": "Buffers absent from riparian areas", "reads": "concern-if-yes" },
+            {
+              "id": "livestock-stream-access",
+              "label": "Livestock have excessive access to stream for grazing, loafing, watering",
+              "reads": "concern-if-yes"
+            },
+            { "id": "stream-erosion", "label": "Erosion evident along stream", "reads": "concern-if-yes" },
+            {
+              "id": "stream-crossing-eroded",
+              "label": "Passage across stream eroded; culverts, fords or bridges absent",
+              "reads": "concern-if-yes"
+            },
+            { "id": "handling-near-stream", "label": "Livestock-handling facilities located near stream", "reads": "concern-if-yes" },
+            { "id": "manure-runoff-stream", "label": "Runoff from manure piles reaches stream", "reads": "concern-if-yes" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "management",
+      "title": "Worksheet 2: Management activity assessment for pastures",
+      "instructions": "Use this checklist of management practices to identify activities you incorporate into your pasture management.",
+      "sections": [
+        {
+          "id": "soil-health",
+          "title": "Improve or preserve soil health",
+          "scale": "practice",
+          "rows": [
+            { "id": "soil-test-three-years", "label": "Conduct a soil test at least once every three years" },
+            {
+              "id": "know-soil-types",
+              "label": "Know the soil type(s) present: texture, rooting depth, infiltration rate, agriculture class"
+            },
+            { "id": "fertilize-to-need", "label": "Apply fertilizers to match soil nutrient deficiencies and forage need." },
+            { "id": "minimize-equipment-traffic", "label": "Minimize heavy equipment traffic" },
+            { "id": "cover-bare-ground", "label": "Cover or seed bare ground" },
+            {
+              "id": "no-till-seeding",
+              "label": "Use no-till seeding practices to plant vegetation with minimal soil disturbance"
+            }
+          ]
+        },
+        {
+          "id": "forage-management",
+          "title": "Manage forage use and production",
+          "scale": "practice",
+          "rows": [
+            { "id": "grazing-plan", "label": "Implement a management-intensive or rotational grazing plan" },
+            {
+              "id": "document-grazing",
+              "label": "Document time, intensity and duration of grazing per portion of pasture"
+            },
+            { "id": "seed-desired-forage", "label": "Seed desired forage into existing vegetation when needed" },
+            {
+              "id": "measure-dry-matter",
+              "label": "Measure dry matter in spring and fall to know annual forage production"
+            },
+            {
+              "id": "measure-forage-height",
+              "label": "Regularly measure forage height visually; know when grazing needs to stop"
+            },
+            {
+              "id": "inspect-forage-pests",
+              "label": "Inspect forage for the presence of pests; implement IPM practices to limit production losses"
+            }
+          ]
+        },
+        {
+          "id": "weed-ipm",
+          "title": "Use integrated pest management to fight weeds",
+          "scale": "practice",
+          "rows": [
+            { "id": "identify-weeds", "label": "Identify weeds present and know their biology" },
+            { "id": "ipm-practices", "label": "Use integrated pest management practices to control weeds and other pests" },
+            {
+              "id": "prevent-irrigation-extremes",
+              "label": "Prevent irrigation from creating overirrigated or underirrigated areas"
+            }
+          ]
+        },
+        {
+          "id": "infrastructure-management",
+          "title": "Improve infrastructure to manage livestock and equipment",
+          "scale": "practice",
+          "rows": [
+            {
+              "id": "flood-irrigation-control",
+              "label": "In flood irrigation systems, use ditches, berms or pipes to control water"
+            },
+            { "id": "convert-to-pressurized", "label": "Convert from flood irrigation to pressurized irrigation systems" },
+            {
+              "id": "repair-pipes-ditches",
+              "label": "Repair leaking sections of pipes and ditches; remove excess vegetation"
+            },
+            {
+              "id": "match-sprinkler-rates",
+              "label": "Match sprinkler application rates with soil infiltration rates to prevent runoff"
+            },
+            { "id": "match-irrigation-to-forage", "label": "Match irrigation application to forage needs." },
+            {
+              "id": "monitor-irrigation",
+              "label": "Observe set times, monitor irrigation to eliminate ponding and runoff"
+            },
+            { "id": "maintain-perimeter-fencing", "label": "Use and maintain perimeter fencing" },
+            {
+              "id": "maintain-cross-fencing",
+              "label": "Use and maintain cross/electrical fencing for rotational grazing systems"
+            },
+            { "id": "match-water-tanks", "label": "Match stock water tanks to livestock needs" },
+            {
+              "id": "separate-supplements",
+              "label": "Keep mineral supplements, shade structures and stock water apart"
+            },
+            { "id": "shade-structures", "label": "Develop or utilize existing shade structures for livestock" },
+            {
+              "id": "hardened-congregation-areas",
+              "label": "Create hardened surface areas in places where livestock must congregate"
+            }
+          ]
+        },
+        {
+          "id": "water-quality-wildlife",
+          "title": "Suggestions for maintaining water quality and wildlife habitat",
+          "scale": "practice",
+          "rows": [
+            {
+              "id": "keep-return-flows-out",
+              "label": "Use ponds, reuse systems to keep return flows from entering streams"
+            },
+            { "id": "stream-buffers", "label": "Create appropriate buffers along streams" },
+            {
+              "id": "manage-riparian-grazing",
+              "label": "Manage grazing in riparian areas with fencing, herding or off-channel watering and supplement areas"
+            },
+            { "id": "hardened-crossings", "label": "Create hardened areas to enter and cross streams" },
+            { "id": "replant-stream-banks", "label": "Replant bare ground along streams" },
+            {
+              "id": "handling-facilities-away",
+              "label": "Keep livestock handling facilities a safe distance away from streams"
+            },
+            { "id": "control-manure-runoff", "label": "Control runoff from structures and manure piles" },
+            {
+              "id": "wildlife-shelterbelts",
+              "label": "Allow wildlife shelterbelts to develop along fences, riparian, wetland areas"
+            }
+          ]
+        },
+        {
+          "id": "follow-the-rules",
+          "title": "Follow the rules: Do your practices comply?",
+          "scale": "practice",
+          "rows": [
+            { "id": "read-awqm-plan", "label": "Read the Agricultural Water Quality Management Area Plan" },
+            {
+              "id": "know-agricultural-regulations",
+              "label": "Be aware of other state or local regulations regarding agricultural practices"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "review": {
+    "afterWorksheet": "resource",
+    "healthy": { "prompt": "Are there healthy conditions present? List these conditions." },
+    "concerns": { "prompt": "Are there areas of concern? List these areas.", "prioritize": false },
+    "overallCondition": { "prompt": "How would you characterize the overall condition of your pasture?" },
+    "investigate": { "prompt": "Review any questions marked “not sure.” List topics to investigate further." }
+  },
+  "conditionsWorksheet": "resource",
+  "results": {
+    "prompt": "Review the results of Worksheets 1 and 2. Consider any resource concerns and healthy conditions identified in Worksheet 1, and practices that you checked in the “Need to do” and “Consider” columns in Worksheet 2. What are the most important potential follow-up actions? List and briefly describe these."
+  },
+  "relatedGuidelines": [],
+  "references": [
+    { "title": "AgriMet station information and links", "url": "https://www.usbr.gov/pn/agrimet/" },
+    {
+      "title": "Guide to basic infiltration tests",
+      "source": "Natural Resources Conservation Service",
+      "url": "https://www.nrcs.usda.gov/resources/education-and-teaching-materials/soil-health-demonstration-videos-montana"
+    },
+    {
+      "title": "Pasture resources",
+      "source": "Oregon State University Extension Service",
+      "url": "https://extension.oregonstate.edu/crop-production/pastures-forages"
+    },
+    {
+      "title": "Pasture and Grazing Management in the Northwest (PNW 0614)",
+      "source": "Oregon State University Extension Service",
+      "url": "https://catalog.extension.oregonstate.edu/pnw614"
+    },
+    {
+      "title": "Guide to integrated pest management",
+      "source": "University of California, Davis",
+      "url": "https://ipm.ucdavis.edu/GENERAL/whatisipm.html"
+    },
+    {
+      "title": "SoilWeb Apps",
+      "source": "University of California, Davis, Soil Research Lab",
+      "url": "https://casoilresource.lawr.ucdavis.edu/soilweb-apps"
+    },
+    {
+      "title": "Determining Soil Texture By Feel",
+      "source": "University of Kentucky Cooperative Extension Service",
+      "url": "https://uknowledge.uky.edu/anr_reports/139"
+    },
+    {
+      "title": "Range and Pasture",
+      "source": "USDA Natural Resources Conservation Service",
+      "url": "https://www.nrcs.usda.gov/conservation-basics/land/range-pasture",
+      "from": "course-2026"
+    },
+    {
+      "title": "Integrated Pest Management",
+      "source": "UC Davis Vegetable Research and Information Center",
+      "url": "https://vric.ucdavis.edu/resource-type/integrated-pest-management",
+      "from": "course-2026"
+    },
+    {
+      "title": "Know Your Forest: Weeds and Invasive Plants",
+      "source": "Oregon Forest Resources Institute",
+      "url": "https://knowyourforest.org/education/climate-fire-and-forest-health/weeds-and-invasive-plants",
+      "from": "course-2026"
+    },
+    {
+      "title": "Noxious Weed Control",
+      "source": "Oregon Department of Agriculture",
+      "url": "https://www.oregon.gov/oda/weeds/pages/default.aspx",
+      "from": "course-2026"
+    }
+  ],
+  "videos": [
+    { "title": "Clip and Weigh Method", "source": "South Dakota State University Extension", "url": "https://www.youtube.com/watch?v=8Hp0BIIwU9g" },
+    {
+      "title": "Using a Grazing Stick to Determine Stocking Rates on Small Grains Winter Pasture",
+      "source": "Noble Research Institute",
+      "url": "https://www.youtube.com/watch?v=PTMYjvbwtA0"
+    },
+    { "title": "How to Determine Stocking Density, with Dr. Woody Lane", "url": "https://www.youtube.com/watch?v=aHSEBofn5tg", "from": "course-2026" },
+    { "title": "Resilient Pastures in Drought Conditions", "url": "https://www.youtube.com/watch?v=7cyLQyFcnRQ", "from": "course-2026" }
+  ]
+}

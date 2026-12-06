@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "references": [
+    {
+      "id": "ref-xerces",
+      "section": "assessment:wildlife",
+      "title": "Pollinator conservation resources",
+      "url": "https://xerces.org/",
+      "source": "Xerces Society",
+      "note": "Plant lists for the hedgerow by the barn.",
+      "createdAt": "2026-10-03T17:00:00.000Z",
+      "updatedAt": "2026-10-03T17:00:00.000Z"
+    },
+    {
+      "id": "ref-almanac",
+      "section": "general",
+      "title": "A Sand County Almanac (our copy is on the kitchen shelf)",
+      "url": null,
+      "source": "Aldo Leopold, 1949",
+      "note": "",
+      "createdAt": "2026-10-03T17:00:00.000Z",
+      "updatedAt": "2026-10-03T17:00:00.000Z"
+    }
+  ],
+  "programLinks": [
+    {
+      "of": "https://www.nfpa.org/-/media/Files/Training/certification/CWMS/ReducingWildfireRisksHIZ.ashx?la=en",
+      "url": "https://www.nfpa.org/",
+      "title": null,
+      "retired": false,
+      "updatedAt": "2026-10-03T17:00:00.000Z"
+    },
+    {
+      "of": "https://pnwhandbooks.org/weed",
+      "url": null,
+      "title": null,
+      "retired": true,
+      "updatedAt": "2026-10-03T17:00:00.000Z"
+    }
+  ],
+  "updatedAt": "2026-10-03T17:00:00.000Z"
+}

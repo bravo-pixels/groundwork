@@ -1,0 +1,227 @@
+{
+  "schemaVersion": 1,
+  "guideline": "soils",
+  "assessedOn": {
+    "year": 2026,
+    "season": "fall"
+  },
+  "answers": {
+    "use-food-plants": {
+      "value": "yes",
+      "note": ""
+    },
+    "use-landscape-plants": {
+      "value": "yes",
+      "note": ""
+    },
+    "use-pasture-forage": {
+      "value": "yes",
+      "note": ""
+    },
+    "use-trees": {
+      "value": "yes",
+      "note": ""
+    },
+    "use-structures": {
+      "value": "yes",
+      "note": ""
+    },
+    "use-wildlife-habitat": {
+      "value": "yes",
+      "note": ""
+    },
+    "use-water": {
+      "value": "yes",
+      "note": ""
+    },
+    "use-carbon": {
+      "value": "yes",
+      "note": ""
+    },
+    "use-crops-for-sale": {
+      "value": "no",
+      "note": ""
+    },
+    "use-turf": {
+      "value": "no",
+      "note": ""
+    },
+    "crusted-surface": {
+      "value": "no",
+      "note": ""
+    },
+    "fork-wont-penetrate": {
+      "value": "no",
+      "note": ""
+    },
+    "few-earthworms": {
+      "value": "no",
+      "note": ""
+    },
+    "aggregates-dissolve": {
+      "value": "no",
+      "note": ""
+    },
+    "intensive-past-use": {
+      "value": "no",
+      "note": ""
+    },
+    "bare-soil": {
+      "value": "yes",
+      "note": "Bare patches in the north paddock and on the upper road cut."
+    },
+    "does-not-crumble": {
+      "value": "not-sure",
+      "note": ""
+    },
+    "puddles-persist": {
+      "value": "yes",
+      "note": "Below the barn every winter."
+    },
+    "erosion-evident": {
+      "value": "yes",
+      "note": "Creek banks at the cattle crossings."
+    },
+    "plants-variable": {
+      "value": "yes",
+      "note": "Garden beds on the old orchard ground do far better."
+    },
+    "investigate-soil-types": {
+      "value": "ongoing",
+      "note": ""
+    },
+    "cover-bare-ground": {
+      "value": "ongoing",
+      "note": ""
+    },
+    "minimize-tillage": {
+      "value": "ongoing",
+      "note": ""
+    },
+    "year-round-roots": {
+      "value": "ongoing",
+      "note": ""
+    },
+    "maximize-perennials": {
+      "value": "ongoing",
+      "note": ""
+    },
+    "create-soil-map": {
+      "value": "completed",
+      "note": ""
+    },
+    "slake-test": {
+      "value": "completed",
+      "note": ""
+    },
+    "fertility-test": {
+      "value": "need-to-do",
+      "note": ""
+    },
+    "seasonal-cover-plan": {
+      "value": "need-to-do",
+      "note": ""
+    },
+    "prevent-compaction": {
+      "value": "need-to-do",
+      "note": ""
+    },
+    "hardened-livestock-area": {
+      "value": "need-to-do",
+      "note": ""
+    },
+    "contaminant-test": {
+      "value": "consider",
+      "note": ""
+    },
+    "low-disturbance-weed-control": {
+      "value": "consider",
+      "note": ""
+    },
+    "multispecies-cover-crops": {
+      "value": "consider",
+      "note": ""
+    },
+    "integrate-livestock": {
+      "value": "consider",
+      "note": ""
+    },
+    "amend-per-soil-test": {
+      "value": "consider",
+      "note": ""
+    },
+    "agroforestry-polycultures": {
+      "value": "consider",
+      "note": ""
+    },
+    "scrap-rototiller": {
+      "value": "na",
+      "note": ""
+    },
+    "limit-monoculture": {
+      "value": "na",
+      "note": ""
+    },
+    "crop-rotation": {
+      "value": "na",
+      "note": ""
+    }
+  },
+  "records": {
+    "soil-type": [
+      {
+        "id": "s-1",
+        "values": {
+          "name": "Ruch",
+          "texture": "gravelly silt loam"
+        }
+      },
+      {
+        "id": "s-2",
+        "values": {
+          "name": "Manita",
+          "texture": "loam"
+        }
+      },
+      {
+        "id": "s-3",
+        "values": {
+          "name": "Vannoy-Voorhies complex",
+          "texture": "silt loam"
+        }
+      }
+    ]
+  },
+  "responses": {},
+  "review": {
+    "healthy": [],
+    "concerns": [],
+    "overallCondition": null,
+    "investigate": []
+  },
+  "summary": {
+    "goals": [
+      {
+        "id": "s-g1",
+        "text": "Keep every part of the pasture covered year round"
+      }
+    ],
+    "findings": "<p>Soils are mostly healthy loams. Problems are local: bare ground where the pasture is overgrazed, standing water below the barn in winter, and eroding creek banks.</p>",
+    "followUps": [
+      {
+        "id": "s-f1",
+        "text": "Build a hardened winter area for the cattle by the barn",
+        "from": "hardened-livestock-area"
+      },
+      {
+        "id": "s-f2",
+        "text": "Take fertility samples from the garden and each paddock",
+        "from": "fertility-test"
+      }
+    ],
+    "extra": {
+      "soil-map-units": "<p><strong>Ruch gravelly silt loam</strong> — the pasture bench; good for pasture and orchards, irrigation needed.</p><p><strong>Manita loam</strong> — lower slopes; well suited to oak woodland and hay.</p><p><strong>Vannoy-Voorhies complex</strong> — steep upper slopes; erodible when bare, best left in trees.</p>"
+    }
+  },
+  "updatedAt": "2026-10-01T17:00:00.000Z"
+}

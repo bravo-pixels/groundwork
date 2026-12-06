@@ -1,0 +1,339 @@
+{
+  "schemaVersion": 1,
+  "guideline": "riparian",
+  "assessedOn": {
+    "year": 2026,
+    "season": "fall"
+  },
+  "answers": {
+    "type-perennial": {
+      "value": "no",
+      "note": ""
+    },
+    "type-intermittent": {
+      "value": "yes",
+      "note": "Dry from mid-July to the first fall rains."
+    },
+    "type-ephemeral": {
+      "value": "no",
+      "note": ""
+    },
+    "use-fish": {
+      "value": "not-sure",
+      "note": "Neighbors report cutthroat downstream in spring. None seen on our stretch."
+    },
+    "use-wildlife": {
+      "value": "yes",
+      "note": "Deer, raccoon tracks, a heron in April."
+    },
+    "use-irrigation": {
+      "value": "no",
+      "note": ""
+    },
+    "use-domestic": {
+      "value": "no",
+      "note": ""
+    },
+    "use-recreation": {
+      "value": "no",
+      "note": ""
+    },
+    "use-livestock": {
+      "value": "yes",
+      "note": "Cattle water at the creek and cross it in two places."
+    },
+    "use-other": {
+      "value": "yes",
+      "note": "",
+      "writeIn": "Feeds the neighbors' pond downstream"
+    },
+    "diverse-cover": {
+      "value": "no",
+      "note": "Good above the crossing. The stretch through the pasture is open."
+    },
+    "buffer-width": {
+      "value": "no",
+      "note": ""
+    },
+    "stream-shaded": {
+      "value": "no",
+      "note": "Only above the crossing."
+    },
+    "woody-material": {
+      "value": "yes",
+      "note": ""
+    },
+    "wildlife-signs": {
+      "value": "yes",
+      "note": ""
+    },
+    "signs-of-pollution": {
+      "value": "no",
+      "note": ""
+    },
+    "muddy-after-storms": {
+      "value": "yes",
+      "note": ""
+    },
+    "muddy-without-storms": {
+      "value": "no",
+      "note": ""
+    },
+    "heavy-algae": {
+      "value": "no",
+      "note": ""
+    },
+    "runoff-into-stream": {
+      "value": "yes",
+      "note": "Off the paddock gateway in winter."
+    },
+    "eroding-banks": {
+      "value": "yes",
+      "note": "Broken down at both cattle crossings."
+    },
+    "invasive-species": {
+      "value": "yes",
+      "note": "Himalayan blackberry along most of the pasture stretch."
+    },
+    "bare-soil": {
+      "value": "yes",
+      "note": ""
+    },
+    "lawn-to-edge": {
+      "value": "no",
+      "note": ""
+    },
+    "waste-in-floodplain": {
+      "value": "no",
+      "note": ""
+    },
+    "stream-incised": {
+      "value": "not-sure",
+      "note": ""
+    },
+    "buildings-floodplain": {
+      "value": "no",
+      "note": ""
+    },
+    "buildings-meander": {
+      "value": "no",
+      "note": ""
+    },
+    "bridges-inadequate": {
+      "value": "na",
+      "note": ""
+    },
+    "culverts-inadequate": {
+      "value": "not-sure",
+      "note": "The driveway culvert ran full in the last big storm."
+    },
+    "culverts-fish-barrier": {
+      "value": "not-sure",
+      "note": ""
+    },
+    "applies-county-city": {
+      "value": "yes",
+      "note": ""
+    },
+    "applies-agricultural": {
+      "value": "yes",
+      "note": ""
+    },
+    "applies-forest": {
+      "value": "yes",
+      "note": "Above the pasture the creek runs through the woodland."
+    },
+    "applies-other": {
+      "value": "no",
+      "note": ""
+    },
+    "maintain-buffer": {
+      "value": "need-to-do",
+      "note": ""
+    },
+    "leave-native-vegetation": {
+      "value": "ongoing",
+      "note": ""
+    },
+    "remove-invasives": {
+      "value": "need-to-do",
+      "note": ""
+    },
+    "reestablish-trees": {
+      "value": "need-to-do",
+      "note": "Willow stakes went in at the crossing in 2023. The rest of the pasture stretch is still open."
+    },
+    "no-bare-soil": {
+      "value": "consider",
+      "note": ""
+    },
+    "no-lawn-in-buffer": {
+      "value": "ongoing",
+      "note": ""
+    },
+    "native-recolonize": {
+      "value": "ongoing",
+      "note": ""
+    },
+    "keep-waste-out": {
+      "value": "ongoing",
+      "note": ""
+    },
+    "no-debris-on-bank": {
+      "value": "ongoing",
+      "note": ""
+    },
+    "compost-away": {
+      "value": "ongoing",
+      "note": ""
+    },
+    "avoid-chemicals": {
+      "value": "ongoing",
+      "note": ""
+    },
+    "keep-manure-out": {
+      "value": "need-to-do",
+      "note": ""
+    },
+    "leave-it-natural": {
+      "value": "ongoing",
+      "note": ""
+    },
+    "respect-meander-zone": {
+      "value": "ongoing",
+      "note": ""
+    },
+    "avoid-building": {
+      "value": "ongoing",
+      "note": ""
+    },
+    "size-culverts-bridges": {
+      "value": "consider",
+      "note": ""
+    },
+    "keep-woody-material": {
+      "value": "ongoing",
+      "note": ""
+    },
+    "manage-grazing": {
+      "value": "need-to-do",
+      "note": ""
+    },
+    "careful-grazing": {
+      "value": "need-to-do",
+      "note": ""
+    },
+    "consider-fencing": {
+      "value": "need-to-do",
+      "note": ""
+    },
+    "avoid-muddy-runoff": {
+      "value": "consider",
+      "note": ""
+    },
+    "comply-county-city": {
+      "value": "not-sure",
+      "note": ""
+    },
+    "comply-agricultural": {
+      "value": "not-sure",
+      "note": ""
+    },
+    "comply-forest": {
+      "value": "yes",
+      "note": ""
+    },
+    "comply-city": {
+      "value": "na",
+      "note": ""
+    }
+  },
+  "records": {},
+  "responses": {},
+  "review": {
+    "healthy": [
+      {
+        "id": "r-h1",
+        "text": "Plenty of logs and branches in the creek",
+        "from": "woody-material"
+      },
+      {
+        "id": "r-h2",
+        "text": "Lots of wildlife sign along the water",
+        "from": "wildlife-signs"
+      }
+    ],
+    "concerns": [
+      {
+        "id": "r-c1",
+        "text": "Cattle crossings breaking down the banks",
+        "from": "eroding-banks"
+      },
+      {
+        "id": "r-c2",
+        "text": "Blackberry along the pasture stretch",
+        "from": "invasive-species"
+      },
+      {
+        "id": "r-c3",
+        "text": "Too narrow a buffer through the pasture",
+        "from": "buffer-width"
+      },
+      {
+        "id": "r-c4",
+        "text": "Muddy runoff from the paddock gateway in winter",
+        "from": "runoff-into-stream"
+      }
+    ],
+    "overallCondition": "fair",
+    "investigate": [
+      {
+        "id": "r-i1",
+        "text": "Are there fish on our stretch? Ask ODFW.",
+        "from": "use-fish"
+      },
+      {
+        "id": "r-i2",
+        "text": "Is the driveway culvert big enough?",
+        "from": "culverts-inadequate"
+      },
+      {
+        "id": "r-i3",
+        "text": "Has the creek cut down through the pasture? Ask the watershed council to look.",
+        "from": "stream-incised"
+      }
+    ]
+  },
+  "summary": {
+    "goals": [
+      {
+        "id": "r-g1",
+        "text": "A shaded, fenced creek corridor all the way through the pasture"
+      },
+      {
+        "id": "r-g2",
+        "text": "Clear water leaving the property, even in winter"
+      }
+    ],
+    "findings": "<p>A seasonal creek in fair shape. Above the crossing it is shaded, with plenty of woody material and wildlife sign. Through the pasture it is open: cattle have broken down the banks at two crossings, blackberry has taken over much of the bank, and the buffer is narrow. Winter runoff from the paddock gateway reaches the water. Still to find out: whether fish use our stretch, and whether the driveway culvert is big enough.</p>",
+    "followUps": [
+      {
+        "id": "r-f1",
+        "text": "Fence the creek through the pasture and move cattle to the off-channel trough",
+        "from": "consider-fencing"
+      },
+      {
+        "id": "r-f2",
+        "text": "Replace blackberry with native shrubs and trees, working outside bird nesting season",
+        "from": "remove-invasives"
+      },
+      {
+        "id": "r-f3",
+        "text": "Check which riparian rules apply with the county and the SWCD before starting",
+        "from": "comply-county-city"
+      }
+    ],
+    "extra": {}
+  },
+  "updatedAt": "2026-10-01T17:00:00.000Z"
+}

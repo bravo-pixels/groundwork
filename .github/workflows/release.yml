@@ -1,0 +1,125 @@
+# Builds the installers when a version tag is pushed, and puts them in a draft release
+# for the maintainer to check and publish (docs/going-public.md, step 3).
+name: Release
+
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    if: github.repository == 'bravo-pixels/groundwork'
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { name: mac, os: macos-latest, args: "--target universal-apple-darwin --bundles app,dmg", out: src-tauri/target/universal-apple-darwin/release }
+          - { name: windows, os: windows-latest, args: "--bundles nsis", out: src-tauri/target/release }
+          - { name: linux, os: ubuntu-22.04, args: "--bundles appimage,deb", out: src-tauri/target/release }
+    runs-on: ${{ matrix.os }}
+    # Only the Mac build may read the Apple secrets, kept in this environment.
+    environment: ${{ matrix.name == 'mac' && 'mac-signing' || '' }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      # No dependency cache here: a release starts from a clean machine.
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 24
+          package-manager-cache: false
+      - name: Check the tag matches the app's version
+        shell: bash
+        run: test "$GITHUB_REF_NAME" = "v$(node -p "require('./package.json').version")"
+      - name: Check the update key is set
+        shell: bash
+        run: |
+          node -e "process.exit(require('./src-tauri/tauri.release.conf.json').plugins.updater.pubkey ? 0 : 1)"
+      - name: Install Linux libraries
+        if: matrix.name == 'linux'
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y libwebkit2gtk-4.1-dev librsvg2-dev libxdo-dev libssl-dev libayatana-appindicator3-dev build-essential patchelf file
+      - run: rustup toolchain install stable --profile minimal
+      - run: rustup default stable
+      - if: matrix.name == 'mac'
+        run: rustup target add aarch64-apple-darwin x86_64-apple-darwin
+      - run: npm ci
+      - run: npm run lint
+      - run: npm test
+      - name: Build (Mac, signed and notarized)
+        if: matrix.name == 'mac'
+        run: npx tauri build ${{ matrix.args }} --config src-tauri/tauri.release.conf.json
+        env:
+          VITE_GROUNDWORK_UPDATES: "1"
+          TAURI_SIGNING_PRIVATE_KEY: ${{ secrets.TAURI_SIGNING_PRIVATE_KEY }}
+          TAURI_SIGNING_PRIVATE_KEY_PASSWORD: ${{ secrets.TAURI_SIGNING_PRIVATE_KEY_PASSWORD }}
+          APPLE_CERTIFICATE: ${{ secrets.APPLE_CERTIFICATE }}
+          APPLE_CERTIFICATE_PASSWORD: ${{ secrets.APPLE_CERTIFICATE_PASSWORD }}
+          APPLE_ID: ${{ secrets.APPLE_ID }}
+          APPLE_PASSWORD: ${{ secrets.APPLE_PASSWORD }}
+          APPLE_TEAM_ID: ${{ secrets.APPLE_TEAM_ID }}
+      - name: Notarize the DMG and check the signatures
+        if: matrix.name == 'mac'
+        run: |
+          set -euo pipefail
+          app="$OUT/bundle/macos/Groundwork.app"
+          dmg=$(ls "$OUT"/bundle/dmg/*.dmg)
+          xcrun notarytool submit "$dmg" --apple-id "$APPLE_ID" --password "$APPLE_PASSWORD" --team-id "$APPLE_TEAM_ID" --wait
+          xcrun stapler staple "$dmg"
+          codesign --verify --deep --strict "$app"
+          xcrun stapler validate "$app"
+          spctl --assess --type execute -vv "$app" 2>&1 | grep "source=Notarized Developer ID"
+        env:
+          OUT: ${{ matrix.out }}
+          APPLE_ID: ${{ secrets.APPLE_ID }}
+          APPLE_PASSWORD: ${{ secrets.APPLE_PASSWORD }}
+          APPLE_TEAM_ID: ${{ secrets.APPLE_TEAM_ID }}
+      - name: Build (Windows and Linux)
+        if: matrix.name != 'mac'
+        run: npx tauri build ${{ matrix.args }} --config src-tauri/tauri.release.conf.json
+        env:
+          VITE_GROUNDWORK_UPDATES: "1"
+          TAURI_SIGNING_PRIVATE_KEY: ${{ secrets.TAURI_SIGNING_PRIVATE_KEY }}
+          TAURI_SIGNING_PRIVATE_KEY_PASSWORD: ${{ secrets.TAURI_SIGNING_PRIVATE_KEY_PASSWORD }}
+      - name: Check no one's home folder is inside the app
+        run: node scripts/check-build-paths.mjs "${{ matrix.out }}"
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: ${{ matrix.name }}
+          if-no-files-found: error
+          path: |
+            ${{ matrix.out }}/bundle/dmg/*.dmg
+            ${{ matrix.out }}/bundle/macos/*.app.tar.gz
+            ${{ matrix.out }}/bundle/macos/*.app.tar.gz.sig
+            ${{ matrix.out }}/bundle/nsis/*.exe
+            ${{ matrix.out }}/bundle/nsis/*.exe.sig
+            ${{ matrix.out }}/bundle/appimage/*.AppImage
+            ${{ matrix.out }}/bundle/appimage/*.AppImage.sig
+            ${{ matrix.out }}/bundle/deb/*.deb
+
+  draft:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          path: installers
+      - name: Make the draft release
+        run: |
+          set -euo pipefail
+          node scripts/update-manifest.mjs installers "$GITHUB_REF_NAME"
+          # Four installers, the Mac update and latest.json; the signatures are inside latest.json.
+          mapfile -t files < <(find installers -type f \( -name '*.dmg' -o -name '*.exe' -o -name '*.AppImage' -o -name '*.deb' -o -name '*.app.tar.gz' -o -name latest.json \))
+          test "${#files[@]}" -eq 6
+          gh release create "$GITHUB_REF_NAME" "${files[@]}" --repo "$GITHUB_REPOSITORY" --verify-tag --draft --generate-notes --title "Groundwork $GITHUB_REF_NAME"
+        env:
+          GH_TOKEN: ${{ github.token }}

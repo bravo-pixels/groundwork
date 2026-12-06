@@ -1,0 +1,8 @@
+# The same line endings on every system, and files that must never be changed
+* text=auto eol=lf
+*.pdf binary
+*.png binary
+*.jpg binary
+*.ico binary
+*.icns binary
+*.woff2 binary

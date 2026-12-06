@@ -1,0 +1,39 @@
+# Keeps dependencies current: one grouped pull request a month for each kind
+# (docs/going-public.md, Decision 4). Security fixes come as soon as there are any.
+#
+# Tauri is left out on both sides. Its npm packages must keep the same
+# major.minor as their Rust crates (`tauri build` refuses otherwise), and
+# Dependabot updates each side on its own, so Tauri is updated by hand,
+# both halves together.
+version: 2
+updates:
+  - package-ecosystem: npm
+    directory: /
+    schedule:
+      interval: monthly
+    ignore:
+      - dependency-name: "@tauri-apps/*"
+    groups:
+      npm:
+        patterns: ["*"]
+    open-pull-requests-limit: 5
+
+  - package-ecosystem: cargo
+    directory: /src-tauri
+    schedule:
+      interval: monthly
+    ignore:
+      - dependency-name: "tauri"
+      - dependency-name: "tauri-*"
+    groups:
+      rust:
+        patterns: ["*"]
+    open-pull-requests-limit: 5
+
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: monthly
+    groups:
+      actions:
+        patterns: ["*"]

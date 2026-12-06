@@ -1,0 +1,27 @@
+name: An idea
+description: Something Groundwork could do, or do better.
+labels: ["idea"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Groundwork follows the Land Steward paper plan, and ROADMAP.md lists what's planned. Please
+        look there first: your idea may already be on its way.
+  - type: textarea
+    id: need
+    attributes:
+      label: What you're trying to do
+      description: The task on your land or in your plan, in your own words.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would help
+    validations:
+      required: true
+  - type: textarea
+    id: paper
+    attributes:
+      label: How you do it today
+      description: On paper, in another app, or not at all.

@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "points": [
+    {
+      "id": "point-north-gate",
+      "name": "North gate",
+      "marker": "Capped rebar 3 ft left of the north gatepost; the big valley oak in the frame.",
+      "facing": "North-west, up the bench pasture toward the big oak.",
+      "zoneIds": [
+        "zone-pasture",
+        "zone-oak"
+      ],
+      "notes": "The 1952 print was taken from about here \u2014 the oak is the same tree.",
+      "compare": null
+    },
+    {
+      "id": "point-creek",
+      "name": "Creek crossing",
+      "marker": "Rebar stake on the east bank, beside the culvert.",
+      "facing": "Upstream, south-west.",
+      "zoneIds": [
+        "zone-creek"
+      ],
+      "notes": "Retake each spring, before the creek drops.",
+      "compare": null
+    }
+  ],
+  "updatedAt": "2026-10-03T17:00:00.000Z"
+}

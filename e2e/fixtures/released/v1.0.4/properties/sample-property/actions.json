@@ -1,0 +1,444 @@
+{
+  "schemaVersion": 1,
+  "actions": [
+    {
+      "id": "action-creek-fence",
+      "title": "Fence the creek through the pasture and move cattle to an off-channel trough",
+      "priority": true,
+      "status": "in-progress",
+      "description": "<p>Fence both sides of the creek through the irrigated pasture, about 1,200 feet, at least 35 feet back from the bank, with one hardened crossing. <strong>Goal:</strong> no cattle in the creek by the end of next spring.</p>",
+      "steps": [
+        {
+          "id": "s1",
+          "text": "Ask the SWCD about cost share and fence setback",
+          "done": true
+        },
+        {
+          "id": "s2",
+          "text": "Set the trough and run the line from the well",
+          "done": true
+        },
+        {
+          "id": "s3",
+          "text": "Build the fence on the north side",
+          "done": false
+        },
+        {
+          "id": "s4",
+          "text": "Build the fence and hardened crossing on the south side",
+          "done": false
+        },
+        {
+          "id": "s5",
+          "text": "Monitor with before and after photos from the creek photo point",
+          "done": false
+        }
+      ],
+      "startDate": {
+        "year": 2026,
+        "season": "fall"
+      },
+      "targetEndDate": {
+        "year": 2027,
+        "season": "spring"
+      },
+      "who": "Sam and Alex, with a fencing contractor for the crossing",
+      "contactIds": [
+        "contact-dale"
+      ],
+      "resources": "<ul><li>1,200 feet of four-strand barbed wire and posts</li><li>Trough and float valve</li><li>NRCS EQIP cost share (applied)</li></ul>",
+      "budget": 3200,
+      "goalIds": [
+        "goal-creek"
+      ],
+      "zoneIds": [
+        "zone-creek",
+        "zone-pasture"
+      ],
+      "sources": [
+        {
+          "assessment": "riparian",
+          "followUpId": "r-f1"
+        },
+        {
+          "assessment": "wildlife",
+          "followUpId": "w-f1"
+        }
+      ],
+      "completion": {
+        "startDate": null,
+        "endDate": null,
+        "cost": null,
+        "notes": ""
+      },
+      "createdAt": "2026-10-01T17:00:00.000Z",
+      "updatedAt": "2026-10-01T17:00:00.000Z",
+      "monitoring": {
+        "photoNotes": "From the stake on the east bank, beside the culvert, facing upstream.",
+        "notes": "",
+        "pointIds": [
+          "point-creek"
+        ],
+        "log": []
+      }
+    },
+    {
+      "id": "action-oak-release",
+      "title": "Release the big oaks from the fir on the north slope",
+      "priority": true,
+      "status": "planned",
+      "description": "<p>Thin the fir away from the big oaks on about 4 acres of the north slope, keeping some dense patches for cover. Chip or burn the slash the same winter.</p>",
+      "steps": [
+        {
+          "id": "s1",
+          "text": "Walk the slope with the Extension forester and mark trees to keep",
+          "done": false
+        },
+        {
+          "id": "s2",
+          "text": "File a notification of operations with ODF",
+          "done": false
+        },
+        {
+          "id": "s3",
+          "text": "Thin and pile",
+          "done": false
+        },
+        {
+          "id": "s4",
+          "text": "Burn the piles once the burn season opens",
+          "done": false
+        }
+      ],
+      "startDate": {
+        "year": 2027,
+        "season": "winter"
+      },
+      "targetEndDate": {
+        "year": 2027,
+        "season": "fall"
+      },
+      "who": "Sam, with a logging contractor for the larger fir",
+      "contactIds": [
+        "contact-anna"
+      ],
+      "resources": "<ul><li>Contractor for felling</li><li>Chipper rental</li><li>Burn permit</li></ul>",
+      "budget": 2500,
+      "goalIds": [
+        "goal-oaks"
+      ],
+      "zoneIds": [
+        "zone-oak",
+        "zone-fir"
+      ],
+      "sources": [
+        {
+          "assessment": "forests",
+          "followUpId": "f-f1"
+        },
+        {
+          "assessment": "forests",
+          "followUpId": "f-f4"
+        }
+      ],
+      "completion": {
+        "startDate": null,
+        "endDate": null,
+        "cost": null,
+        "notes": ""
+      },
+      "createdAt": "2026-10-01T17:00:00.000Z",
+      "updatedAt": "2026-10-01T17:00:00.000Z",
+      "monitoring": {
+        "photoNotes": "",
+        "notes": "",
+        "pointIds": [],
+        "log": []
+      },
+      "remind": [
+        "start"
+      ]
+    },
+    {
+      "id": "action-house-strip",
+      "title": "Clear a 5-foot noncombustible strip around the house",
+      "priority": true,
+      "status": "planned",
+      "description": "<p>Replace the bark mulch along the south wall with gravel and put a metal gate where the wooden fence meets the house, so nothing that burns touches the walls.</p>",
+      "steps": [
+        {
+          "id": "s1",
+          "text": "Rake out the mulch and lay weed cloth",
+          "done": false
+        },
+        {
+          "id": "s2",
+          "text": "Spread 3 yards of gravel",
+          "done": false
+        },
+        {
+          "id": "s3",
+          "text": "Swap the last fence panel for a metal gate",
+          "done": false
+        }
+      ],
+      "startDate": {
+        "year": 2027,
+        "season": "spring"
+      },
+      "targetEndDate": {
+        "year": 2027,
+        "month": 6
+      },
+      "who": "Sam and Alex",
+      "contactIds": [],
+      "resources": "<p>Gravel, weed cloth, a metal gate.</p>",
+      "budget": 400,
+      "goalIds": [
+        "goal-house"
+      ],
+      "zoneIds": [
+        "zone-home"
+      ],
+      "sources": [
+        {
+          "assessment": "wildfire",
+          "followUpId": "wf-f1"
+        },
+        {
+          "assessment": "wildfire",
+          "followUpId": "wf-f3"
+        }
+      ],
+      "completion": {
+        "startDate": null,
+        "endDate": null,
+        "cost": null,
+        "notes": ""
+      },
+      "createdAt": "2026-10-01T17:00:00.000Z",
+      "updatedAt": "2026-10-01T17:00:00.000Z",
+      "monitoring": {
+        "photoNotes": "",
+        "notes": "",
+        "pointIds": [],
+        "log": []
+      }
+    },
+    {
+      "id": "action-well-test",
+      "title": "Test the well for bacteria, nitrate and arsenic",
+      "priority": true,
+      "status": "done",
+      "description": "<p>Send a sample to an accredited lab and keep the results with the house papers.</p>",
+      "steps": [
+        {
+          "id": "s1",
+          "text": "Order a test kit from the lab",
+          "done": true
+        },
+        {
+          "id": "s2",
+          "text": "Take and send the sample",
+          "done": true
+        }
+      ],
+      "startDate": {
+        "year": 2026,
+        "season": "summer"
+      },
+      "targetEndDate": {
+        "year": 2026,
+        "season": "fall"
+      },
+      "who": "Alex",
+      "contactIds": [
+        "contact-lab"
+      ],
+      "resources": "<p>Lab test kit.</p>",
+      "budget": 120,
+      "goalIds": [],
+      "zoneIds": [
+        "zone-home"
+      ],
+      "sources": [
+        {
+          "assessment": "water",
+          "followUpId": "w-f1"
+        }
+      ],
+      "completion": {
+        "startDate": {
+          "year": 2026,
+          "month": 8
+        },
+        "endDate": {
+          "year": 2026,
+          "month": 9
+        },
+        "cost": 95,
+        "notes": "No coliform bacteria. Nitrate 2 mg/L, arsenic below detection.\nRetest every fall; results are in the house papers."
+      },
+      "createdAt": "2026-10-01T17:00:00.000Z",
+      "updatedAt": "2026-10-01T17:00:00.000Z",
+      "monitoring": {
+        "photoNotes": "",
+        "notes": "",
+        "pointIds": [],
+        "log": []
+      }
+    },
+    {
+      "id": "action-barn-gutters",
+      "title": "Add gutters and a downspout on the barn's north side",
+      "priority": false,
+      "status": "planned",
+      "description": "",
+      "steps": [],
+      "startDate": null,
+      "targetEndDate": null,
+      "who": "",
+      "contactIds": [],
+      "resources": "",
+      "budget": null,
+      "goalIds": [],
+      "zoneIds": [
+        "zone-pasture"
+      ],
+      "sources": [
+        {
+          "assessment": "water",
+          "followUpId": "w-f3"
+        }
+      ],
+      "completion": {
+        "startDate": null,
+        "endDate": null,
+        "cost": null,
+        "notes": ""
+      },
+      "createdAt": "2026-10-01T17:00:00.000Z",
+      "updatedAt": "2026-10-01T17:00:00.000Z",
+      "monitoring": {
+        "photoNotes": "",
+        "notes": "",
+        "pointIds": [],
+        "log": []
+      }
+    },
+    {
+      "id": "action-pump-roof",
+      "title": "Replace the pump house roof",
+      "priority": false,
+      "status": "done",
+      "description": "",
+      "steps": [],
+      "startDate": null,
+      "targetEndDate": null,
+      "who": "Sam",
+      "contactIds": [],
+      "resources": "",
+      "budget": null,
+      "goalIds": [],
+      "zoneIds": [
+        "zone-home"
+      ],
+      "sources": [],
+      "completion": {
+        "startDate": {
+          "year": 2026,
+          "month": 5
+        },
+        "endDate": {
+          "year": 2026,
+          "month": 5
+        },
+        "cost": 340,
+        "notes": "Old cedar shakes off; metal roofing on, with the gutter moved to the uphill side."
+      },
+      "createdAt": "2026-10-01T17:00:00.000Z",
+      "updatedAt": "2026-10-01T17:00:00.000Z",
+      "monitoring": {
+        "photoNotes": "Both from the well cap, facing the door.",
+        "notes": "Cedar shakes replaced with metal roofing; gutter on the uphill side.",
+        "pointIds": [],
+        "log": [
+          {
+            "id": "visit-pump-roof-2",
+            "date": {
+              "year": 2026,
+              "month": 10,
+              "day": 28
+            },
+            "notes": "Dry inside after the first big storm. Gutter running clear.",
+            "followUp": "Clear fir needles out of the gutter each fall.",
+            "remindEach": [
+              "fall"
+            ]
+          },
+          {
+            "id": "visit-pump-roof-1",
+            "date": {
+              "year": 2026,
+              "month": 8
+            },
+            "notes": "No leaks. Some fir needles collecting at the ridge.",
+            "followUp": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": "action-lane-brush",
+      "title": "Clear the brush along the lane",
+      "priority": false,
+      "status": "in-progress",
+      "description": "<p>Cut back the blackberry and broom along the lane so a fire truck can get through.</p>",
+      "steps": [
+        {
+          "id": "step-lane-1",
+          "text": "Cut the blackberry back to the fence line",
+          "done": true
+        },
+        {
+          "id": "step-lane-2",
+          "text": "Pull the broom before it seeds",
+          "done": false
+        }
+      ],
+      "startDate": {
+        "year": 2026,
+        "season": "spring"
+      },
+      "targetEndDate": {
+        "year": 2026,
+        "season": "summer"
+      },
+      "who": "Me",
+      "contactIds": [],
+      "resources": "",
+      "budget": null,
+      "goalIds": [],
+      "zoneIds": [],
+      "sources": [],
+      "completion": {
+        "startDate": null,
+        "endDate": null,
+        "cost": null,
+        "notes": ""
+      },
+      "createdAt": "2026-10-01T17:00:00.000Z",
+      "updatedAt": "2026-10-01T17:00:00.000Z",
+      "monitoring": {
+        "photoNotes": "",
+        "notes": "",
+        "pointIds": [],
+        "log": []
+      },
+      "remind": [
+        "due"
+      ]
+    }
+  ],
+  "updatedAt": "2026-10-01T17:00:00.000Z"
+}

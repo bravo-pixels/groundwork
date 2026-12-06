@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "notes": [
+    {
+      "id": "note-oak-browse",
+      "date": {
+        "year": 2026,
+        "month": 8,
+        "day": 14
+      },
+      "text": "Deer browsed three of the planted oaks above their cages — leaders nipped.\nTaller cages next time, or tubes.",
+      "places": [
+        "zone:zone-oak",
+        "assessment:forests"
+      ],
+      "createdAt": "2026-10-02T17:09:00.000Z",
+      "updatedAt": "2026-10-02T17:09:00.000Z"
+    },
+    {
+      "id": "note-creek-dry",
+      "date": {
+        "year": 2026,
+        "month": 7,
+        "day": 3
+      },
+      "text": "Creek dry at the crossing — about two weeks earlier than last year.",
+      "places": [
+        "point:point-creek",
+        "assessment:riparian"
+      ],
+      "createdAt": "2026-10-02T17:08:00.000Z",
+      "updatedAt": "2026-10-02T17:08:00.000Z"
+    },
+    {
+      "id": "note-bluebirds",
+      "date": {
+        "year": 2026,
+        "month": 5,
+        "day": 2
+      },
+      "text": "Pair of western bluebirds using the box on the north fence. First time in three years.",
+      "places": [
+        "zone:zone-pasture",
+        "assessment:wildlife"
+      ],
+      "createdAt": "2026-10-02T17:07:00.000Z",
+      "updatedAt": "2026-10-02T17:07:00.000Z"
+    },
+    {
+      "id": "note-frost",
+      "date": {
+        "year": 2026,
+        "month": 4,
+        "day": 19
+      },
+      "text": "Last frost of the spring — the garden's early beans were lost.",
+      "places": [
+        "zone:zone-home"
+      ],
+      "createdAt": "2026-10-02T17:06:00.000Z",
+      "updatedAt": "2026-10-02T17:06:00.000Z"
+    },
+    {
+      "id": "note-broom",
+      "date": {
+        "year": 2025,
+        "season": "spring"
+      },
+      "text": "Scotch broom seedlings coming up along the road cut below the gate.",
+      "places": [
+        "assessment:wildfire",
+        "zone:zone-fir"
+      ],
+      "createdAt": "2026-10-02T17:05:00.000Z",
+      "updatedAt": "2026-10-02T17:05:00.000Z"
+    },
+    {
+      "id": "note-elk",
+      "date": null,
+      "text": "Neighbor says an elk herd crosses the lower field most winters.",
+      "places": [],
+      "createdAt": "2026-10-02T17:04:00.000Z",
+      "updatedAt": "2026-10-02T17:04:00.000Z"
+    }
+  ],
+  "updatedAt": "2026-10-02T17:10:00.000Z"
+}

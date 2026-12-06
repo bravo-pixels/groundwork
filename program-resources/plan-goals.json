@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "transcription": {
+    "source": "EM 9335, From Vision to Reality (2021), pp. 2 and 5–6; Land Steward Property Management Plan Template, pp. 10–12",
+    "notes": [
+      "The goals prompt is the template’s (p. 10). Its “Revisit the goals you listed for each resource on pages 6–9” is pointed at the assessment goals shown on the Goals page instead.",
+      "The reality check questions are EM 9335’s five (p. 5); the template prints the first four as one paragraph and leaves out the fifth.",
+      "The prompt leaves out the template’s optional sorting of goals into quality of life, natural resources and production/economic (removed 2026-12-04; nothing in the app used it). Sample goals are EM 9335’s (p. 5), without its category numbers.",
+      "The priority actions prompt is the template’s (p. 11), without “Use the Priority Action Plan template that follows”, since each action has its own plan in the app. The SMART line is the template’s (p. 12); “Goals are broad statements…” is EM 9335’s (p. 6)."
+    ]
+  },
+  "goals": {
+    "prompt": "List three to five major goals that support your vision. Revisit the goals you listed for each resource. Which of these are most important to you?",
+    "examples": [
+      { "text": "Develop a trail system so I can access the property for enjoyment and maintenance" },
+      { "text": "Create a defensible space around my home for fire safety" },
+      { "text": "Establish crop production zones (blueberry, vegetable garden and small fruits)" },
+      { "text": "Maintain control of invasive plants" },
+      { "text": "Have fun!" }
+    ]
+  },
+  "realityCheck": {
+    "questions": [
+      "Do your goals match the time you have available and your financial resources?",
+      "Do you have the knowledge and equipment needed? If not, can you acquire them?",
+      "Are there any significant regulatory, legal or technical constraints?",
+      "Do you manage your land in partnership with others? Are all managers in agreement? How about kids or other family members?",
+      "Do your vision and goals fit with the potential and capabilities of your land?"
+    ]
+  },
+  "priorityActions": {
+    "prompt": "List one to five priority actions. Ideally, these should be specific, measurable, time-bound and realistic. Consider your vision and major goals, and the results of your resource assessments. What are the most important actions needed to meet your goals and address any resource concerns?",
+    "goalsVersusActions": "Goals are broad statements of purpose and intent. Priority actions are similar to objectives — they should be specific, measurable, time-bound and realistic.",
+    "smart": "Consider SMART objectives — Specific, Measurable, Attainable, Relevant and Time-bound."
+  }
+}

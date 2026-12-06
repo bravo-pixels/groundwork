@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "reviews": [
+    {
+      "id": "review-2026",
+      "year": 2026,
+      "reviewedOn": {
+        "year": 2026,
+        "month": 11,
+        "day": 2
+      },
+      "lookingBack": "<p>Our first year with the plan. The well test and the pump house roof are done, and the creek fence is two-thirds up. The oak release slipped: the forester couldn't come until winter.</p>",
+      "changes": "<p>Alex is working from home now, so there's more time on weekdays. The September storm took down two firs above the barn — a reminder about the fuel work.</p>",
+      "checked": [
+        "vision",
+        "goals",
+        "actions"
+      ],
+      "focusActionIds": [
+        "action-creek-fence",
+        "action-oak-release"
+      ],
+      "ahead": "<p>Finish the fence before the spring rains and get the trough working. Mark the oaks to release with the forester in January.</p>",
+      "fullUpdate": false,
+      "createdAt": "2026-11-02T18:00:00.000Z",
+      "updatedAt": "2026-11-02T18:30:00.000Z"
+    }
+  ],
+  "updatedAt": "2026-11-02T18:30:00.000Z"
+}

@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "ratings": {
+    "real-estate-investment": "not-important",
+    "long-term-financial-security": "somewhat-important",
+    "income-natural-resources": "somewhat-important",
+    "income-agriculture-enterprises": "somewhat-important",
+    "vacation-property": "not-important",
+    "personal-residence": "very-important",
+    "legacy-for-heirs": "somewhat-important",
+    "aesthetics-beauty": "very-important",
+    "keeping-it-natural": "very-important",
+    "attachment-to-land": "very-important",
+    "recreation": "somewhat-important",
+    "fishing-hunting": "not-important",
+    "benefits-to-society": "somewhat-important",
+    "reducing-wildfire-risk": "very-important",
+    "place-for-wildlife": "very-important",
+    "satisfaction-owning-land": "somewhat-important",
+    "ecological-legacy": "undecided"
+  },
+  "others": [
+    {
+      "label": "Growing most of our own food",
+      "rating": "very-important"
+    }
+  ],
+  "updatedAt": "2026-10-01T17:00:00.000Z"
+}
