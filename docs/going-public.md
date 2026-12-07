@@ -1,7 +1,8 @@
 # Going public
 
 **Status:** decided 2026-12-03 (see *Decisions*). Steps 3 and 4 are written, but haven't run on
-GitHub or been tried on Windows or Linux. Updater details: `updates.md`. This updates the order in
+GitHub or been tried on Windows or Linux. On 2026-12-06 making the repo public moved ahead of
+the rest of step 3 (*Make the repo public*, after step 2). Updater details: `updates.md`. This updates the order in
 `windows-and-linux.md`, which still holds the details of the Windows and Linux work.
 
 Goal: anyone can download Groundwork for Mac, Windows or Linux, and the app can update itself.
@@ -38,7 +39,8 @@ prompts moved there from code the same day), which is the path `NOTICE.md` names
 - Set the new repo's commit email to GitHub's private "noreply" address **before** that commit.
 - Work in the new repo from then on. Keep the old one private, as an archive, and never push it
   to the new address.
-- Keep the new repo private at first. Run a secret scan and a metadata scan, then make it public.
+- Keep the new repo private at first. Run a secret scan and a metadata scan, then make it public
+  (now its own step, below).
 - Turn on two-step login for the organization, branch protection, secret scanning and private
   security reports.
 
@@ -67,6 +69,30 @@ settings:
 - ~~Until step 3 changes it, don't run `npm run release`.~~ Changed 2026-12-06 (step 3): it no
   longer builds, so its tag is the only build. The first one is also `release.yml`'s first run.
 
+### Make the repo public (between steps 2 and 3)
+
+Moved ahead of the rest of step 3 on 2026-12-06, without renumbering the steps. Reasons:
+- On a private repo, macOS build minutes cost about ten times as much, and `release.yml`'s first
+  run may take a few tries.
+- The updater can't read `latest.json` from a private repo, so the full tag → publish → update
+  flow can only be tried once it's public.
+- Branch protection and secret scanning need a public repo on GitHub's free plan.
+
+A public repo isn't a public release: nothing is announced, and draft releases stay private.
+
+Before, the maintainer's checks:
+- The CI run for the new release script (3cb942e) passes.
+- `SECURITY.md` and `PRIVACY.md` are reviewed.
+- The name "Groundwork" is checked against similar software. A rename after this is visible and
+  breaks links. (The app id `org.groundwork.desktop` can wait until step 5.)
+
+Then, in GitHub's settings (the maintainer; Claude can't change them):
+- Settings › General › *Change visibility* to public.
+- Right after: branch protection on `main`, secret scanning, private vulnerability reporting, and
+  two-step login for the organization.
+
+Once public, the code can be copied and cached for good, so this can't really be undone.
+
 ### 3. Build on all three systems
 
 - `ci.yml`: typecheck, lint and tests on Mac, Windows and Linux for every push.
@@ -80,8 +106,18 @@ settings:
 - Pin every third-party action to an exact commit.
 - At the switch to the new repo, `scripts/release.mjs` stops building and installing. It keeps the
   checks, version bump and tag, backs up the plans, and saves a copy of the installed app for
-  rolling back. The maintainer's app then updates like everyone else's. Until then it works as before.
+  rolling back. The maintainer's app then updates like everyone else's. Done 2026-12-06 (3cb942e).
 - First CI run on the new repo (47695895083, ad2d883): passed on all three systems, 2026-12-06.
+- Apple secrets the Mac build needs, in a GitHub environment named `mac-signing` limited to `v*`
+  tags: `APPLE_CERTIFICATE` (the exported .p12, as base64), `APPLE_CERTIFICATE_PASSWORD`,
+  `APPLE_ID`, `APPLE_PASSWORD` (app-specific) and `APPLE_TEAM_ID`.
+- Finish `windows-and-linux.md` Phase 2 (title bar, menu, wording), then Phase 3 (hand testing).
+
+Once the repo is public (moved 2026-12-06; see *Make the repo public*):
+- `release.yml`'s first run, from the first `npm run release`, ending in a draft release.
+- Publish it, install its DMG by hand once, and check the next release arrives as an update.
+- Phase 3 hand tests on Windows and Linux, and `npm run audit` in CI. These can also wait until
+  just before step 5.
 
 How the release script changes, settled 2026-12-06:
 - **Kept:** the repository checks (on `main`, clean, in step with `origin`); typecheck, lint, unit
@@ -97,10 +133,6 @@ How the release script changes, settled 2026-12-06:
 - Mac only, as before: it stops on other systems.
 - **One hand install.** v1.3.0 was built on the maintainer's Mac, so it has no updater. The first
   release built on GitHub is installed from its DMG by hand, once (`releasing.md`).
-- Apple secrets the Mac build needs, in a GitHub environment named `mac-signing` limited to `v*`
-  tags: `APPLE_CERTIFICATE` (the exported .p12, as base64), `APPLE_CERTIFICATE_PASSWORD`,
-  `APPLE_ID`, `APPLE_PASSWORD` (app-specific) and `APPLE_TEAM_ID`.
-- Finish `windows-and-linux.md` Phase 2 (title bar, menu, wording), then Phase 3 (hand testing).
 
 ### 4. Add updates, before the first public release
 
