@@ -256,9 +256,9 @@ export function AppShell() {
           {import.meta.env.DEV && " (dev)"}
         </p>
         {newVersion && (
-          <NavLink to="/settings" className="mt-1 block px-2 text-xs text-foreground underline underline-offset-2">
+          <Link to={{ pathname: "/settings", hash: "updates" }} className="mt-1 block px-2 text-xs text-foreground underline underline-offset-2">
             Version {newVersion} is available
-          </NavLink>
+          </Link>
         )}
       </nav>
 

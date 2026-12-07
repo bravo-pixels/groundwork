@@ -53,7 +53,7 @@ export function UpdatesSection() {
   const installing = status === "installing";
 
   return (
-    <section aria-labelledby="updates-heading" className="flex flex-col items-start gap-3">
+    <section id="updates" aria-labelledby="updates-heading" className="flex flex-col items-start gap-3">
       <h2 id="updates-heading" className="heading-2">
         Updates
       </h2>
