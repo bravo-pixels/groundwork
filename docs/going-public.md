@@ -99,6 +99,16 @@ Then, in GitHub's settings (the maintainer; Claude can't change them):
 
 Once public, the code can be copied and cached for good, so this can't really be undone.
 
+**Done 2026-12-06:** `bravo-pixels/groundwork` is public. Read back with `gh` the same day:
+- Rulesets, both active with an empty bypass list. *Protect Main Branch* (default branch):
+  restrict deletions, block force pushes. *Protect release tags* (`refs/tags/v*`): restrict
+  deletions, restrict updates, block force pushes. Creating tags stays open, so
+  `npm run release` works.
+- Secret scanning and private vulnerability reporting: on.
+- Still off: secret scanning's *push protection*, and two-step login required for the
+  organization (GitHub reports the organization's plan as free).
+- GitHub's language bar still counts only `eslint.config.js`, despite the `.gitattributes` rules.
+
 ### 3. Build on all three systems
 
 - `ci.yml`: typecheck, lint and tests on Mac, Windows and Linux for every push.
