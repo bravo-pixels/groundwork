@@ -81,10 +81,16 @@ Moved ahead of the rest of step 3 on 2026-12-06, without renumbering the steps. 
 A public repo isn't a public release: nothing is announced, and draft releases stay private.
 
 Before, the maintainer's checks:
-- The CI run for the new release script (3cb942e) passes.
-- `SECURITY.md` and `PRIVACY.md` are reviewed.
+- The CI run for the new release script (3cb942e) passes. **Passed 2026-12-06** (run
+  47721779286 for 7dd3375, which includes it; 5aa5d4b passed too).
+- `SECURITY.md` and `PRIVACY.md` are reviewed. **Approved by the maintainer 2026-12-06.**
 - The name "Groundwork" is checked against similar software. A rename after this is visible and
   breaks links. (The app id `org.groundwork.desktop` can wait until step 5.)
+  **Checked 2026-12-06: keep "Groundwork".** No land or stewardship planning software uses it. The
+  nearest: Groundwork USA (an environmental nonprofit, not software), an iOS field-operations app
+  for utility and construction teams, and GROUNDWORK software trademarks for other uses (network
+  monitoring, spreadsheets and workflow). The name stays paired with "Land Steward" wherever it's
+  introduced: the repo description and the README's first sentence already do.
 
 Then, in GitHub's settings (the maintainer; Claude can't change them):
 - Settings › General › *Change visibility* to public.
@@ -190,8 +196,8 @@ settled the same day, as proposed. **Built** 2026-12-06. As built: one script,
 `scripts/licenses.mjs`, merges Vite's list with the Rust crates into `dist/licenses.json` (each
 license text stored once, 1.5 MB). It follows the system being built: Tauri tells it the target,
 and a universal Mac build counts both chips. The page's introduction says the source of every
-package is on npmjs.com or crates.io, which covers MPL. Still for the maintainer: review
-`SECURITY.md` and `PRIVACY.md`, and turn on private vulnerability reporting in the repository's
+package is on npmjs.com or crates.io, which covers MPL. Still for the maintainer (`SECURITY.md` and `PRIVACY.md`
+approved 2026-12-06): turn on private vulnerability reporting in the repository's
 settings once it's public.
 
 ### License notices (A-22)
