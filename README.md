@@ -37,7 +37,7 @@ Alongside the plan itself, Groundwork holds the things that would otherwise be s
 
 Download the installer for your system from the [Releases](https://github.com/bravo-pixels/groundwork/releases) page:
 
-- **macOS:** the `Apple-silicon.dmg` or the `Intel.dmg`, for your kind of Mac. To check which you
+- **macOS:** the `Mac-Apple-silicon.dmg` or the `Mac-Intel.dmg`, for your kind of Mac. To check which you
   have, choose Apple menu › *About This Mac*: it shows *Chip: Apple M…* for Apple silicon, or
   *Processor: …Intel…* for Intel. Both are signed and notarized by Apple, so they open without a
   security warning.

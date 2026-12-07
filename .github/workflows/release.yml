@@ -18,8 +18,8 @@ jobs:
         include:
           # One Mac download per chip (docs/going-public.md, "Mac downloads by chip"). Both are
           # built on the Apple silicon runner; the Intel one is cross-compiled.
-          - { name: mac-apple-silicon, mac: true, chip: Apple-silicon, os: macos-latest, target: aarch64-apple-darwin, args: "--target aarch64-apple-darwin --bundles app,dmg", out: src-tauri/target/aarch64-apple-darwin/release }
-          - { name: mac-intel, mac: true, chip: Intel, os: macos-latest, target: x86_64-apple-darwin, args: "--target x86_64-apple-darwin --bundles app,dmg", out: src-tauri/target/x86_64-apple-darwin/release }
+          - { name: mac-apple-silicon, mac: true, chip: Mac-Apple-silicon, os: macos-latest, target: aarch64-apple-darwin, args: "--target aarch64-apple-darwin --bundles app,dmg", out: src-tauri/target/aarch64-apple-darwin/release }
+          - { name: mac-intel, mac: true, chip: Mac-Intel, os: macos-latest, target: x86_64-apple-darwin, args: "--target x86_64-apple-darwin --bundles app,dmg", out: src-tauri/target/x86_64-apple-darwin/release }
           - { name: windows, os: windows-latest, args: "--bundles nsis", out: src-tauri/target/release }
           - { name: linux, os: ubuntu-22.04, args: "--bundles appimage,deb", out: src-tauri/target/release }
     runs-on: ${{ matrix.os }}

@@ -181,6 +181,14 @@ What changes:
 | 2 | Where the Intel build is made | **On the Apple silicon runner**, by cross-compiling, as the universal build already does. The Intel half of the universal build has worked this way since v1.3.1 | On GitHub's Intel runner (`macos-15-intel`), which could also run the tests on Intel; Intel runners are being retired |
 | 3 | What the DMGs are called | **`Groundwork_1.3.2_Apple-silicon.dmg` and `Groundwork_1.3.2_Intel.dmg`**: the words people see in *About This Mac* | Tauri's own `…_aarch64.dmg` and `…_x64.dmg` |
 
+**v1.3.2, 2026-12-06:** built and published as planned (8 files; the DMGs 5.6 and 5.9 MB, against
+10.6 MB universal). **The first update through the app worked:** the maintainer's universal v1.3.1
+found v1.3.2 in Settings › Updates and installed the Apple silicon build.
+
+**Renamed from v1.3.3** (decided 2026-12-06): `…_Mac-Apple-silicon` and `…_Mac-Intel`, for both the
+DMG and the update file. "Intel" alone doesn't say Mac, and most Windows PCs have Intel chips too.
+Installed copies don't care: they follow whatever `latest.json` names.
+
 ### 4. Add updates, before the first public release
 
 A version without the updater can't update itself, so it must be in the first one.

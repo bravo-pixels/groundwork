@@ -1,6 +1,7 @@
 # Updates
 
-**Status:** built 2026-12-03, but not yet run in a real release. Plan: `going-public.md`, step 4.
+**Status:** built 2026-12-03. First real update 2026-12-06: v1.3.1 to v1.3.2 on the maintainer's
+Mac (Apple silicon), from Settings › Updates. Not yet tried on Intel, Windows or Linux. Plan: `going-public.md`, step 4.
 
 ## What the user sees
 

@@ -42,8 +42,8 @@ const manifest = {
   pub_date: new Date().toISOString(),
   platforms: {
     // One build per chip (docs/going-public.md, "Mac downloads by chip").
-    "darwin-aarch64": entry("_Apple-silicon.app.tar.gz"),
-    "darwin-x86_64": entry("_Intel.app.tar.gz"),
+    "darwin-aarch64": entry("_Mac-Apple-silicon.app.tar.gz"),
+    "darwin-x86_64": entry("_Mac-Intel.app.tar.gz"),
     "windows-x86_64": entry("-setup.exe"),
     "linux-x86_64-appimage": entry(".AppImage"),
   },
