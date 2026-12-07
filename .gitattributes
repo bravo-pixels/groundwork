@@ -6,3 +6,13 @@
 *.ico binary
 *.icns binary
 *.woff2 binary
+
+# GitHub's language bar counted only eslint.config.js on the first push (2026-12-06).
+# These make sure the app's own code is counted, whatever its folder.
+*.ts   linguist-detectable linguist-language=TypeScript
+*.tsx  linguist-detectable linguist-language=TSX
+*.rs   linguist-detectable
+*.mjs  linguist-detectable
+*.js   linguist-detectable
+*.css  linguist-detectable
+*.html linguist-detectable
