@@ -63,9 +63,8 @@ settings:
 - First commit ad2d883 ("Groundwork 1.3.0"), pushed to `bravo-pixels/groundwork`, still private.
   `main` is the default branch, `secrets-check` is deleted, and CI ran for the first time.
 - `origin` in this folder is now `bravo-pixels/groundwork`.
-- Still to do: two-step login for the organization; secret scanning and private security reports;
-  branch protection. On GitHub's free plan, a private repo can't have branch protection or secret
-  scanning, so those two come once it's public.
+- ~~Still to do: two-step login for the organization; secret scanning and private security reports;
+  branch protection.~~ All done 2026-12-06, once the repo was public (*Make the repo public*).
 - ~~Until step 3 changes it, don't run `npm run release`.~~ Changed 2026-12-06 (step 3): it no
   longer builds, so its tag is the only build. The first one is also `release.yml`'s first run.
 
@@ -104,10 +103,13 @@ Once public, the code can be copied and cached for good, so this can't really be
   restrict deletions, block force pushes. *Protect release tags* (`refs/tags/v*`): restrict
   deletions, restrict updates, block force pushes. Creating tags stays open, so
   `npm run release` works.
-- Secret scanning and private vulnerability reporting: on.
-- Still off: secret scanning's *push protection*, and two-step login required for the
-  organization (GitHub reports the organization's plan as free).
-- GitHub's language bar still counts only `eslint.config.js`, despite the `.gitattributes` rules.
+- Secret scanning, its *push protection* (a push holding a recognizable key or token is refused),
+  and private vulnerability reporting: on.
+- Two-step login required for every member of the `bravo-pixels` organization: on. SignPath asks
+  for this too (step 6).
+- The organization is on GitHub's free plan, which covers all of the above for a public repo.
+- GitHub's language bar counted only a deleted tag's `.cjs` file until a push to `main` on
+  2026-12-06 made it recount; it now shows about 96% TypeScript. The `.gitattributes` rules stay.
 
 ### 3. Build on all three systems
 
