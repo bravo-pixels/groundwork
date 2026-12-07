@@ -37,13 +37,16 @@ Alongside the plan itself, Groundwork holds the things that would otherwise be s
 
 Download the installer for your system from the [Releases](https://github.com/bravo-pixels/groundwork/releases) page:
 
-- **macOS:** the `.dmg`. It's signed and notarized by Apple, so it opens without a security warning.
+- **macOS:** the `Apple-silicon.dmg` or the `Intel.dmg`, for your kind of Mac. To check which you
+  have, choose Apple menu › *About This Mac*: it shows *Chip: Apple M…* for Apple silicon, or
+  *Processor: …Intel…* for Intel. Both are signed and notarized by Apple, so they open without a
+  security warning.
 - **Windows:** the `-setup.exe`. It isn't signed yet, so Windows may warn that it's from an unknown publisher. Choose *More info*, then *Run anyway*.
 - **Linux:** the `.AppImage`, or the `.deb` for Debian and Ubuntu.
 
 Once installed, Groundwork checks for new versions when it opens (you can turn that off in Settings) and asks before installing one. A `.deb` copy points you to the download page instead.
 
-Until the first release appears there, Groundwork can be built from source: see [CONTRIBUTING.md](CONTRIBUTING.md).
+Groundwork can also be built from source: see [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Development
 

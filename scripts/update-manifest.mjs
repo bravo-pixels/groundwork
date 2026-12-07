@@ -37,13 +37,13 @@ function entry(ending) {
   return { signature, url: `${REPO}/releases/download/${tag}/${name}` };
 }
 
-const mac = entry(".app.tar.gz");
 const manifest = {
   version: tag.slice(1),
   pub_date: new Date().toISOString(),
   platforms: {
-    "darwin-aarch64": mac,
-    "darwin-x86_64": mac,
+    // One build per chip (docs/going-public.md, "Mac downloads by chip").
+    "darwin-aarch64": entry("_Apple-silicon.app.tar.gz"),
+    "darwin-x86_64": entry("_Intel.app.tar.gz"),
     "windows-x86_64": entry("-setup.exe"),
     "linux-x86_64-appimage": entry(".AppImage"),
   },

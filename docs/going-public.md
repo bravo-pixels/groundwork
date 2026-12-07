@@ -113,7 +113,8 @@ Once public, the code can be copied and cached for good, so this can't really be
 
 - `ci.yml`: typecheck, lint and tests on Mac, Windows and Linux for every push.
 - `release.yml`: a version tag builds the installers and puts them in a **draft** release.
-  - Mac: signed, notarized DMG, for Apple and Intel chips.
+  - Mac: signed, notarized DMG, for Apple and Intel chips. *Universal in v1.3.1; one per chip from
+    v1.3.2 (see "Mac downloads by chip").*
   - Windows: one `.exe` installer (x64).
   - Linux: AppImage and `.deb`.
 - `scripts/check-build-paths.mjs` fails the build if a home folder is inside the app. GitHub's
@@ -149,6 +150,36 @@ How the release script changes, settled 2026-12-06:
 - Mac only, as before: it stops on other systems.
 - **One hand install.** v1.3.0 was built on the maintainer's Mac, so it has no updater. The first
   release built on GitHub is installed from its DMG by hand, once (`releasing.md`).
+
+### Mac downloads by chip (planned 2026-12-06)
+
+**Status:** decided 2026-12-06, all three as proposed. **Built** the same day (`release.yml`,
+`update-manifest.mjs`, README); first run with v1.3.2. Replaces the single universal DMG of v1.3.1 with one
+download per kind of Mac, so each is about half the size and holds only the program its Mac runs.
+
+What changes:
+- **`release.yml`:** two Mac jobs instead of one, both in the `mac-signing` environment, each
+  signed, notarized and checked as now: `--target aarch64-apple-darwin` (Apple silicon) and
+  `--target x86_64-apple-darwin` (Intel).
+- **File names.** Tauri calls the update file `Groundwork.app.tar.gz` for both, so the two would
+  collide in the release. Each job renames its own to `Groundwork_<version>_<chip>.app.tar.gz`
+  (and its `.sig`). The signature covers the file's contents, not its name, so renaming is safe.
+- **`update-manifest.mjs`:** `darwin-aarch64` points at the Apple silicon file and `darwin-x86_64`
+  at the Intel one. The draft step expects 8 files instead of 6.
+- **Updates from v1.3.1.** The universal copy reports itself by the chip it's running on, so on
+  an Apple silicon Mac it updates to the Apple silicon build, and on an Intel Mac to the Intel
+  one. A copy of the wrong kind run through Rosetta stays that kind; only a fresh download fixes it.
+- **Download help.** The README and the release notes say how to tell: Apple menu › *About This
+  Mac* shows *Chip: Apple M…* or *Processor: Intel…*. An Intel Mac can't open the Apple silicon
+  download at all; an Apple silicon Mac runs the Intel one slowly, through Rosetta.
+- **Licenses.** `licenses.mjs` already follows the target, so each build lists its own crates.
+- **Docs:** `releasing.md` (step 6), `updates.md`, the README's *Download* section, this file.
+
+| # | Question | Proposed | Alternative |
+|---|---|---|---|
+| 1 | Keep the universal DMG too? | **No**: two downloads only. A third that works everywhere invites the "which one?" question it was meant to avoid | Keep it as a third download, labelled "if you're not sure" |
+| 2 | Where the Intel build is made | **On the Apple silicon runner**, by cross-compiling, as the universal build already does. The Intel half of the universal build has worked this way since v1.3.1 | On GitHub's Intel runner (`macos-15-intel`), which could also run the tests on Intel; Intel runners are being retired |
+| 3 | What the DMGs are called | **`Groundwork_1.3.2_Apple-silicon.dmg` and `Groundwork_1.3.2_Intel.dmg`**: the words people see in *About This Mac* | Tauri's own `…_aarch64.dmg` and `…_x64.dmg` |
 
 ### 4. Add updates, before the first public release
 

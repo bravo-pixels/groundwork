@@ -58,8 +58,8 @@ A failure in steps 1–4 undoes the version bump and snapshot.
 
 Then, on GitHub:
 
-6. **The tag starts `release.yml`** (about 20 minutes). It builds the Mac DMG (signed and
-   notarized, `docs/signing.md`), the Windows installer and the Linux AppImage and `.deb`, and
+6. **The tag starts `release.yml`** (about 20 minutes). It builds two Mac DMGs, one for
+   Apple silicon and one for Intel (signed and notarized, `docs/signing.md`), the Windows installer and the Linux AppImage and `.deb`, and
    puts them, with `latest.json`, in a **draft** release.
 7. **Check the draft and publish it** as the latest release, not a pre-release
    (`docs/updates.md`). Publishing is what makes the update visible to installed apps.

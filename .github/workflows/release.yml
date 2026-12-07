@@ -16,12 +16,15 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - { name: mac, os: macos-latest, args: "--target universal-apple-darwin --bundles app,dmg", out: src-tauri/target/universal-apple-darwin/release }
+          # One Mac download per chip (docs/going-public.md, "Mac downloads by chip"). Both are
+          # built on the Apple silicon runner; the Intel one is cross-compiled.
+          - { name: mac-apple-silicon, mac: true, chip: Apple-silicon, os: macos-latest, target: aarch64-apple-darwin, args: "--target aarch64-apple-darwin --bundles app,dmg", out: src-tauri/target/aarch64-apple-darwin/release }
+          - { name: mac-intel, mac: true, chip: Intel, os: macos-latest, target: x86_64-apple-darwin, args: "--target x86_64-apple-darwin --bundles app,dmg", out: src-tauri/target/x86_64-apple-darwin/release }
           - { name: windows, os: windows-latest, args: "--bundles nsis", out: src-tauri/target/release }
           - { name: linux, os: ubuntu-22.04, args: "--bundles appimage,deb", out: src-tauri/target/release }
     runs-on: ${{ matrix.os }}
     # Only the Mac build may read the Apple secrets, kept in this environment.
-    environment: ${{ matrix.name == 'mac' && 'mac-signing' || '' }}
+    environment: ${{ matrix.mac && 'mac-signing' || '' }}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
@@ -45,13 +48,13 @@ jobs:
           sudo apt-get install -y libwebkit2gtk-4.1-dev librsvg2-dev libxdo-dev libssl-dev libayatana-appindicator3-dev build-essential patchelf file
       - run: rustup toolchain install stable --profile minimal
       - run: rustup default stable
-      - if: matrix.name == 'mac'
-        run: rustup target add aarch64-apple-darwin x86_64-apple-darwin
+      - if: matrix.mac
+        run: rustup target add ${{ matrix.target }}
       - run: npm ci
       - run: npm run lint
       - run: npm test
       - name: Build (Mac, signed and notarized)
-        if: matrix.name == 'mac'
+        if: matrix.mac
         run: npx tauri build ${{ matrix.args }} --config src-tauri/tauri.release.conf.json
         env:
           VITE_GROUNDWORK_UPDATES: "1"
@@ -63,7 +66,7 @@ jobs:
           APPLE_PASSWORD: ${{ secrets.APPLE_PASSWORD }}
           APPLE_TEAM_ID: ${{ secrets.APPLE_TEAM_ID }}
       - name: Notarize the DMG and check the signatures
-        if: matrix.name == 'mac'
+        if: matrix.mac
         run: |
           set -euo pipefail
           app="$OUT/bundle/macos/Groundwork.app"
@@ -78,8 +81,24 @@ jobs:
           APPLE_ID: ${{ secrets.APPLE_ID }}
           APPLE_PASSWORD: ${{ secrets.APPLE_PASSWORD }}
           APPLE_TEAM_ID: ${{ secrets.APPLE_TEAM_ID }}
+      # Tauri names both chips' update file Groundwork.app.tar.gz, which would collide in the
+      # release. The signature covers the contents, not the name, so renaming is safe.
+      - name: Name the Mac files for their chip
+        if: matrix.mac
+        shell: bash
+        run: |
+          set -euo pipefail
+          base="Groundwork_${GITHUB_REF_NAME#v}_${CHIP}"
+          dmg=$(ls "$OUT"/bundle/dmg/*.dmg)
+          mv "$dmg" "$OUT/bundle/dmg/$base.dmg"
+          mv "$OUT/bundle/macos/Groundwork.app.tar.gz" "$OUT/bundle/macos/$base.app.tar.gz"
+          mv "$OUT/bundle/macos/Groundwork.app.tar.gz.sig" "$OUT/bundle/macos/$base.app.tar.gz.sig"
+          ls "$OUT"/bundle/dmg "$OUT"/bundle/macos
+        env:
+          OUT: ${{ matrix.out }}
+          CHIP: ${{ matrix.chip }}
       - name: Build (Windows and Linux)
-        if: matrix.name != 'mac'
+        if: ${{ !matrix.mac }}
         run: npx tauri build ${{ matrix.args }} --config src-tauri/tauri.release.conf.json
         env:
           VITE_GROUNDWORK_UPDATES: "1"
@@ -117,9 +136,9 @@ jobs:
         run: |
           set -euo pipefail
           node scripts/update-manifest.mjs installers "$GITHUB_REF_NAME"
-          # Four installers, the Mac update and latest.json; the signatures are inside latest.json.
+          # Five installers (two Mac DMGs), the two Mac updates and latest.json; the signatures are inside latest.json.
           mapfile -t files < <(find installers -type f \( -name '*.dmg' -o -name '*.exe' -o -name '*.AppImage' -o -name '*.deb' -o -name '*.app.tar.gz' -o -name latest.json \))
-          test "${#files[@]}" -eq 6
+          test "${#files[@]}" -eq 8
           gh release create "$GITHUB_REF_NAME" "${files[@]}" --repo "$GITHUB_REPOSITORY" --verify-tag --draft --generate-notes --title "Groundwork $GITHUB_REF_NAME"
         env:
           GH_TOKEN: ${{ github.token }}

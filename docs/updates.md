@@ -18,6 +18,9 @@
 - `scripts/update-manifest.mjs` writes `latest.json`, with each file's address and signature. It
   becomes the live one when the draft release is published. Publish it as a normal release, not a
   pre-release, and mark it as the latest.
+- From v1.3.2 each Mac chip has its own update file (`going-public.md`, "Mac downloads by chip"). A
+  copy asks for the one matching the chip it's running on, so the universal v1.3.1 moves to the
+  right one by itself.
 - The app refuses a download whose signature doesn't match the public key built into it, or was
   signed for a different version (`requireSignedVersion`). This stops an old release being passed off
   as a new one.
