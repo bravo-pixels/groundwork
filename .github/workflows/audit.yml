@@ -1,0 +1,41 @@
+# Checks the shipped npm packages and Rust crates for known security advisories
+# (`npm run audit`; docs/releasing.md, "Checking dependencies").
+#
+# Its own workflow, not a step in Checks: advisories appear without any change here,
+# so it also runs every week, and a weekly run mustn't cancel a push's Checks.
+# On pushes and pull requests it runs only when the dependencies change.
+name: Audit
+
+on:
+  push:
+    branches: [main]
+    paths: [package-lock.json, src-tauri/Cargo.lock, .github/workflows/audit.yml]
+  pull_request:
+    paths: [package-lock.json, src-tauri/Cargo.lock, .github/workflows/audit.yml]
+  schedule:
+    - cron: "17 14 * * 1" # Mondays, 14:17 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: audit-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  audit:
+    if: github.repository == 'bravo-pixels/groundwork'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 24
+      - run: rustup toolchain install stable --profile minimal
+      # Built from source at a fixed version, rather than a third-party install action.
+      - run: cargo +stable install cargo-audit --version 0.23.0 --locked
+      # The same command as on the maintainer's Mac. No `npm ci` needed: npm audit reads the lockfile.
+      - run: npm run audit

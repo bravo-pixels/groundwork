@@ -79,6 +79,13 @@ Groundwork is the first. The sidebar shows the running version ("dev" in develop
 `npm run audit` checks the app's shipped npm packages (`npm audit --omit=dev`) and its Rust
 crates (`cargo audit`) for known security advisories. Run it before a minor release and when
 updating dependencies. `cargo audit` is a one-time install: `cargo install cargo-audit --locked`.
+
+On GitHub, `.github/workflows/audit.yml` runs the same command every Monday, and on any push or
+pull request that changes `package-lock.json` or `Cargo.lock` (added 2026-12-06). It fails on a
+known vulnerability. "Unmaintained" warnings don't fail it; on 2026-12-06 there were four, all
+crates that come in through Tauri (`chrono`, `zbus_names`, `zvariant`, `zvariant_derive`).
+GitHub emails a failed weekly run to the maintainer. An advisory with no fix yet can be ignored by
+its ID in `src-tauri/.cargo/audit.toml` (Rust) or by upgrading the npm package, with a note here.
 The full code audit is planned in `docs/audit.md`.
 
 ## Data safety

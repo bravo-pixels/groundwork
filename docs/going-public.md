@@ -132,7 +132,7 @@ Once public, the code can be copied and cached for good, so this can't really be
 Once the repo is public (moved 2026-12-06; see *Make the repo public*):
 - `release.yml`'s first run, from the first `npm run release`, ending in a draft release.
 - Publish it, install its DMG by hand once, and check the next release arrives as an update.
-- Phase 3 hand tests on Windows and Linux, and `npm run audit` in CI. These can also wait until
+- Phase 3 hand tests on Windows and Linux, and ~~`npm run audit` in CI~~ (done 2026-12-06). These can also wait until
   just before step 5.
 
 How the release script changes, settled 2026-12-06:
@@ -195,7 +195,7 @@ workflow then has to write `latest.json` itself. New signed apps may still get a
 - A check that `org.groundwork.desktop` is the right app id. It can't easily change after release,
   because it decides where the app remembers its plan folder.
 - A check that the name "Groundwork" isn't already used for similar software.
-- ~~Dependabot~~ (batch 2), and `npm run audit` in CI.
+- ~~Dependabot~~ (batch 2), and ~~`npm run audit` in CI~~ (`audit.yml`, 2026-12-06; `releasing.md`).
 - A test of one full update (old version to new) on each system before announcing.
 
 ## Notices and repository files (audit batch 2)
