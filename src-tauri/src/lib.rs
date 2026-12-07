@@ -12,6 +12,8 @@ pub fn run() {
         .plugin(tauri_plugin_dialog::init())
         .plugin(tauri_plugin_opener::init())
         .plugin(tauri_plugin_process::init())
+        // Saves the window's size and position on quit and restores them at launch.
+        .plugin(tauri_plugin_window_state::Builder::default().build())
         .setup(|app| {
             // Only GitHub's release builds carry the updater's settings
             // (tauri.release.conf.json); the plugin won't start without them.

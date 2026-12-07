@@ -24,7 +24,7 @@ Read `VISION.md` and `ROADMAP.md` if you have not already. They set the scope fo
 - **PDF rendering (PDF maps):** pdf.js (`pdfjs-dist`), loaded lazily — only when a PDF map is shown
 - **Printing / PDF:** a print view (`/print`) + the system print dialog, whose *Save as PDF* is the PDF export — no PDF library (`docs/printing.md`). New plan sections add their print component when built.
 
-The Rust side stays minimal. It handles: folder picker, file I/O, zipping and unzipping backups (`docs/backup.md`; plans can pass 4 GB), and auto-update (later). Reminders are in-app, not system notifications (`docs/reminders.md`). Do not push logic into Rust that could live in TypeScript.
+The Rust side stays minimal. It handles: folder picker, file I/O, zipping and unzipping backups (`docs/backup.md`; plans can pass 4 GB), remembering the window's size and position (the window-state plugin), and auto-update (`docs/updates.md`). Reminders are in-app, not system notifications (`docs/reminders.md`). Do not push logic into Rust that could live in TypeScript.
 
 ## Repository layout
 
