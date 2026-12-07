@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "d3e95f2a-7b4c-4f9d-8a26-8f9a0b1c2d09",
+  "file": "2026-06-02 Pump house d3e9.jpg",
+  "takenOn": {
+    "year": 2026,
+    "month": 6,
+    "day": 2
+  },
+  "caption": "Metal roof on, gutter moved to the uphill side.",
+  "places": [
+    "action:action-pump-roof",
+    "zone:zone-home",
+    "point:action-action-pump-roof"
+  ],
+  "addedAt": "2026-10-01T17:06:00.000Z"
+}

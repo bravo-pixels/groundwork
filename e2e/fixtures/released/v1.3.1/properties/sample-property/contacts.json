@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "contacts": [
+    {
+      "id": "contact-anna",
+      "name": "Anna Example",
+      "organization": "Example Forestry LLC",
+      "role": "Consulting forester",
+      "kind": "professional",
+      "phone": "541-555-0142",
+      "email": "anna@example.com",
+      "address": "",
+      "website": "example.com",
+      "notes": "Marked the oaks to keep in 2026. Books up by January.",
+      "createdAt": "2026-10-01T17:20:00.000Z",
+      "updatedAt": "2026-10-01T17:20:00.000Z"
+    },
+    {
+      "id": "contact-dale",
+      "name": "Dale Example",
+      "organization": "Jackson SWCD",
+      "role": "District conservationist",
+      "kind": "agency",
+      "phone": "541-555-0100",
+      "email": "dale@example.org",
+      "address": "1 Example Way, Central Point, OR 97502",
+      "website": "",
+      "notes": "Cost-share for the creek fence; best reached mornings.",
+      "createdAt": "2026-10-01T17:20:00.000Z",
+      "updatedAt": "2026-10-01T17:20:00.000Z"
+    },
+    {
+      "id": "contact-lab",
+      "name": "Example Water Lab",
+      "organization": "Example Water Lab",
+      "role": "Well water testing",
+      "kind": "professional",
+      "phone": "541-555-0177",
+      "email": "results@example.net",
+      "address": "",
+      "website": "",
+      "notes": "Bacteria samples must arrive within 24 hours.",
+      "createdAt": "2026-10-01T17:20:00.000Z",
+      "updatedAt": "2026-10-01T17:20:00.000Z"
+    },
+    {
+      "id": "contact-pat",
+      "name": "Pat Example",
+      "organization": "OSU Extension, Jackson County",
+      "role": "Land Steward coordinator",
+      "kind": "agency",
+      "phone": "541-555-0123",
+      "email": "pat@example.edu",
+      "address": "",
+      "website": "",
+      "notes": "",
+      "createdAt": "2026-10-01T17:20:00.000Z",
+      "updatedAt": "2026-10-01T17:20:00.000Z"
+    },
+    {
+      "id": "contact-zoe",
+      "name": "Zoë Example",
+      "organization": "",
+      "role": "Neighbor to the east",
+      "kind": "neighbor",
+      "phone": "541-555-0190",
+      "email": "",
+      "address": "",
+      "website": "",
+      "notes": "Lends her brush chipper; shares the east fence line.",
+      "createdAt": "2026-10-01T17:20:00.000Z",
+      "updatedAt": "2026-10-01T17:20:00.000Z"
+    }
+  ],
+  "updatedAt": "2026-10-01T17:20:00.000Z"
+}
