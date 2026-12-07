@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "points": [
+    {
+      "id": "point-north-gate",
+      "name": "North gate",
+      "marker": "Capped rebar 3 ft left of the north gatepost; the big valley oak in the frame.",
+      "facing": "North-west, up the bench pasture toward the big oak.",
+      "zoneIds": [
+        "zone-pasture",
+        "zone-oak"
+      ],
+      "notes": "The 1952 print was taken from about here — the oak is the same tree.",
+      "compare": null,
+      "retakeEach": [
+        "fall"
+      ]
+    },
+    {
+      "id": "point-creek",
+      "name": "Creek crossing",
+      "marker": "Rebar stake on the east bank, beside the culvert.",
+      "facing": "Upstream, south-west.",
+      "zoneIds": [
+        "zone-creek"
+      ],
+      "notes": "Retake each spring, before the creek drops.",
+      "compare": null
+    },
+    {
+      "id": "action-action-pump-roof",
+      "name": "Pump house",
+      "marker": "The well cap",
+      "facing": "Toward the pump house door",
+      "zoneIds": [
+        "zone-home"
+      ],
+      "notes": "",
+      "compare": {
+        "from": "b7d24c1e-6a3f-4e8b-9c15-7e8f9a0b1c08",
+        "to": "d3e95f2a-7b4c-4f9d-8a26-8f9a0b1c2d09"
+      },
+      "retakeEach": [],
+      "reminderDone": null
+    }
+  ],
+  "updatedAt": "2026-10-03T17:00:00.000Z"
+}
