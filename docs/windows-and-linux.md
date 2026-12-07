@@ -28,7 +28,8 @@ Mac-only today:
 - The title bar (`titleBarStyle: "Overlay"`, `TitleBar.tsx`).
 - The app menu (`appMenu.ts`).
 - Wording: "Show in Finder", "open in Finder", ⌘ hints.
-- `scripts/release.mjs` (`security`, `/Applications`, `~/Library`, notarization).
+- `scripts/release.mjs` (`/Applications`, `~/Library`). Since 2026-12-06 it no longer builds;
+  it's the maintainer's tool for the checks, version, backups and tag (`releasing.md`).
 - `docs/printing.md` assumes macOS's *Save as PDF*.
 
 ## Before any of this: going public
@@ -67,7 +68,8 @@ No Windows or Linux computer is needed to build. A GitHub Actions workflow with 
 runs on `windows-latest` and `ubuntu-22.04` when a `v*` tag is pushed, and attaches the installers
 to a **draft** GitHub Release for the maintainer to check and publish.
 
-- `npm run release` stays as it is for the maintainer's own install. It already tags and pushes, so
+- `npm run release` stays as it is for the maintainer's own install. *(Changed 2026-12-06: it
+  no longer builds or installs; the installed app updates from GitHub — `releasing.md`.)* It already tags and pushes, so
   the workflow picks up from there, and the release script's checks still come first.
 - Ubuntu 22.04 rather than the latest, so the Linux builds run on older distributions. It needs
   `libwebkit2gtk-4.1-dev`, `librsvg2-dev`, `patchelf` and the rest of Tauri's Linux prerequisites.

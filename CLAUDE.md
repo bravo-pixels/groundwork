@@ -178,7 +178,7 @@ Prerequisites: Node 22.12+ (CI uses 24), Rust (stable), platform build tools per
 npm install
 npm run app:dev          # develop the desktop app (its own app id and plan folder — never the real one)
 npm run dev              # develop in a browser at http://localhost:1420 (add ?sample for the sample plan)
-npm run release          # build, back up the real plan folder, install to /Applications, tag (docs/releasing.md)
+npm run release          # checks, version, back up the real plan folder, tag and push; GitHub builds (docs/releasing.md)
 npm run test             # unit tests
 npm run test:e2e         # smoke tests
 npm run lint             # eslint

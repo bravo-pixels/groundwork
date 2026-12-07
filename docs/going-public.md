@@ -56,6 +56,17 @@ How, settled 2026-12-06:
   in the 2273 tracked files, and no metadata in the 500 images and PDFs, apart from one icon
   naming Adobe ImageReady.
 
+**Done 2026-12-06,** except the last three items, which are the maintainer's, in GitHub's
+settings:
+- First commit ad2d883 ("Groundwork 1.3.0"), pushed to `bravo-pixels/groundwork`, still private.
+  `main` is the default branch, `secrets-check` is deleted, and CI ran for the first time.
+- `origin` in this folder is now `bravo-pixels/groundwork`.
+- Still to do: two-step login for the organization; secret scanning and private security reports;
+  branch protection. On GitHub's free plan, a private repo can't have branch protection or secret
+  scanning, so those two come once it's public.
+- ~~Until step 3 changes it, don't run `npm run release`.~~ Changed 2026-12-06 (step 3): it no
+  longer builds, so its tag is the only build. The first one is also `release.yml`'s first run.
+
 ### 3. Build on all three systems
 
 - `ci.yml`: typecheck, lint and tests on Mac, Windows and Linux for every push.
@@ -70,6 +81,22 @@ How, settled 2026-12-06:
 - At the switch to the new repo, `scripts/release.mjs` stops building and installing. It keeps the
   checks, version bump and tag, backs up the plans, and saves a copy of the installed app for
   rolling back. The maintainer's app then updates like everyone else's. Until then it works as before.
+- First CI run on the new repo (47695895083, ad2d883): passed on all three systems, 2026-12-06.
+
+How the release script changes, settled 2026-12-06:
+- **Kept:** the repository checks (on `main`, clean, in step with `origin`); typecheck, lint, unit
+  and smoke tests, clippy and `cargo test`; the version bump and sample-plan snapshot; the plan
+  backups (same names, newest 20 releases).
+- **Removed:** the keychain and certificate check, `tauri build`, the signature checks, quitting
+  Groundwork and installing it. Signing now happens only in `release.yml`.
+- **Changed:** the installed app is *copied*, not moved, to `Groundwork <version>.app` in the
+  backups folder (only the latest kept). It stays installed and running.
+- **Then:** commit, tag, push, as before. The push is what starts `release.yml`, so a failed push
+  is now an error that says how to push by hand. The script ends with the Actions link and what's
+  left: check the draft release, publish it, and update from Settings › Updates.
+- Mac only, as before: it stops on other systems.
+- **One hand install.** v1.3.0 was built on the maintainer's Mac, so it has no updater. The first
+  release built on GitHub is installed from its DMG by hand, once (`releasing.md`).
 - Apple secrets the Mac build needs, in a GitHub environment named `mac-signing` limited to `v*`
   tags: `APPLE_CERTIFICATE` (the exported .p12, as base64), `APPLE_CERTIFICATE_PASSWORD`,
   `APPLE_ID`, `APPLE_PASSWORD` (app-specific) and `APPLE_TEAM_ID`.

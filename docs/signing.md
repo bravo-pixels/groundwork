@@ -12,6 +12,12 @@ USB stick). Signing is what makes a second computer or tester possible.
 
 ## Decided
 
+> **Changed 2026-12-06:** the Mac app is now signed and notarized only on GitHub, by
+> `.github/workflows/release.yml`, with the certificate and password as secrets in the
+> `mac-signing` environment (`going-public.md`, step 3). `npm run release` no longer builds or
+> signs, and the keychain item below is no longer used by it. This section and the next are
+> kept as the record of how it worked before.
+
 - **Signed and notarized by `npm run release`**, not by hand. Tauri does both during
   `tauri build` when it finds the right environment variables; the release script supplies
   them. No change to `tauri.conf.json`.
