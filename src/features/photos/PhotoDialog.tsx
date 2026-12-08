@@ -19,12 +19,14 @@ interface PhotoDialogProps {
   openId: string | null;
   onOpenId: (id: string | null) => void;
   context: PlaceContext;
+  /** Only look: no *Edit* or *Delete* (an action's before and after, changed on the point's own page). */
+  readOnly?: boolean;
 }
 
 type Mode = "view" | "edit" | "delete";
 
 /** One photo, larger: its date, caption and places, with editing and deleting. */
-export function PhotoDialog({ adapter, propertyId, photos, openId, onOpenId, context }: PhotoDialogProps) {
+export function PhotoDialog({ adapter, propertyId, photos, openId, onOpenId, context, readOnly }: PhotoDialogProps) {
   const [mode, setMode] = useState<Mode>("view");
   const index = photos.findIndex((photo) => photo.id === openId);
   const photo = index === -1 ? null : photos[index]!;
@@ -84,8 +86,8 @@ export function PhotoDialog({ adapter, propertyId, photos, openId, onOpenId, con
               context={context}
               position={{ index, count: photos.length }}
               onStep={step}
-              onEdit={() => setMode("edit")}
-              onDelete={() => setMode("delete")}
+              onEdit={readOnly ? undefined : () => setMode("edit")}
+              onDelete={readOnly ? undefined : () => setMode("delete")}
               onLeave={() => onOpenId(null)}
             />
           )}
@@ -106,8 +108,9 @@ interface ViewPhotoProps {
   context: PlaceContext;
   position: { index: number; count: number };
   onStep: (by: number) => void;
-  onEdit: () => void;
-  onDelete: () => void;
+  /** Left out when the dialog is read-only. */
+  onEdit?: () => void;
+  onDelete?: () => void;
   onLeave: () => void;
 }
 
@@ -157,12 +160,16 @@ function ViewPhoto({ adapter, propertyId, photo, context, position, onStep, onEd
       )}
       <p className="text-xs text-muted-foreground">File: {photo.file}</p>
       <div className="flex flex-wrap items-center gap-2">
-        <Button type="button" onClick={onEdit}>
-          Edit photo details
-        </Button>
-        <Button type="button" variant="ghost" onClick={onDelete}>
-          Delete photo
-        </Button>
+        {onEdit && (
+          <Button type="button" onClick={onEdit}>
+            Edit photo details
+          </Button>
+        )}
+        {onDelete && (
+          <Button type="button" variant="ghost" onClick={onDelete}>
+            Delete photo
+          </Button>
+        )}
         <span className="flex-1" />
         {position.count > 1 && (
           <>

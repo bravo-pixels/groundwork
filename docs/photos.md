@@ -86,7 +86,9 @@ The table can grow. Any section that wants photos adds the component and a new k
 
 Clicking a photo opens it larger in a dialog, with its date, caption, where it belongs (each a
 link), and *Edit* (date, caption, places). The arrow keys step through the photos of whatever
-list it was opened from.
+list it was opened from. An action's before and after open the same way, to look only (no *Edit* or
+*Delete*; they're changed on the point's page), and step through every before and after the
+action shows.
 
 ### Overview and sidebar
 

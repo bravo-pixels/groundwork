@@ -3,6 +3,7 @@ import { Link } from "react-router";
 import { PlanDateInput } from "@/components/PlanDateInput";
 import { Button } from "@/components/ui/button";
 import { Textarea } from "@/components/ui/textarea";
+import { PhotoDialog } from "@/features/photos/PhotoDialog";
 import { PhotoImage } from "@/features/photos/PhotoImage";
 import { comparePair, newPointPath, photoAlt, photoDateLabel, photosAtPoint, pointSummary } from "@/features/photos/photoList";
 import { SectionPhotos } from "@/features/photos/SectionPhotos";
@@ -40,9 +41,15 @@ export function ActionMonitoring({ adapter, actionId, monitoring, onChange, zone
   const propertyId = usePlanStore((state) => state.propertyId);
   const library = usePlanStore((state) => state.photos);
   const photoPoints = usePlanStore((state) => state.photoPoints);
+  const zones = usePlanStore((state) => state.zones);
+  const chosen = usePlanStore((state) => state.property?.assessments);
+  const actions = usePlanStore((state) => state.actions);
+  const notes = usePlanStore((state) => state.notes);
   const [pointToAdd, setPointToAdd] = useState("");
+  const [openId, setOpenId] = useState<string | null>(null);
 
-  if (!propertyId || !library || !photoPoints) return null;
+  if (!propertyId || !library || !photoPoints || !zones || !chosen || !actions || !notes) return null;
+  const context = { points: photoPoints.points, zones: zones.zones, assessments: chosen, actions: actions.actions, notes: notes.notes };
 
   const set = (changes: Partial<Monitoring>) => onChange({ ...monitoring, ...changes });
   const setVisit = (id: string, changes: Partial<MonitoringVisit>) =>
@@ -50,22 +57,37 @@ export function ActionMonitoring({ adapter, actionId, monitoring, onChange, zone
 
   const watched = monitoring.pointIds.flatMap((id) => photoPoints.points.filter((point) => point.id === id));
   const unwatched = photoPoints.points.filter((point) => !monitoring.pointIds.includes(point.id));
+  const pairs = watched.map((point) => {
+    const atPoint = photosAtPoint(library.photos, point.id);
+    return { point, atPoint, shown: comparePair(point, atPoint) };
+  });
+  // What the larger view steps through: every before and after shown, in order, each once.
+  const shownPhotos = pairs
+    .flatMap(({ shown }) => [shown.from, shown.to])
+    .filter((photo, i, all): photo is Photo => photo !== null && all.findIndex((other) => other?.id === photo.id) === i);
 
-  const frame = (photo: Photo | null, label: string, missing: string) => (
+  const frame = (photo: Photo | null, label: string, missing: string, pointName?: string) => (
     <figure className="flex flex-col gap-2">
       <figcaption className="text-sm font-medium text-foreground">
         {label}
         {photo && <span className="font-normal text-muted-foreground tabular-nums"> · {photoDateLabel(photo)}</span>}
       </figcaption>
       {photo ? (
-        <PhotoImage
-          adapter={adapter}
-          propertyId={propertyId}
-          file={photo.file}
-          alt={photoAlt(photo)}
-          eager
-          className="h-64 w-full rounded-md border border-border bg-muted object-contain"
-        />
+        <button
+          type="button"
+          onClick={() => setOpenId(photo.id)}
+          aria-label={`Open the ${label.toLowerCase()} photo${pointName ? ` from ${pointName}` : ""} larger`}
+          className="w-full cursor-zoom-in rounded-md outline-none focus-visible:ring-[3px] focus-visible:ring-ring/50"
+        >
+          <PhotoImage
+            adapter={adapter}
+            propertyId={propertyId}
+            file={photo.file}
+            alt={photoAlt(photo)}
+            eager
+            className="h-64 w-full rounded-md border border-border bg-muted object-contain"
+          />
+        </button>
       ) : (
         <div className="flex h-64 items-center justify-center rounded-md border border-dashed border-border p-4 text-center text-sm text-muted-foreground">
           {missing}
@@ -106,36 +128,41 @@ export function ActionMonitoring({ adapter, actionId, monitoring, onChange, zone
           </div>
         ) : (
           <ul className="flex flex-col gap-6">
-            {watched.map((point) => {
-              const atPoint = photosAtPoint(library.photos, point.id);
-              const shown = comparePair(point, atPoint);
-              return (
-                <li key={point.id} className="flex flex-col gap-3">
-                  <div className="flex flex-wrap items-baseline gap-x-3 gap-y-1">
-                    <Link to={`/photos/${point.id}`} className="font-medium underline underline-offset-2">
-                      {point.name}
-                    </Link>
-                    <span className="text-sm text-muted-foreground tabular-nums">{pointSummary(atPoint)}</span>
-                    <Button
-                      type="button"
-                      variant="ghost"
-                      size="sm"
-                      className="ml-auto"
-                      aria-label={`Stop watching from ${point.name}`}
-                      onClick={() => set({ pointIds: monitoring.pointIds.filter((id) => id !== point.id) })}
-                    >
-                      Remove
-                    </Button>
-                  </div>
-                  <div className="grid gap-6 sm:grid-cols-2">
-                    {frame(shown.from, "Before", "Add the before photo on the point's page.")}
-                    {frame(shown.to, "After", "Add the after photo on the point's page, when the work is done.")}
-                  </div>
-                </li>
-              );
-            })}
+            {pairs.map(({ point, atPoint, shown }) => (
+              <li key={point.id} className="flex flex-col gap-3">
+                <div className="flex flex-wrap items-baseline gap-x-3 gap-y-1">
+                  <Link to={`/photos/${point.id}`} className="font-medium underline underline-offset-2">
+                    {point.name}
+                  </Link>
+                  <span className="text-sm text-muted-foreground tabular-nums">{pointSummary(atPoint)}</span>
+                  <Button
+                    type="button"
+                    variant="ghost"
+                    size="sm"
+                    className="ml-auto"
+                    aria-label={`Stop watching from ${point.name}`}
+                    onClick={() => set({ pointIds: monitoring.pointIds.filter((id) => id !== point.id) })}
+                  >
+                    Remove
+                  </Button>
+                </div>
+                <div className="grid gap-6 sm:grid-cols-2">
+                  {frame(shown.from, "Before", "Add the before photo on the point's page.", point.name)}
+                  {frame(shown.to, "After", "Add the after photo on the point's page, when the work is done.", point.name)}
+                </div>
+              </li>
+            ))}
           </ul>
         )}
+        <PhotoDialog
+          adapter={adapter}
+          propertyId={propertyId}
+          photos={shownPhotos}
+          openId={openId}
+          onOpenId={setOpenId}
+          context={context}
+          readOnly
+        />
         <div className="flex flex-wrap items-center gap-x-4 gap-y-2">
           {unwatched.length > 0 && (
             <div className="flex flex-wrap items-center gap-2">
