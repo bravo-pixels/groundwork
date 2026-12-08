@@ -4,8 +4,6 @@ A desktop application for creating and maintaining a Land Steward Property Manag
 
 Groundwork is the digital counterpart to the paper-based planning process taught by the [Oregon State University Extension Service Land Steward Program](https://extension.oregonstate.edu/). It is offered as an alternative for landowners who prefer to work digitally, and as a gift back to the community that developed the Land Steward materials.
 
-> **Status:** the whole plan works, and has been in real use on macOS since well before version 1.0. Windows and Linux builds are new: they're built and tested automatically, but not yet tried by hand. Reports from those systems are very welcome. What's next is in [ROADMAP.md](ROADMAP.md).
-
 ## What it does
 
 Groundwork walks a landowner through the same planning process as the paper plan:

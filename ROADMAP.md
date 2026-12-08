@@ -200,14 +200,14 @@ beta. Design: `docs/releasing.md`.
 
 Plan and decisions: `docs/going-public.md` (the order) and `docs/windows-and-linux.md` (the details).
 
-- [ ] Permission to publish the program materials, in writing, before the repo goes public
-- [ ] Public repo
-- [ ] Windows and Linux builds in GitHub Actions
-- [ ] Title bar, menu and wording for Windows and Linux
-- [ ] Help: one Help page inside the app, with short topics on the ideas no single page explains
+- [x] Permission to publish the program materials, in writing, before the repo goes public
+- [x] Public repo
+- [x] Windows and Linux builds in GitHub Actions
+- [x] Title bar, menu and wording for Windows and Linux
+- [x] Help: one Help page inside the app, with short topics on the ideas no single page explains
       (how the sections connect, where the plan is saved, backups, printing). Design: `docs/help.md`
-- [ ] Tested by hand on Windows and Linux, printing first
-- [ ] Auto-updater, in the first public release
+- [x] Tested by hand on Windows and Linux, printing first
+- [x] Auto-updater, in the first public release
 - [ ] First public release
 - [ ] Signed Windows builds
 
