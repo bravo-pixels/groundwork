@@ -1,6 +1,6 @@
 [package]
 name = "groundwork"
-version = "1.4.0"
+version = "1.4.1"
 description = "A Land Steward Property Management Plan, for your desktop."
 authors = ["BravoPixels <support@bravopixels.com>"]
 homepage = "https://github.com/bravo-pixels/groundwork"

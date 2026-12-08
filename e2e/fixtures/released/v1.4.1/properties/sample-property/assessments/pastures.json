@@ -1,0 +1,317 @@
+{
+  "schemaVersion": 1,
+  "guideline": "pastures",
+  "assessedOn": {
+    "year": 2026,
+    "season": "summer"
+  },
+  "answers": {
+    "purpose-livestock": {
+      "value": "yes",
+      "note": ""
+    },
+    "purpose-hay": {
+      "value": "no",
+      "note": ""
+    },
+    "purpose-horse-boarding": {
+      "value": "no",
+      "note": ""
+    },
+    "purpose-wildlife": {
+      "value": "not-sure",
+      "note": ""
+    },
+    "forage-unhealthy": {
+      "value": "no",
+      "note": ""
+    },
+    "bare-ground": {
+      "value": "no",
+      "note": ""
+    },
+    "irrigation-leaks": {
+      "value": "no",
+      "note": ""
+    },
+    "perimeter-fencing-poor": {
+      "value": "no",
+      "note": ""
+    },
+    "water-tanks-poor": {
+      "value": "no",
+      "note": ""
+    },
+    "shade-structure-poor": {
+      "value": "no",
+      "note": ""
+    },
+    "mineral-supplements-poor": {
+      "value": "no",
+      "note": ""
+    },
+    "irrigation-runoff-stream": {
+      "value": "no",
+      "note": ""
+    },
+    "stream-crossing-eroded": {
+      "value": "no",
+      "note": ""
+    },
+    "handling-near-stream": {
+      "value": "no",
+      "note": ""
+    },
+    "manure-runoff-stream": {
+      "value": "no",
+      "note": ""
+    },
+    "undesirable-riparian-plants": {
+      "value": "no",
+      "note": ""
+    },
+    "forage-grazed-low": {
+      "value": "yes",
+      "note": "The north paddock gets grazed to the ground by August."
+    },
+    "significant-weeds": {
+      "value": "yes",
+      "note": "Medusahead in the dry corner; some star thistle."
+    },
+    "irrigation-uneven": {
+      "value": "yes",
+      "note": "Flood irrigation leaves the high side dry."
+    },
+    "cross-fencing-poor": {
+      "value": "yes",
+      "note": "One cross fence is old barbed wire on rotten posts."
+    },
+    "congregation-erosion": {
+      "value": "not-sure",
+      "note": ""
+    },
+    "riparian-buffers-absent": {
+      "value": "yes",
+      "note": ""
+    },
+    "livestock-stream-access": {
+      "value": "yes",
+      "note": "Two crossings."
+    },
+    "stream-erosion": {
+      "value": "yes",
+      "note": ""
+    },
+    "know-soil-types": {
+      "value": "ongoing",
+      "note": ""
+    },
+    "minimize-equipment-traffic": {
+      "value": "ongoing",
+      "note": ""
+    },
+    "document-grazing": {
+      "value": "ongoing",
+      "note": ""
+    },
+    "identify-weeds": {
+      "value": "ongoing",
+      "note": ""
+    },
+    "maintain-perimeter-fencing": {
+      "value": "ongoing",
+      "note": ""
+    },
+    "match-water-tanks": {
+      "value": "ongoing",
+      "note": ""
+    },
+    "separate-supplements": {
+      "value": "ongoing",
+      "note": ""
+    },
+    "soil-test-three-years": {
+      "value": "need-to-do",
+      "note": ""
+    },
+    "grazing-plan": {
+      "value": "need-to-do",
+      "note": ""
+    },
+    "measure-forage-height": {
+      "value": "need-to-do",
+      "note": ""
+    },
+    "repair-pipes-ditches": {
+      "value": "need-to-do",
+      "note": ""
+    },
+    "maintain-cross-fencing": {
+      "value": "need-to-do",
+      "note": ""
+    },
+    "stream-buffers": {
+      "value": "need-to-do",
+      "note": ""
+    },
+    "manage-riparian-grazing": {
+      "value": "need-to-do",
+      "note": ""
+    },
+    "hardened-crossings": {
+      "value": "need-to-do",
+      "note": ""
+    },
+    "fertilize-to-need": {
+      "value": "consider",
+      "note": ""
+    },
+    "cover-bare-ground": {
+      "value": "consider",
+      "note": ""
+    },
+    "no-till-seeding": {
+      "value": "consider",
+      "note": ""
+    },
+    "seed-desired-forage": {
+      "value": "consider",
+      "note": ""
+    },
+    "ipm-practices": {
+      "value": "consider",
+      "note": ""
+    },
+    "monitor-irrigation": {
+      "value": "consider",
+      "note": ""
+    },
+    "convert-to-pressurized": {
+      "value": "consider",
+      "note": ""
+    },
+    "replant-stream-banks": {
+      "value": "consider",
+      "note": ""
+    },
+    "wildlife-shelterbelts": {
+      "value": "consider",
+      "note": ""
+    },
+    "read-awqm-plan": {
+      "value": "consider",
+      "note": ""
+    },
+    "measure-dry-matter": {
+      "value": "na",
+      "note": ""
+    },
+    "inspect-forage-pests": {
+      "value": "na",
+      "note": ""
+    },
+    "prevent-irrigation-extremes": {
+      "value": "na",
+      "note": ""
+    },
+    "flood-irrigation-control": {
+      "value": "completed",
+      "note": "New headgate on the ditch, 2024."
+    },
+    "match-sprinkler-rates": {
+      "value": "na",
+      "note": ""
+    },
+    "match-irrigation-to-forage": {
+      "value": "na",
+      "note": ""
+    },
+    "shade-structures": {
+      "value": "na",
+      "note": ""
+    },
+    "hardened-congregation-areas": {
+      "value": "na",
+      "note": ""
+    },
+    "keep-return-flows-out": {
+      "value": "na",
+      "note": ""
+    },
+    "handling-facilities-away": {
+      "value": "na",
+      "note": ""
+    },
+    "control-manure-runoff": {
+      "value": "na",
+      "note": ""
+    },
+    "know-agricultural-regulations": {
+      "value": "na",
+      "note": ""
+    }
+  },
+  "records": {},
+  "responses": {},
+  "review": {
+    "healthy": [
+      {
+        "id": "p-h1",
+        "text": "Perimeter fence and water tanks are in good shape"
+      }
+    ],
+    "concerns": [
+      {
+        "id": "p-c1",
+        "text": "Uneven flood irrigation leaves the high side dry",
+        "from": "irrigation-uneven"
+      },
+      {
+        "id": "p-c2",
+        "text": "Cattle have open access to the creek",
+        "from": "livestock-stream-access"
+      },
+      {
+        "id": "p-c3",
+        "text": "North paddock overgrazed by late summer",
+        "from": "forage-grazed-low"
+      }
+    ],
+    "overallCondition": "fair",
+    "investigate": [
+      {
+        "id": "p-i1",
+        "text": "Is the gateway by the barn eroding, or just muddy in winter?",
+        "from": "congregation-erosion"
+      }
+    ]
+  },
+  "summary": {
+    "goals": [
+      {
+        "id": "p-g1",
+        "text": "Rotate six head through three paddocks so no paddock goes below 4 inches"
+      }
+    ],
+    "findings": "<p>The pasture carries six cows but unevenly: irrigation misses the high side, the north paddock is overgrazed, and the cattle use the creek. Fencing and water are otherwise sound.</p>",
+    "followUps": [
+      {
+        "id": "p-f1",
+        "text": "Write a simple grazing plan for the three paddocks",
+        "from": "grazing-plan"
+      },
+      {
+        "id": "p-f2",
+        "text": "Replace the old barbed-wire cross fence",
+        "from": "maintain-cross-fencing"
+      },
+      {
+        "id": "p-f3",
+        "text": "Soil test the pasture this fall",
+        "from": "soil-test-three-years"
+      }
+    ],
+    "extra": {}
+  },
+  "updatedAt": "2026-10-01T17:00:00.000Z"
+}
