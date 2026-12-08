@@ -10,6 +10,7 @@ import { SectionPhotos } from "@/features/photos/SectionPhotos";
 import { SeasonChoice } from "@/features/reminders/SeasonChoice";
 import type { ActionMonitoring as Monitoring, MonitoringVisit } from "@/lib/schema/actions";
 import { place, type Photo } from "@/lib/schema/photo";
+import type { PhotoPoint } from "@/lib/schema/photoPoints";
 import { formatPlanDate, type PlanDate } from "@/lib/schema/planDate";
 import type { StorageAdapter } from "@/lib/storage/StorageAdapter";
 import { usePlanStore } from "@/stores/plan";
@@ -46,7 +47,8 @@ export function ActionMonitoring({ adapter, actionId, monitoring, onChange, zone
   const actions = usePlanStore((state) => state.actions);
   const notes = usePlanStore((state) => state.notes);
   const [pointToAdd, setPointToAdd] = useState("");
-  const [openId, setOpenId] = useState<string | null>(null);
+  // The photo open larger, and the point it was opened from: the larger view steps through that point's photos.
+  const [open, setOpen] = useState<{ pointId: string; photoId: string } | null>(null);
 
   if (!propertyId || !library || !photoPoints || !zones || !chosen || !actions || !notes) return null;
   const context = { points: photoPoints.points, zones: zones.zones, assessments: chosen, actions: actions.actions, notes: notes.notes };
@@ -61,22 +63,19 @@ export function ActionMonitoring({ adapter, actionId, monitoring, onChange, zone
     const atPoint = photosAtPoint(library.photos, point.id);
     return { point, atPoint, shown: comparePair(point, atPoint) };
   });
-  // What the larger view steps through: every before and after shown, in order, each once.
-  const shownPhotos = pairs
-    .flatMap(({ shown }) => [shown.from, shown.to])
-    .filter((photo, i, all): photo is Photo => photo !== null && all.findIndex((other) => other?.id === photo.id) === i);
+  const openPhotos = open ? (pairs.find(({ point }) => point.id === open.pointId)?.atPoint ?? []) : [];
 
-  const frame = (photo: Photo | null, label: string, missing: string, pointName?: string) => (
+  const frame = (photo: Photo | null, label: string, missing: string, point?: PhotoPoint) => (
     <figure className="flex flex-col gap-2">
       <figcaption className="text-sm font-medium text-foreground">
         {label}
         {photo && <span className="font-normal text-muted-foreground tabular-nums"> · {photoDateLabel(photo)}</span>}
       </figcaption>
-      {photo ? (
+      {photo && point ? (
         <button
           type="button"
-          onClick={() => setOpenId(photo.id)}
-          aria-label={`Open the ${label.toLowerCase()} photo${pointName ? ` from ${pointName}` : ""} larger`}
+          onClick={() => setOpen({ pointId: point.id, photoId: photo.id })}
+          aria-label={`Open the ${label.toLowerCase()} photo from ${point.name} larger`}
           className="w-full cursor-zoom-in rounded-md outline-none focus-visible:ring-[3px] focus-visible:ring-ring/50"
         >
           <PhotoImage
@@ -147,8 +146,8 @@ export function ActionMonitoring({ adapter, actionId, monitoring, onChange, zone
                   </Button>
                 </div>
                 <div className="grid gap-6 sm:grid-cols-2">
-                  {frame(shown.from, "Before", "Add the before photo on the point's page.", point.name)}
-                  {frame(shown.to, "After", "Add the after photo on the point's page, when the work is done.", point.name)}
+                  {frame(shown.from, "Before", "Add the before photo on the point's page.", point)}
+                  {frame(shown.to, "After", "Add the after photo on the point's page, when the work is done.", point)}
                 </div>
               </li>
             ))}
@@ -157,9 +156,9 @@ export function ActionMonitoring({ adapter, actionId, monitoring, onChange, zone
         <PhotoDialog
           adapter={adapter}
           propertyId={propertyId}
-          photos={shownPhotos}
-          openId={openId}
-          onOpenId={setOpenId}
+          photos={openPhotos}
+          openId={open?.photoId ?? null}
+          onOpenId={(photoId) => setOpen(open && photoId ? { ...open, photoId } : null)}
           context={context}
           readOnly
         />

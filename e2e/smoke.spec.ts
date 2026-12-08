@@ -693,7 +693,7 @@ test("an action is monitored with a before and after pair, a photo point and a l
   await expect(monitoring.getByRole("link", { name: "Pump house" }).first()).toBeVisible();
   await expect(monitoring.getByRole("group", { name: /Before or after/ })).toHaveCount(0);
 
-  // The before opens larger, to look only, and steps on to the after.
+  // The before opens larger, to look only, and steps through the point's photos to the after.
   await monitoring.getByRole("button", { name: "Open the before photo from Pump house larger" }).click();
   const larger = page.getByRole("dialog");
   await expect(larger.getByRole("heading", { name: "April 20, 2026" })).toBeVisible();
