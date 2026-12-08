@@ -218,7 +218,8 @@ Windows uses *code signing*. "Notarizing" is Apple's word.
 - The app must already be released in the form to be signed, so this step follows step 5.
 - It must be actively maintained and have some public reputation. No number is given.
 - All parts must have an approved open-source license. **This may be a problem:** OSU's text is
-  inside the app. Ask SignPath before relying on it.
+  inside the app. Ask SignPath before relying on it. *Asked 2026-12-07 (email sent by the
+  maintainer); waiting on their reply.*
 - Two-step login on GitHub and SignPath. A person approves every signing.
 - A "Code signing policy" on the home and download pages, naming the team, with SignPath's credit
   line and a privacy statement. This can be written early.
