@@ -19,6 +19,7 @@ Start with [VISION.md](../VISION.md), [ROADMAP.md](../ROADMAP.md) and [CLAUDE.md
 - [plans.md](plans.md): the list of plans, one folder each.
 - [printing.md](printing.md): the print view, and Save as PDF.
 - [updates.md](updates.md): the update check and the updater.
+- [logging.md](logging.md): the problem log, and what it keeps out.
 - [sample-plan.md](sample-plan.md): the made-up plan used for previews and smoke tests.
 
 ## Plan sections and screens

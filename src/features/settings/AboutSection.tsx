@@ -2,6 +2,7 @@ import { Link } from "react-router";
 import { ExternalLink } from "@/components/ExternalLink";
 import { Logo } from "@/components/Logo";
 import { APP_VERSION, SOURCE_URL } from "@/lib/version";
+import { ProblemLog } from "./ProblemLog";
 
 /**
  * Version, license, source and the notice for OSU's course material
@@ -18,6 +19,7 @@ export function AboutSection() {
           Version {APP_VERSION}
           {import.meta.env.DEV && " (dev)"}
         </p>
+        <ProblemLog />
         <p className="text-sm text-muted-foreground">
           <span className="font-medium text-foreground">Groundwork</span> is open-source software released under the
           MIT License. © 2026 BravoPixels.

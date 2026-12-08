@@ -28,6 +28,9 @@ pub fn run() {
             // dynamically from the frontend. See commands::set_plan_folder_scope.
             let config_dir = app.path().app_config_dir()?;
             app.fs_scope().allow_directory(config_dir, true)?;
+            // The problem log (docs/logging.md), in the system's own log folder.
+            let log_dir = app.path().app_log_dir()?;
+            app.fs_scope().allow_directory(log_dir, true)?;
             Ok(())
         })
         .invoke_handler(tauri::generate_handler![

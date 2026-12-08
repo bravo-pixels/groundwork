@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { useNavigate } from "react-router";
+import { log } from "@/lib/log";
 import { isInsidePlan, planLabel } from "@/lib/storage/planList";
 import { useSettingsStore } from "@/stores/settings";
 import { isoDay } from "./backupNames";
@@ -27,6 +28,7 @@ export function useRestore() {
   async function open(plan: UnpackedPlan) {
     const switched = await switchPlanFolder(plan.folder);
     if (!switched.ok) {
+      log.error("Couldn't open a restored plan.", switched.message);
       setReady(null);
       setError(`Couldn't open the restored plan: ${switched.message} It's in ${plan.folder}.`);
       return;
@@ -38,7 +40,10 @@ export function useRestore() {
     setError(null);
     setNotice(null);
     const choice = await chooseRestore();
-    if (choice.status === "failed") return setError(choice.message);
+    if (choice.status === "failed") {
+      log.error("Couldn't read the backup chosen to restore.", choice.message);
+      return setError(choice.message);
+    }
     if (choice.status === "cancelled") return;
     if (isInsidePlan(choice.value.parent, plans)) return setError("Choose a place outside your plans' folders.");
 
@@ -46,13 +51,19 @@ export function useRestore() {
     const unpacked = await unpackAndCheck(choice.value, currentFolder);
     if (unpacked.status !== "ok") {
       setBusy(false);
-      if (unpacked.status === "failed") setError(unpacked.message);
+      if (unpacked.status === "failed") {
+        log.error("Couldn't restore a backup.", unpacked.message);
+        setError(unpacked.message);
+      }
       return;
     }
     const plan = unpacked.value;
     const added = await addToPlans({ path: plan.folder, name: plan.propertyNames[0] ?? "", restoredOn: isoDay() });
     setBusy(false);
-    if (!added.ok) return setError(`The backup was unpacked into ${plan.folder}, but couldn't be added to your list: ${added.message}`);
+    if (!added.ok) {
+      log.error("Couldn't add a restored plan to the list of plans.", added.message);
+      return setError(`The backup was unpacked into ${plan.folder}, but couldn't be added to your list: ${added.message}`);
+    }
 
     if (currentFolder) setReady(plan);
     else await open(plan);

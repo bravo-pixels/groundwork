@@ -401,7 +401,14 @@ function noPropertyError(path: string): StorageError {
 export const usePlanStore = create<PlanState & PlanActions>((set, get) => {
   /** Sets one section's save status, leaving the others as they are. */
   function setSave(section: SaveSection, save: SectionSave, extra: Partial<PlanState> = {}) {
+    if (save.status === "error" && save.error) log.error(`Couldn't save ${section}.`, save.error);
     set({ ...extra, saves: { ...get().saves, [section]: save } });
+  }
+
+  /** The plan couldn't be opened: shown on screen, and recorded in the problem log (docs/logging.md). */
+  function openFailed(error: StorageError) {
+    log.error("Couldn't open the plan.", error);
+    set({ status: "error", error });
   }
 
   /** Marks `section` as saving and returns the plan generation it started in. */
@@ -545,7 +552,7 @@ export const usePlanStore = create<PlanState & PlanActions>((set, get) => {
       const index = await loadIndex(adapter);
       if (!current()) return;
       if (!index.ok) {
-        set({ status: "error", error: index.error });
+        openFailed(index.error);
         return;
       }
       const entries = index.value?.properties ?? [];
@@ -556,12 +563,9 @@ export const usePlanStore = create<PlanState & PlanActions>((set, get) => {
       } else if (entries.some((entry) => entry.id === requestedId)) {
         propertyId = requestedId;
       } else {
-        set({
-          status: "error",
-          error: {
-            code: "not-found",
-            message: `This plan folder has no property with id "${requestedId}".`,
-          },
+        openFailed({
+          code: "not-found",
+          message: `This plan folder has no property with id "${requestedId}".`,
         });
         return;
       }
@@ -581,14 +585,14 @@ export const usePlanStore = create<PlanState & PlanActions>((set, get) => {
           set({ status: "needs-property", error: null, propertyId, property: null, ...NO_CONTENT });
           return;
         }
-        set({ status: "error", error: propertyResult.error });
+        openFailed(propertyResult.error);
         return;
       }
 
       const content = await loadPropertyContent(adapter, propertyId);
       if (!current()) return;
       if (!content.ok) {
-        set({ status: "error", error: content.error });
+        openFailed(content.error);
         return;
       }
 
@@ -604,7 +608,7 @@ export const usePlanStore = create<PlanState & PlanActions>((set, get) => {
         const found = await findPendingMigrations(adapter, entries.map((entry) => entry.id));
         if (!current()) return;
         if (!found.ok) {
-          set({ status: "error", error: found.error });
+          openFailed(found.error);
           return;
         }
         pendingMigrations = found.value;
@@ -633,7 +637,12 @@ export const usePlanStore = create<PlanState & PlanActions>((set, get) => {
     async applyMigrations(adapter) {
       const { generation, pendingMigrations, propertyId } = get();
       const applied = await applyMigrations(adapter, pendingMigrations);
-      if (!applied.ok) return applied;
+      const ids = [...new Set(pendingMigrations.map((pending) => pending.migrationId))].join(", ");
+      if (!applied.ok) {
+        log.error(`Couldn't update the plan's files (${ids}).`, applied.error);
+        return applied;
+      }
+      log.info(`Updated the plan's files (${ids}).`);
       if (get().generation !== generation) return { ok: true };
       // Saves refused while the plan waited on the update no longer apply.
       set({ saves: IDLE_SAVES });

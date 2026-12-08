@@ -1,3 +1,4 @@
+import { log } from "@/lib/log";
 import { chooseBackupDestination, zipFolder } from "@/lib/tauri/zipFolder";
 import { backupFileName } from "./backupNames";
 
@@ -16,12 +17,18 @@ export async function saveBackup(
   onBusy: (message: string | null) => void,
 ): Promise<SaveBackupResult> {
   const dest = await chooseBackupDestination(backupFileName(propertyName));
-  if (!dest.ok) return { kind: "error", message: dest.message };
+  if (!dest.ok) {
+    log.error("Couldn't ask where to save a backup.", dest.message);
+    return { kind: "error", message: dest.message };
+  }
   if (dest.value === null) return { kind: "cancelled" };
 
   onBusy("Saving your backup…");
   const zipped = await zipFolder(planFolder, dest.value);
   onBusy(null);
-  if (!zipped.ok) return { kind: "error", message: zipped.message };
+  if (!zipped.ok) {
+    log.error("Couldn't save a backup.", zipped.message);
+    return { kind: "error", message: zipped.message };
+  }
   return { kind: "saved", path: dest.value, files: zipped.value };
 }

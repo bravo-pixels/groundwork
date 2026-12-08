@@ -4,6 +4,9 @@ import App from "./App";
 import "@fontsource-variable/inter";
 import "@fontsource-variable/source-serif-4";
 import "./styles/globals.css";
+import { setLogContext } from "./lib/log";
+import { catchUncaughtErrors, startProblemLog } from "./lib/startLogging";
+import { useSettingsStore } from "./stores/settings";
 
 async function start() {
   // Before the stand-in below adds its own copy of the Tauri bridge.
@@ -22,6 +25,14 @@ async function start() {
   // real plan folder (docs/releasing.md).
   const wrongDesktopId =
     import.meta.env.DEV && inDesktopShell && !import.meta.env.VITE_GROUNDWORK_DEV_APP;
+
+  // The problem log (docs/logging.md): leaves the plan folders out of every
+  // line, and doesn't hold up opening the app.
+  catchUncaughtErrors();
+  useSettingsStore.subscribe((state) =>
+    setLogContext({ planFolders: [...state.plans.map((plan) => plan.path), ...(state.planFolderPath ? [state.planFolderPath] : [])] }),
+  );
+  if (!wrongDesktopId) void startProblemLog();
 
   ReactDOM.createRoot(document.getElementById("root") as HTMLElement).render(
     <React.StrictMode>

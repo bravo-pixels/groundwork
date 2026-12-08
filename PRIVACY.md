@@ -13,6 +13,12 @@ If you keep the plan folder in iCloud Drive, Dropbox, OneDrive or a similar serv
 service syncs it under its own terms, the same as any other file you keep there. Backups are
 zip files saved where you choose.
 
+Groundwork also keeps a short problem log on your computer: when something goes wrong, such as a
+file that couldn't be saved, it notes the time, the Groundwork version, your system and what
+failed. It holds no names, notes or folder locations, and nothing from your plan. It stays on
+your computer, in the system's usual place for app logs, and is never sent anywhere. You can see
+it, or copy it into a problem report, from Settings, under *About Groundwork*.
+
 ## What goes over the internet
 
 - **Checking for a new version.** When Groundwork opens, it asks GitHub, where Groundwork is

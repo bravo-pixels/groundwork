@@ -50,3 +50,9 @@ body:
       description: Any message Groundwork showed, word for word. A screenshot helps, if nothing private is in it.
     validations:
       required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: Problem log (optional)
+      description: In Groundwork, Settings › About › *Copy the log*, then paste it here. Read it over before you paste it.
+      render: text

@@ -55,6 +55,10 @@ Open an issue and choose *Something isn't working*; the form asks for what helps
 the Groundwork version (in Settings), and what you did, expected and saw. If your `groundwork.json`
 seems relevant, include it with anything private taken out.
 
+Groundwork keeps a short problem log on your computer. *Copy the log* in Settings › About puts it
+on the clipboard, ready to paste into the form. It leaves out names, notes and folder locations,
+but read it over before you paste it.
+
 Report a security problem privately instead, as [SECURITY.md](SECURITY.md) describes. For
 anything else you'd rather not post publicly, email
 [support@bravopixels.com](mailto:support@bravopixels.com).

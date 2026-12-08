@@ -208,6 +208,7 @@ Plan and decisions: `docs/going-public.md` (the order) and `docs/windows-and-lin
       (how the sections connect, where the plan is saved, backups, printing). Design: `docs/help.md`
 - [x] Tested by hand on Windows and Linux, printing first
 - [x] Auto-updater, in the first public release
+- [ ] A problem log on the landowner's computer, to attach to a report. Design: `docs/logging.md`
 - [ ] First public release
 - [ ] Signed Windows builds
 

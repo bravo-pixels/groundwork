@@ -1,4 +1,5 @@
 import { findMissingPlans } from "@/features/plans/planFolders";
+import { log } from "@/lib/log";
 import { FolderAdapter } from "@/lib/storage/FolderAdapter";
 import { pathInside, unusedName } from "@/lib/storage/planFolder";
 import { planLabel, type PlanEntry } from "@/lib/storage/planList";
@@ -38,7 +39,11 @@ export async function backupAllPlans(
     const fileName = await unusedName(stem, taken, ".zip");
     const zipped = await zipFolder(plan.path, await pathInside(folder, fileName));
     if (zipped.ok) result.saved.push(fileName);
-    else result.failed.push({ label: planLabel(plan), message: zipped.message });
+    else {
+      // The label is the property's name, so the problem log gets the reason only.
+      log.error(`Couldn't back up plan ${index + 1} of ${present.length}.`, zipped.message);
+      result.failed.push({ label: planLabel(plan), message: zipped.message });
+    }
   }
   return result;
 }
