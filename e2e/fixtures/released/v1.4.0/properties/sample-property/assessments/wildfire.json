@@ -1,0 +1,227 @@
+{
+  "schemaVersion": 1,
+  "guideline": "wildfire",
+  "assessedOn": {
+    "year": 2026,
+    "season": "fall"
+  },
+  "answers": {
+    "evacuation-plan": {
+      "value": "yes",
+      "note": "Meet at the Applegate store; practiced once this summer"
+    },
+    "phone-tree": {
+      "value": "no",
+      "note": ""
+    },
+    "72-hour-kits": {
+      "value": "yes",
+      "note": "Kits in the hall closet and a halter bag for the cattle trailer"
+    },
+    "documents-protected": {
+      "value": "not-sure",
+      "note": "Deeds are in the fire safe — not sure about the rest"
+    },
+    "home-materials": {
+      "value": "yes",
+      "note": ""
+    },
+    "roof-composition": {
+      "value": "yes",
+      "note": "Metal roof, 2018"
+    },
+    "roof-repair": {
+      "value": "yes",
+      "note": ""
+    },
+    "roof-clean": {
+      "value": "no",
+      "note": "Pine needles collect on the north side"
+    },
+    "skylights": {
+      "value": "na",
+      "note": "No skylights"
+    },
+    "gutter-material": {
+      "value": "yes",
+      "note": ""
+    },
+    "gutters-clean": {
+      "value": "no",
+      "note": ""
+    },
+    "eaves-boxed": {
+      "value": "not-sure",
+      "note": ""
+    },
+    "protection-system": {
+      "value": "no",
+      "note": ""
+    },
+    "siding": {
+      "value": "yes",
+      "note": "Fiber-cement siding"
+    },
+    "no-gaps": {
+      "value": "yes",
+      "note": ""
+    },
+    "vents-screened": {
+      "value": "not-sure",
+      "note": ""
+    },
+    "windows": {
+      "value": "yes",
+      "note": ""
+    },
+    "window-screens": {
+      "value": "no",
+      "note": "Old vinyl screens"
+    },
+    "foundation-clean": {
+      "value": "yes",
+      "note": ""
+    },
+    "adjacent-structures": {
+      "value": "yes",
+      "note": ""
+    },
+    "furniture-grills": {
+      "value": "no",
+      "note": "Wood deck chairs stay out all summer"
+    },
+    "fixtures-carry-fire": {
+      "value": "no",
+      "note": "Wooden fence runs right up to the house"
+    },
+    "fixtures-collect-embers": {
+      "value": "not-sure",
+      "note": ""
+    },
+    "noncombustible-area": {
+      "value": "no",
+      "note": "Bark mulch beds along the south wall"
+    },
+    "firewood-stored": {
+      "value": "no",
+      "note": "Woodpile is against the garage"
+    },
+    "parking-areas": {
+      "value": "yes",
+      "note": ""
+    },
+    "flammable-vegetation-removed": {
+      "value": "no",
+      "note": "Two junipers by the porch"
+    },
+    "grass-mowed": {
+      "value": "yes",
+      "note": ""
+    },
+    "shrubs-pruned": {
+      "value": "yes",
+      "note": ""
+    },
+    "trees-limbed": {
+      "value": "yes",
+      "note": "Limbed up in the 2026 thinning"
+    },
+    "zone-2-crown-separation": {
+      "value": "yes",
+      "note": ""
+    },
+    "surface-fuels": {
+      "value": "yes",
+      "note": ""
+    },
+    "ladder-fuels": {
+      "value": "no",
+      "note": "Fir regeneration under the oaks upslope"
+    },
+    "zone-3-crown-separation": {
+      "value": "not-sure",
+      "note": ""
+    },
+    "fire-resistant-trees": {
+      "value": "yes",
+      "note": "Big ponderosas kept"
+    },
+    "address-marked": {
+      "value": "yes",
+      "note": ""
+    },
+    "driveway-clearance": {
+      "value": "yes",
+      "note": ""
+    },
+    "driveway-turnaround": {
+      "value": "no",
+      "note": "Turnaround at the barn, but only one way out"
+    },
+    "driveway-trees-thinned": {
+      "value": "yes",
+      "note": ""
+    },
+    "bridges-rated": {
+      "value": "not-sure",
+      "note": "Creek crossing bridge — no rating on record"
+    },
+    "water-storage": {
+      "value": "yes",
+      "note": "2,500-gallon tank with a fire hose fitting"
+    },
+    "sb-360-certification": {
+      "value": "not-sure",
+      "note": ""
+    },
+    "county-requirements": {
+      "value": "yes",
+      "note": ""
+    }
+  },
+  "records": {},
+  "responses": {},
+  "review": {
+    "healthy": [],
+    "concerns": [],
+    "overallCondition": null,
+    "investigate": []
+  },
+  "summary": {
+    "goals": [
+      {
+        "id": "wf-g1",
+        "text": "Make the house able to stand on its own against embers"
+      },
+      {
+        "id": "wf-g2",
+        "text": "Keep a second way out for the family and the cattle"
+      }
+    ],
+    "findings": "<p>The house itself is in good shape — metal roof, fiber-cement siding, a well-thinned yard — but what's right against it isn't: bark mulch along the south wall, a wooden fence and woodpile touching the house, and pine needles on the roof and in the gutters. Upslope, fir is growing up under the oaks. There's only one way out by road.</p>",
+    "followUps": [
+      {
+        "id": "wf-f1",
+        "text": "Replace the bark mulch along the south wall with gravel",
+        "from": "noncombustible-area"
+      },
+      {
+        "id": "wf-f2",
+        "text": "Move the woodpile 30 feet from the garage every summer",
+        "from": "firewood-stored"
+      },
+      {
+        "id": "wf-f3",
+        "text": "Put a metal gate where the fence meets the house",
+        "from": "fixtures-carry-fire"
+      },
+      {
+        "id": "wf-f4",
+        "text": "Find out: whether the creek bridge can carry a fire truck",
+        "from": "not-sure:bridges-rated"
+      }
+    ],
+    "extra": {}
+  },
+  "updatedAt": "2026-10-01T17:00:00.000Z"
+}

@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "goals": [
+    {
+      "id": "goal-oaks",
+      "text": "An open, healthy oak woodland that can take a wildfire without losing its big trees",
+      "from": [
+        "assessment:forests:f-g1",
+        "assessment:wildlife:w-g1"
+      ]
+    },
+    {
+      "id": "goal-creek",
+      "text": "A shaded, fenced creek corridor all the way through the pasture",
+      "from": [
+        "assessment:riparian:r-g1"
+      ]
+    },
+    {
+      "id": "goal-house",
+      "text": "Make the house able to stand on its own against embers",
+      "from": [
+        "assessment:wildfire:wf-g1"
+      ]
+    },
+    {
+      "id": "goal-pasture",
+      "text": "Rotate six head through three paddocks so no paddock goes below 4 inches",
+      "from": [
+        "assessment:pastures:p-g1"
+      ]
+    },
+    {
+      "id": "goal-garden",
+      "text": "Grow most of our own vegetables and fruit",
+      "from": []
+    }
+  ],
+  "realityCheck": "<p>We both work, so most of this happens on weekends and over two weeks in August. The creek fence and the oak thinning are the big costs; we're applying for NRCS cost share on both before committing. Thinning near the creek needs an ODF notification, and the county riparian setback has to be checked. Alex's brother helps with the cattle and agrees with the grazing plan. The garden waits until the fence is done.</p>",
+  "updatedAt": "2026-10-01T17:00:00.000Z"
+}

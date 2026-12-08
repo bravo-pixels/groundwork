@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "zones": [
+    {
+      "id": "zone-home",
+      "name": "Home site and garden",
+      "acres": 2,
+      "landType": "homeSite",
+      "description": "House, shop, garden and the old orchard trees."
+    },
+    {
+      "id": "zone-pasture",
+      "name": "Irrigated pasture",
+      "acres": 8,
+      "landType": "irrigated",
+      "description": "Three paddocks on the bench, flood irrigated from the ditch."
+    },
+    {
+      "id": "zone-oak",
+      "name": "Oak woodland",
+      "acres": 9,
+      "landType": "oakHabitats",
+      "description": "South-facing slope above the pasture; white and black oak with madrone."
+    },
+    {
+      "id": "zone-fir",
+      "name": "Mixed conifer",
+      "acres": 12,
+      "landType": "forestWoodland",
+      "description": "North-facing slope; Douglas-fir crowding older oaks."
+    },
+    {
+      "id": "zone-creek",
+      "name": "Creek corridor",
+      "acres": 1,
+      "landType": "other",
+      "description": "Seasonal creek and its banks, where it crosses the pasture."
+    }
+  ],
+  "updatedAt": "2026-10-01T17:00:00.000Z"
+}
